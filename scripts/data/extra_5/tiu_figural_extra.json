@@ -1,0 +1,3762 @@
+[
+  {
+    "id": "TIU-FIG-AN-076",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-076_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-076"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-076_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-076"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-076_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-076"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-076_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-076"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-076_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-076"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-076_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-076"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Berubah arsiran jadi teal & titik geser +1 sudut**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **B**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-076_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-076"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-077",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-077_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-077"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-077_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-077"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-077_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-077"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-077_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-077"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-077_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-077"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-077_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-077"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Berubah arsiran jadi gelap & titik geser +1 sudut**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **D**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-077_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-077"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-078",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-078_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-078"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-078_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-078"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-078_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-078"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-078_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-078"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-078_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-078"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-078_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-078"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Rotasi +90° searah jarum jam & terisi teal**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **C**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-078_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-078"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-079",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-079_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-079"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-079_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-079"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-079_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-079"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-079_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-079"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-079_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-079"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-079_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-079"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Rotasi +90° & berubah arsiran gelap**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **D**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-079_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-079"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-080",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-080_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-080"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-080_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-080"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-080_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-080"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-080_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-080"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-080_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-080"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-080_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-080"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Tambahan 2 titik di dalam bangun**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **C**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-080_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-080"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-081",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-081_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-081"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-081_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-081"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-081_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-081"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-081_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-081"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-081_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-081"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-081_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-081"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Arsiran dibalik menjadi kosong & titik +2 sudut**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **B**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-081_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-081"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-082",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-082_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-082"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-082_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-082"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-082_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-082"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-082_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-082"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-082_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-082"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-082_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-082"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Garis tepi berubah putus-putus & titik di sudut 1**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **D**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-082_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-082"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-083",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-083_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-083"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-083_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-083"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-083_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-083"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-083_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-083"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-083_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-083"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-083_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-083"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Rotasi +45° & arsiran menjadi light**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **B**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-083_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-083"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-084",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-084_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-084"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-084_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-084"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-084_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-084"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-084_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-084"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-084_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-084"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-084_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-084"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Rotasi +180° & arsiran menjadi kosong**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **E**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-084_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-084"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-085",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-085_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-085"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-085_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-085"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-085_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-085"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-085_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-085"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-085_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-085"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-085_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-085"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Tambahan bangun segitiga kecil di tengah**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **D**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-085_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-085"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-086",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-086_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-086"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-086_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-086"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-086_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-086"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-086_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-086"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-086_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-086"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-086_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-086"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Jumlah titik bertambah +1 & arsiran teal**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **D**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-086_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-086"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-087",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-087_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-087"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-087_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-087"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-087_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-087"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-087_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-087"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-087_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-087"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-087_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-087"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Rotasi +90° & arsiran menjadi kosong**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **E**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-087_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-087"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-088",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-088_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-088"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-088_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-088"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-088_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-088"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-088_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-088"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-088_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-088"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-088_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-088"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Jumlah titik bertambah +2 & sudut geser +1**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **A**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-088_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-088"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-089",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-089_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-089"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-089_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-089"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-089_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-089"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-089_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-089"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-089_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-089"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-089_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-089"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Rotasi +45° & garis menjadi putus-putus**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **A**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-089_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-089"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-AN-090",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Analogi Gambar",
+    "indicator": "Mengidentifikasi hubungan transformasi pasangan gambar dan menerapkannya",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan hubungan gambar 1 dan 2, lalu tentukan gambar ke-4 yang memiliki hubungan serupa terhadap gambar 3."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-090_q.svg",
+          "alt": "Analogi gambar TIU-FIG-AN-090"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-090_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-AN-090"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-090_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-AN-090"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-090_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-AN-090"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-090_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-AN-090"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-AN-090_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-AN-090"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perubahan dari Gambar 1 ke 2: **Berubah arsiran gelap & titik bergeser diagonal**. Terapkan aturan yang sama pada Gambar 3 sehingga diperoleh opsi **B**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-AN-090_exp.svg",
+          "alt": "Pembahasan TIU-FIG-AN-090"
+        }
+      ],
+      "key_concept": "Analogi transformasi figural",
+      "tip": "Urai perubahan satu elemen per satu (bentuk, arah rotasi, arsiran, posisi titik)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-076",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-076_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-076"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-076_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-076"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-076_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-076"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-076_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-076"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-076_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-076"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-076_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-076"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Rotasi +45° & titik geser +1 sudut tiap langkah**. Langkah ke-5 menghasilkan opsi **C**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-076_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-076"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-077",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-077_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-077"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-077_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-077"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-077_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-077"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-077_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-077"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-077_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-077"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-077_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-077"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Titik bertambah +1 tiap langkah & arsiran bergantian**. Langkah ke-5 menghasilkan opsi **E**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-077_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-077"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-078",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-078_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-078"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-078_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-078"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-078_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-078"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-078_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-078"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-078_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-078"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-078_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-078"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Arsiran siklus 4 warna, rotasi +45°, & titik +1 sudut**. Langkah ke-5 menghasilkan opsi **A**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-078_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-078"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-079",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-079_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-079"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-079_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-079"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-079_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-079"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-079_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-079"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-079_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-079"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-079_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-079"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Rotasi +90° & titik geser +1 sudut tiap langkah**. Langkah ke-5 menghasilkan opsi **D**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-079_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-079"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-080",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-080_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-080"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-080_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-080"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-080_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-080"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-080_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-080"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-080_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-080"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-080_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-080"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Titik bertambah +1 tiap langkah & arsiran bergantian**. Langkah ke-5 menghasilkan opsi **D**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-080_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-080"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-081",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-081_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-081"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-081_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-081"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-081_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-081"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-081_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-081"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-081_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-081"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-081_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-081"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Arsiran siklus 4 warna, rotasi +45°, & titik +1 sudut**. Langkah ke-5 menghasilkan opsi **D**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-081_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-081"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-082",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-082_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-082"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-082_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-082"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-082_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-082"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-082_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-082"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-082_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-082"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-082_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-082"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Rotasi +45° & titik geser +1 sudut tiap langkah**. Langkah ke-5 menghasilkan opsi **A**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-082_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-082"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-083",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-083_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-083"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-083_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-083"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-083_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-083"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-083_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-083"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-083_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-083"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-083_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-083"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Titik bertambah +1 tiap langkah & arsiran bergantian**. Langkah ke-5 menghasilkan opsi **E**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-083_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-083"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-084",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-084_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-084"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-084_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-084"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-084_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-084"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-084_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-084"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-084_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-084"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-084_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-084"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Arsiran siklus 4 warna, rotasi +45°, & titik +1 sudut**. Langkah ke-5 menghasilkan opsi **D**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-084_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-084"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-085",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-085_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-085"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-085_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-085"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-085_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-085"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-085_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-085"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-085_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-085"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-085_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-085"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Rotasi +90° & titik geser +1 sudut tiap langkah**. Langkah ke-5 menghasilkan opsi **D**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-085_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-085"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-086",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-086_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-086"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-086_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-086"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-086_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-086"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-086_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-086"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-086_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-086"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-086_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-086"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Titik bertambah +1 tiap langkah & arsiran bergantian**. Langkah ke-5 menghasilkan opsi **B**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-086_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-086"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-087",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-087_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-087"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-087_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-087"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-087_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-087"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-087_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-087"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-087_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-087"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-087_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-087"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Arsiran siklus 4 warna, rotasi +45°, & titik +1 sudut**. Langkah ke-5 menghasilkan opsi **E**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-087_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-087"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-088",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-088_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-088"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-088_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-088"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-088_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-088"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-088_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-088"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-088_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-088"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-088_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-088"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Rotasi +45° & titik geser +1 sudut tiap langkah**. Langkah ke-5 menghasilkan opsi **C**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-088_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-088"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-089",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-089_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-089"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-089_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-089"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-089_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-089"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-089_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-089"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-089_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-089"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-089_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-089"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Titik bertambah +1 tiap langkah & arsiran bergantian**. Langkah ke-5 menghasilkan opsi **B**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-089_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-089"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-SR-090",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Serial Gambar",
+    "indicator": "Memprediksi gambar kelima dari deret pola perubahan visual",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati urutan perubahan empat gambar berikut. Pilih gambar ke-5 yang paling tepat."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-090_q.svg",
+          "alt": "Serial gambar TIU-FIG-SR-090"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-090_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-SR-090"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-090_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-SR-090"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-090_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-SR-090"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-090_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-SR-090"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-SR-090_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-SR-090"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan deret: **Arsiran siklus 4 warna, rotasi +45°, & titik +1 sudut**. Langkah ke-5 menghasilkan opsi **A**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-SR-090_exp.svg",
+          "alt": "Pembahasan TIU-FIG-SR-090"
+        }
+      ],
+      "key_concept": "Serial pola visual berulang",
+      "tip": "Lacak satu fitur pada satu waktu (hanya titik, lalu hanya rotasi, lalu hanya arsiran)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-MX-051",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Penalaran Matriks",
+    "indicator": "Melengkapi sel matriks figural 3×3 sesuai aturan baris dan kolom",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati aturan pada baris dan kolom matriks 3×3 berikut. Tentukan gambar pengganti tanda tanya (?)."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-051_q.svg",
+          "alt": "Matriks figural TIU-FIG-MX-051"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-051_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-MX-051"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-051_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-MX-051"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-051_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-MX-051"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-051_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-MX-051"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-051_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-MX-051"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan matriks: **Jumlah titik kolom 1 + kolom 2 = kolom 3**. Maka sel kanan bawah yang tepat adalah opsi **D**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-051_exp.svg",
+          "alt": "Pembahasan TIU-FIG-MX-051"
+        }
+      ],
+      "key_concept": "Penalaran matriks 3×3",
+      "tip": "Pastikan pola berlaku konsisten pada baris 1 dan baris 2 sebelum menentukan baris 3."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-MX-052",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Penalaran Matriks",
+    "indicator": "Melengkapi sel matriks figural 3×3 sesuai aturan baris dan kolom",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati aturan pada baris dan kolom matriks 3×3 berikut. Tentukan gambar pengganti tanda tanya (?)."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-052_q.svg",
+          "alt": "Matriks figural TIU-FIG-MX-052"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-052_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-MX-052"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-052_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-MX-052"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-052_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-MX-052"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-052_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-MX-052"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-052_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-MX-052"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan matriks: **Jumlah titik kolom 1 + kolom 2 = kolom 3**. Maka sel kanan bawah yang tepat adalah opsi **A**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-052_exp.svg",
+          "alt": "Pembahasan TIU-FIG-MX-052"
+        }
+      ],
+      "key_concept": "Penalaran matriks 3×3",
+      "tip": "Pastikan pola berlaku konsisten pada baris 1 dan baris 2 sebelum menentukan baris 3."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-MX-053",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Penalaran Matriks",
+    "indicator": "Melengkapi sel matriks figural 3×3 sesuai aturan baris dan kolom",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati aturan pada baris dan kolom matriks 3×3 berikut. Tentukan gambar pengganti tanda tanya (?)."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-053_q.svg",
+          "alt": "Matriks figural TIU-FIG-MX-053"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-053_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-MX-053"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-053_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-MX-053"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-053_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-MX-053"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-053_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-MX-053"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-053_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-MX-053"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan matriks: **Jumlah titik kolom 1 + kolom 2 = kolom 3**. Maka sel kanan bawah yang tepat adalah opsi **B**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-053_exp.svg",
+          "alt": "Pembahasan TIU-FIG-MX-053"
+        }
+      ],
+      "key_concept": "Penalaran matriks 3×3",
+      "tip": "Pastikan pola berlaku konsisten pada baris 1 dan baris 2 sebelum menentukan baris 3."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-MX-054",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Penalaran Matriks",
+    "indicator": "Melengkapi sel matriks figural 3×3 sesuai aturan baris dan kolom",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati aturan pada baris dan kolom matriks 3×3 berikut. Tentukan gambar pengganti tanda tanya (?)."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-054_q.svg",
+          "alt": "Matriks figural TIU-FIG-MX-054"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-054_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-MX-054"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-054_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-MX-054"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-054_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-MX-054"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-054_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-MX-054"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-054_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-MX-054"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan matriks: **Jumlah titik kolom 1 + kolom 2 = kolom 3**. Maka sel kanan bawah yang tepat adalah opsi **A**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-054_exp.svg",
+          "alt": "Pembahasan TIU-FIG-MX-054"
+        }
+      ],
+      "key_concept": "Penalaran matriks 3×3",
+      "tip": "Pastikan pola berlaku konsisten pada baris 1 dan baris 2 sebelum menentukan baris 3."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-MX-055",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Penalaran Matriks",
+    "indicator": "Melengkapi sel matriks figural 3×3 sesuai aturan baris dan kolom",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati aturan pada baris dan kolom matriks 3×3 berikut. Tentukan gambar pengganti tanda tanya (?)."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-055_q.svg",
+          "alt": "Matriks figural TIU-FIG-MX-055"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-055_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-MX-055"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-055_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-MX-055"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-055_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-MX-055"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-055_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-MX-055"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-055_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-MX-055"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan matriks: **Jumlah titik kolom 1 + kolom 2 = kolom 3**. Maka sel kanan bawah yang tepat adalah opsi **C**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-055_exp.svg",
+          "alt": "Pembahasan TIU-FIG-MX-055"
+        }
+      ],
+      "key_concept": "Penalaran matriks 3×3",
+      "tip": "Pastikan pola berlaku konsisten pada baris 1 dan baris 2 sebelum menentukan baris 3."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-MX-056",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Penalaran Matriks",
+    "indicator": "Melengkapi sel matriks figural 3×3 sesuai aturan baris dan kolom",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati aturan pada baris dan kolom matriks 3×3 berikut. Tentukan gambar pengganti tanda tanya (?)."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-056_q.svg",
+          "alt": "Matriks figural TIU-FIG-MX-056"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-056_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-MX-056"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-056_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-MX-056"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-056_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-MX-056"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-056_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-MX-056"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-056_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-MX-056"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan matriks: **Setiap baris & kolom memuat tepat 1 tiap bentuk dan 1 tiap arsiran**. Maka sel kanan bawah yang tepat adalah opsi **A**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-056_exp.svg",
+          "alt": "Pembahasan TIU-FIG-MX-056"
+        }
+      ],
+      "key_concept": "Penalaran matriks 3×3",
+      "tip": "Pastikan pola berlaku konsisten pada baris 1 dan baris 2 sebelum menentukan baris 3."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-MX-057",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Penalaran Matriks",
+    "indicator": "Melengkapi sel matriks figural 3×3 sesuai aturan baris dan kolom",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati aturan pada baris dan kolom matriks 3×3 berikut. Tentukan gambar pengganti tanda tanya (?)."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-057_q.svg",
+          "alt": "Matriks figural TIU-FIG-MX-057"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-057_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-MX-057"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-057_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-MX-057"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-057_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-MX-057"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-057_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-MX-057"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-057_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-MX-057"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan matriks: **Setiap baris & kolom memuat tepat 1 tiap bentuk dan 1 tiap arsiran**. Maka sel kanan bawah yang tepat adalah opsi **E**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-057_exp.svg",
+          "alt": "Pembahasan TIU-FIG-MX-057"
+        }
+      ],
+      "key_concept": "Penalaran matriks 3×3",
+      "tip": "Pastikan pola berlaku konsisten pada baris 1 dan baris 2 sebelum menentukan baris 3."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-MX-058",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Penalaran Matriks",
+    "indicator": "Melengkapi sel matriks figural 3×3 sesuai aturan baris dan kolom",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati aturan pada baris dan kolom matriks 3×3 berikut. Tentukan gambar pengganti tanda tanya (?)."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-058_q.svg",
+          "alt": "Matriks figural TIU-FIG-MX-058"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-058_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-MX-058"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-058_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-MX-058"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-058_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-MX-058"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-058_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-MX-058"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-058_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-MX-058"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan matriks: **Setiap baris & kolom memuat tepat 1 tiap bentuk dan 1 tiap arsiran**. Maka sel kanan bawah yang tepat adalah opsi **D**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-058_exp.svg",
+          "alt": "Pembahasan TIU-FIG-MX-058"
+        }
+      ],
+      "key_concept": "Penalaran matriks 3×3",
+      "tip": "Pastikan pola berlaku konsisten pada baris 1 dan baris 2 sebelum menentukan baris 3."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-MX-059",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Penalaran Matriks",
+    "indicator": "Melengkapi sel matriks figural 3×3 sesuai aturan baris dan kolom",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati aturan pada baris dan kolom matriks 3×3 berikut. Tentukan gambar pengganti tanda tanya (?)."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-059_q.svg",
+          "alt": "Matriks figural TIU-FIG-MX-059"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-059_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-MX-059"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-059_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-MX-059"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-059_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-MX-059"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-059_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-MX-059"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-059_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-MX-059"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan matriks: **Setiap baris & kolom memuat tepat 1 tiap bentuk dan 1 tiap arsiran**. Maka sel kanan bawah yang tepat adalah opsi **B**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-059_exp.svg",
+          "alt": "Pembahasan TIU-FIG-MX-059"
+        }
+      ],
+      "key_concept": "Penalaran matriks 3×3",
+      "tip": "Pastikan pola berlaku konsisten pada baris 1 dan baris 2 sebelum menentukan baris 3."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-FIG-MX-060",
+    "category": "TIU",
+    "competency": "Figural",
+    "subcompetency": "Penalaran Matriks",
+    "indicator": "Melengkapi sel matriks figural 3×3 sesuai aturan baris dan kolom",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Amati aturan pada baris dan kolom matriks 3×3 berikut. Tentukan gambar pengganti tanda tanya (?)."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-060_q.svg",
+          "alt": "Matriks figural TIU-FIG-MX-060"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-060_opt_A.svg",
+            "alt": "Opsi A untuk TIU-FIG-MX-060"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-060_opt_B.svg",
+            "alt": "Opsi B untuk TIU-FIG-MX-060"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-060_opt_C.svg",
+            "alt": "Opsi C untuk TIU-FIG-MX-060"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-060_opt_D.svg",
+            "alt": "Opsi D untuk TIU-FIG-MX-060"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "image",
+            "src": "assets/figural/TIU-FIG-MX-060_opt_E.svg",
+            "alt": "Opsi E untuk TIU-FIG-MX-060"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aturan matriks: **Setiap baris & kolom memuat tepat 1 tiap bentuk dan 1 tiap arsiran**. Maka sel kanan bawah yang tepat adalah opsi **B**."
+        },
+        {
+          "type": "image",
+          "src": "assets/figural/TIU-FIG-MX-060_exp.svg",
+          "alt": "Pembahasan TIU-FIG-MX-060"
+        }
+      ],
+      "key_concept": "Penalaran matriks 3×3",
+      "tip": "Pastikan pola berlaku konsisten pada baris 1 dan baris 2 sebelum menentukan baris 3."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "SVG vektor lokal deterministik (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

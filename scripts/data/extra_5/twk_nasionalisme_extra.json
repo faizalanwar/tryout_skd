@@ -1,0 +1,2372 @@
+[
+  {
+    "id": "TWK-NAS-151",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Cinta tanah air dan produk dalam negeri",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pejabat pengadaan di sebuah dinas daerah memiliki pilihan membeli seragam dinas dari perajin tenun lokal bersertifikat SNI atau produk impor dengan harga sedikit lebih rendah. Tindakan paling mencerminkan nasionalisme ekonomi adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memilih produk perajin lokal yang memenuhi standar mutu guna memperkuat ekonomi dalam negeri"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membagikan anggaran pengadaan secara tunai agar pegawai bebas membeli merek luar negeri"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunjuk langsung kerabat sendiri sebagai pemasok tanpa verifikasi mutu"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Selalu memilih produk impor agar anggaran terlihat lebih kecil tanpa menimbang dampak ekonomi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunda pengadaan hingga seluruh perajin lokal menurunkan harga di bawah biaya produksi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Nasionalisme ekonomi diwujudkan dengan mengutamakan produk dalam negeri (P3DN) selama memenuhi spesifikasi teknis dan ketentuan pengadaan."
+        }
+      ],
+      "key_concept": "P3DN dan cinta produk dalam negeri",
+      "tip": "Pilih opsi yang mendukung ekonomi nasional sekaligus patuh standar."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-152",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Cinta tanah air dan produk dalam negeri",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Sebuah instansi pariwisata meluncurkan kampanye digital promosi destinasi unggulan. Agar berdampak jangka panjang bagi kebanggaan bangsa, konten yang paling tepat diutamakan adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membatasi promosi hanya untuk kalangan wisatawan berpenghasilan tinggi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meniru mentah konsep promosi negara lain agar dianggap modern oleh wisatawan asing"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Narasi autentik sejarah, kearifan lokal, dan pelestarian lingkungan yang melibatkan warga setempat"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menonjolkan fasilitas impor mewah sambil menyembunyikan tradisi lokal daerah"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempromosikan lokasi secara berlebihan meski daya dukung lingkungan sudah rusak"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Cinta tanah air dalam promosi daerah menjaga keaslian budaya, sejarah, dan keberlanjutan lingkungan bersama masyarakat."
+        }
+      ],
+      "key_concept": "Pelestarian budaya lokal",
+      "tip": "Utamakan keaslian dan keberlanjutan, bukan sekadar meniru asing."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-153",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Cinta tanah air dan produk dalam negeri",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perbedaan utama antara nasionalisme sehat dan chauvinisme dalam pergaulan antarbangsa terletak pada ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Nasionalisme mencintai bangsa sendiri sambil menghormati kedaulatan bangsa lain"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Chauvinisme membatasi kebanggaan hanya pada produk dalam negeri"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Nasionalisme menolak segala bentuk kerja sama perdagangan internasional"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Chauvinisme mendorong sikap terbuka terhadap budaya dan teknologi asing"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Nasionalisme menganggap budaya bangsa lain selalu lebih rendah secara mutlak"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Nasionalisme yang benar menjunjung martabat bangsa sendiri tanpa merendahkan bangsa lain (berwawasan kemanusiaan). Chauvinisme adalah cinta tanah air berlebihan yang merendahkan bangsa lain."
+        }
+      ],
+      "key_concept": "Nasionalisme vs chauvinisme",
+      "tip": "Kata kunci sehat: menghormati kedaulatan & martabat bangsa lain."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-154",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Cinta tanah air dan produk dalam negeri",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam peringatan hari besar nasional di sekolah, upaya paling efektif menumbuhkan kecintaan tanah air pada generasi muda adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghafal tanggal bersejarah tanpa mengaitkannya dengan nilai kehidupan sehari-hari"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membatasi kegiatan pada seremoni singkat lalu mengizinkan siswa pulang lebih awal"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyelenggarakan kegiatan reflektif sejarah perjuangan dan aksi sosial nyata bagi masyarakat sekitar"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mewajibkan siswa membeli pernak-pernik impor bertema kebangsaan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menilai sikap kebangsaan siswa semata dari harga pakaian adat yang dikenakan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kecintaan tanah air tumbuh melalui penghayatan nilai sejarah dan kontribusi nyata bagi lingkungan."
+        }
+      ],
+      "key_concept": "Internalisasi nilai kebangsaan",
+      "tip": "Cari tindakan substantif, bukan seremonial kosong."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-155",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Cinta tanah air dan produk dalam negeri",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang ASN berinovasi menciptakan perangkat lunak pengarsipan lokal yang menggantikan langganan aplikasi asing berbiaya tinggi. Nilai nasionalisme paling menonjol dari tindakan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kemandirian teknologi dan efisiensi anggaran negara melalui karya anak bangsa"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sikap menutup diri dari standar keamanan siber internasional"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penolakan total terhadap kemajuan ilmu pengetahuan dari luar negeri"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Upaya memonopoli sistem informasi agar sulit diaudit pihak lain"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keinginan mengganti seluruh regulasi pengadaan tanpa persetujuan pimpinan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Mengembangkan solusi teknologi dalam negeri memperkuat kedaulatan digital sekaligus menghemat keuangan negara."
+        }
+      ],
+      "key_concept": "Kemandirian teknologi bangsa",
+      "tip": "Nasionalisme modern selaras dengan inovasi & kedaulatan digital."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-156",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Cinta tanah air dan produk dalam negeri",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ketika produk UMKM lokal daerah perbatasan kalah bersaing dari barang selundupan murah, langkah strategis pemerintah daerah yang paling mencerminkan nasionalisme adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan barang selundupan beredar bebas agar daya beli warga tetap tinggi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup seluruh toko lokal yang gagal bersaing tanpa program pendampingan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mewajibkan warga membayar harga berapa pun tanpa perbaikan kualitas produk lokal"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menaikkan pajak daerah khusus bagi pelaku UMKM lokal"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memperkuat pengawasan perbatasan sambil meningkatkan pembinaan mutu, akses modal, dan distribusi UMKM"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pendekatan seimbang menggabungkan penegakan hukum terhadap penyelundupan dan peningkatan daya saing produsen nasional."
+        }
+      ],
+      "key_concept": "Ketahanan ekonomi perbatasan",
+      "tip": "Padukan perlindungan hukum dengan pemberdayaan ekonomi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-157",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Kesadaran berbangsa dan bernegara",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Keputusan seorang warga negara taat membayar pajak tepat waktu meskipun tidak ada petugas yang menagih langsung mencerminkan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keinginan memperoleh perlakuan khusus dalam seluruh layanan pemerintah"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kesadaran berbangsa dan bernegara bahwa pajak menopang pembangunan bersama"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Upaya menghindari kewajiban retribusi daerah di tingkat desa"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sikap pasif menyerahkan seluruh urusan publik kepada pejabat negara"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kepatuhan semata karena takut sanksi denda administratif yang berat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Ketaatan pajak secara sukarela merupakan wujud nyata kesadaran kewarganegaraan untuk membiayai pelayanan publik dan pembangunan nasional."
+        }
+      ],
+      "key_concept": "Kesadaran pajak sebagai warga negara",
+      "tip": "Cari motivasi kesadaran kolektif, bukan ketakutan sanksi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-158",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Kesadaran berbangsa dan bernegara",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Gagasan nasionalisme Indonesia yang dirumuskan dalam Sumpah Pemuda 28 Oktober 1928 terutama menegaskan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pemisahan kepentingan ekonomi antarprovinsi di kepulauan Nusantara"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penyeragaman seluruh bahasa daerah agar hilang dalam satu generasi"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Persatuan tekad bertumpah darah, berbangsa, dan berbahasa persatuan yang satu: Indonesia"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pembentukan negara bagian berdasarkan asal suku masing-masing"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penerimaan bahasa asing sebagai satu-satunya bahasa resmi pemerintahan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Sumpah Pemuda menyatukan beragam daerah dan organisasi pemuda dalam identitas kebangsaan Indonesia yang satu."
+        }
+      ],
+      "key_concept": "Makna Sumpah Pemuda 1928",
+      "tip": "Tiga ikrar: satu tanah air, satu bangsa, satu bahasa."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-159",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Kesadaran berbangsa dan bernegara",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang kepala desa memprioritaskan pembangunan jalan penghubung antar dusun terpencil meski rumah keluarganya sendiri tidak berada di jalur itu. Sikap ini menunjukkan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengutamaan kepentingan umum dan rasa senasib sepenanggungan sebagai bangsa"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pelanggaran asas keadilan karena mengabaikan lingkungan tempat tinggalnya"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penolakan terhadap program pembangunan yang berasal dari pemerintah pusat"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ketidakmampuan kepala desa mengelola aspirasi keluarga besarnya"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Strategi menaikkan tarif angkutan desa secara sepihak"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pemimpin berkesadaran berbangsa mendahulukan kebutuhan publik yang paling mendesak dibandingkan kepentingan pribadi."
+        }
+      ],
+      "key_concept": "Kepentingan umum di atas pribadi",
+      "tip": "Ukur manfaat kolektif, bukan keuntungan personal."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-160",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Kesadaran berbangsa dan bernegara",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam sejarah pergerakan nasional, peralihan perjuangan dari bersifat kedaerahan ke bersifat nasional setelah lahirnya Budi Utomo dan Sarekat Islam ditandai oleh ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghentian seluruh upaya diplomatik dan pendidikan di wilayah jajahan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kembalinya sistem kepemimpinan lokal yang terpisah antar kerajaan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghapusan seluruh budaya lokal sebelum membentuk identitas nasional"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ketergantungan penuh pada dukungan militer asing untuk meraih kemerdekaan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penggunaan organisasi modern, pendidikan, dan kesadaran persatuan lintas daerah"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pergerakan nasional modern bertumpu pada organisasi terstruktur, pendidikan, pers, dan persatuan lintas suku/daerah."
+        }
+      ],
+      "key_concept": "Ciri pergerakan nasional modern",
+      "tip": "Kuncinya: terorganisasi, lintas daerah, berorientasi Indonesia merdeka."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-161",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Kesadaran berbangsa dan bernegara",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ketika terjadi bencana banjir di provinsi tetangga, respons yang paling mencerminkan kesadaran berbangsa adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu bantuan negara lain sebelum melakukan aksi solidaritas"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan barang bekas yang sudah tidak layak pakai agar gudang kosong"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggalang bantuan terkoordinasi sesuai kebutuhan pengungsi bersama lembaga resmi"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyebarkan foto korban tanpa izin demi meningkatkan pengikut media sosial"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyalahkan warga daerah terdampak karena dianggap lalai menjaga lingkungan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Solidaritas lintas daerah secara terkoordinasi menunjukkan rasa satu bangsa dalam suka maupun duka."
+        }
+      ],
+      "key_concept": "Solidaritas kebangsaan",
+      "tip": "Bantuan efektif: terkoordinasi, layak, sesuai kebutuhan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-162",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Kesadaran berbangsa dan bernegara",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Mengapa bahasa Indonesia berperan strategis dalam membangun kesadaran berbangsa di negara kepulauan?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus kewajiban mempelajari bahasa asing dalam kerja sama internasional"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menetapkan satu dialek tertentu sebagai ukuran tunggal kecerdasan warga"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membatasi hak warga daerah untuk menyampaikan aspirasi dalam musyawarah"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggantikan seluruh fungsi seni dan sastra tradisional di pelosok Nusantara"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjadi jembatan komunikasi pemersatu antarsuku tanpa menghilangkan bahasa daerah"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Bahasa Indonesia berfungsi sebagai bahasa pemersatu dan bahasa negara, sementara bahasa daerah tetap dilestarikan sebagai kekayaan budaya."
+        }
+      ],
+      "key_concept": "Fungsi pemersatu bahasa Indonesia",
+      "tip": "Persatuan nasional tetap menghormati keberagaman daerah."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-163",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Persatuan dan pengutamaan kepentingan bangsa",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam musyawarah pembangunan wilayah, dua kelompok warga berbeda pandangan soal lokasi taman. Sikap nasionalisme terbaik adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuka ruang dialog objektif berbasis data kebutuhan warga untuk mencapai mufakat"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menentukan lokasi secara tertutup tanpa melibatkan tokoh kedua kelompok"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membatalkan pembangunan taman karena dianggap terlalu banyak perbedaan pendapat"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memecah anggaran menjadi sangat kecil agar tidak ada pihak yang memprotes"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan kelompok dengan suara paling keras menentukan lokasi tanpa kajian"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Persatuan dibangun melalui dialog rasional dan musyawarah demi kemaslahatan terbesar masyarakat."
+        }
+      ],
+      "key_concept": "Musyawarah untuk persatuan",
+      "tip": "Hindari menang-kalah; cari solusi berbasis data dan dialog."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-164",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Persatuan dan pengutamaan kepentingan bangsa",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Menjelang pemilihan umum, perbedaan pilihan politik memicu perdebatan panas di grup percakapan lingkungan RT. Tindakan paling menjaga persatuan bangsa adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memperkeruh diskusi dengan membagikan kabar yang belum terverifikasi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melarang seluruh warga menggunakan hak pilihnya agar suasana tenang"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memihak satu calon menggunakan fasilitas resmi balai warga"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan warga agar menghargai perbedaan pilihan dan menjaga kerukunan bertetangga"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengeluarkan semua warga yang berbeda pilihan politik dari grup RT"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Perbedaan politik adalah wajar dalam demokrasi, namun persatuan dan kerukunan sosial harus tetap diutamakan."
+        }
+      ],
+      "key_concept": "Persatuan di tengah perbedaan politik",
+      "tip": "Hormati pilihan berbeda, jaga ruang sosial tetap sejuk."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-165",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Persatuan dan pengutamaan kepentingan bangsa",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Salah satu tujuan nasional yang tercantum dalam alinea keempat Pembukaan UUD 1945 yang berkaitan langsung dengan peran aktif Indonesia di dunia adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membentuk aliansi militer tertutup yang memusuhi blok negara lain"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menguasai wilayah negara tetangga yang memiliki sumber daya strategis"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyerahkan kebijakan ekonomi nasional sepenuhnya kepada lembaga asing"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut melaksanakan ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup hubungan diplomatik dengan seluruh negara di luar kawasan Asia"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pembukaan UUD 1945 menegaskan politik luar negeri bebas aktif untuk perdamaian abadi dan keadilan sosial."
+        }
+      ],
+      "key_concept": "Nasionalisme dan perdamaian dunia",
+      "tip": "Kunci: kemerdekaan, perdamaian abadi, keadilan sosial."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-166",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Persatuan dan pengutamaan kepentingan bangsa",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Konflik penguasaan lahan antara pendatang dan warga lokal di daerah transmigrasi berpotensi memecah belah. Langkah penyelesaian paling selaras dengan semangat kebangsaan adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyelesaikan secara adil melalui verifikasi hukum, mediasi partisipatif, dan pemberdayaan ekonomi bersama"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan konflik berlarut-larut hingga salah satu pihak mengalah sendiri"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusir seluruh pendatang tanpa memperhatikan dokumen kepemilikan yang sah"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup akses informasi publik terkait peta kepemilikan lahan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memenangkan salah satu kelompok berdasarkan kesamaan asal daerah dengan pejabat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Keadilan hukum dipadukan dengan dialog lintas kelompok memulihkan kepercayaan dan memperkuat kohesi nasional."
+        }
+      ],
+      "key_concept": "Penanganan konflik sosial lintas daerah",
+      "tip": "Prinsip utama: kepastian hukum + mediasi inklusif."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-167",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Persatuan dan pengutamaan kepentingan bangsa",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang tokoh masyarakat menolak ajakan provokasi untuk memboikot pedagang dari suku tertentu karena merasa tidak sejalan dengan nilai bangsa. Tindakan ini mencerminkan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penolakan terhadap kebebasan masyarakat memilih produk berkualitas"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ketidakpedulian terhadap dinamika persaingan usaha di pasar tradisional"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Komitmen menjaga persatuan nasional dan menolak diskriminasi berdasarkan identitas"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dukungan mutlak terhadap praktik monopoli perdagangan di daerah"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Upaya menyembunyikan masalah sosial tanpa mencari solusi ekonomi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Nasionalisme menolak segregasi ekonomi atau sosial berbasis suku karena seluruh warga memiliki hak setara."
+        }
+      ],
+      "key_concept": "Anti-diskriminasi demi persatuan",
+      "tip": "Semua warga berhak berusaha dan hidup aman setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-168",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Persatuan dan pengutamaan kepentingan bangsa",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Semboyan 'Bersatu kita teguh, bercerai kita runtuh' relevan dalam kehidupan modern Indonesia terutama ketika menghadapi ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tantangan bersama seperti krisis ekonomi, bencana alam, dan disinformasi digital"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Perbedaan selera kuliner dan musik di kalangan anak muda"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Variasi corak batik daerah yang dipamerkan di tingkat internasional"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kompetisi sehat antar klub olahraga nasional dalam kejuaraan resmi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pilihan jurusan pendidikan tinggi oleh siswa sesuai minat masing-masing"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Persatuan krusial untuk menghimpun kekuatan kolektif menghadapi ancaman dan krisis bersama."
+        }
+      ],
+      "key_concept": "Relevansi persatuan nasional",
+      "tip": "Bedakan keragaman positif dari perpecahan akibat krisis."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-169",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Nasionalisme dalam pelayanan publik",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Petugas loket kependudukan tetap melayani warga dari pulau terpencil dengan ramah dan setara tanpa membedakan logat daerah. Sikap tersebut menunjukkan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penerapan pelayanan khusus yang memprioritaskan warga pendatang di atas warga lokal"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keringanan prosedur administrasi tanpa memeriksa keabsahan dokumen"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Upaya mencari pujian agar segera mendapatkan promosi jabatan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pelayanan sebatas formalitas selama jam kerja belum berakhir"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Implementasi nilai nasionalisme berupa layanan non-diskriminatif bagi seluruh warga negara"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "ASN wajib memberi pelayanan publik yang adil dan setara tanpa membedakan suku, bahasa, agama, atau asal daerah."
+        }
+      ],
+      "key_concept": "Pelayanan publik non-diskriminatif",
+      "tip": "Setara dalam sikap, tertib dalam prosedur."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-170",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Nasionalisme dalam pelayanan publik",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dokter muda ASN yang bersedia ditempatkan di puskesmas perbatasan dengan fasilitas terbatas demi memenuhi hak kesehatan warga menunjukkan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penolakan terhadap pengembangan kompetensi medis modern"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengabdian nasionalisme nyata untuk pemerataan layanan negara di seluruh NKRI"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Upaya membangun praktik pribadi berbiaya tinggi di daerah terpencil"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keterpaksaan sementara sambil mencari cara pindah ke kota besar secepatnya"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ketidakmampuan bersaing di rumah sakit perkotaan besar"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kehadiran layanan negara di wilayah 3T memperkokoh rasa memiliki NKRI dan keadilan sosial."
+        }
+      ],
+      "key_concept": "Pemerataan pengabdian ASN",
+      "tip": "Layanan di daerah terpencil menjaga keutuhan bangsa."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-171",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Nasionalisme dalam pelayanan publik",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam menyusun formulir layanan publik nasional secara daring, instansi mempertimbangkan penggunaan bahasa Indonesia yang jelas serta akses bagi warga difabel. Langkah ini mencerminkan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Nasionalisme inklusif yang menjamin setiap warga negara memperoleh akses layanan setara"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pemborosan anggaran karena hanya sedikit pengguna yang membutuhkan akses khusus"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pembatasan layanan daring hanya bagi wilayah berjaringan internet cepat"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghapusan seluruh standar keamanan data untuk mempercepat pendaftaran"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kewajiban seluruh warga untuk mempelajari istilah teknis pemerintahan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Inklusivitas layanan memastikan tidak ada kelompok warga yang tertinggal dalam mengakses haknya."
+        }
+      ],
+      "key_concept": "Layanan publik inklusif",
+      "tip": "Bahasa jelas + aksesibilitas = layanan berkeadilan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-172",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Nasionalisme dalam pelayanan publik",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat seorang pejabat daerah didorong oleh tokoh lokal untuk memprioritaskan pembangunan proyek hanya di kampung halaman tokoh tersebut meski daerah lain lebih membutuhkan, sikap ASN berjiwa nasionalis adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyerahkan keputusan anggaran sepenuhnya kepada satu tokoh daerah"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan kajian prioritas berbasis kebutuhan dan pemerataan sesuai perencanaan pembangunan resmi"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyetujui permintaan tersebut diam-diam demi menghindari gesekan politik"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghentikan seluruh proyek pembangunan daerah pada tahun berjalan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membagikan anggaran secara acak agar tidak perlu menyusun kajian teknis"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Nasionalisme menuntut keberpihakan pada keadilan dan pemerataan seluruh warga, bukan patronase kedaerahan."
+        }
+      ],
+      "key_concept": "Pemerataan pembangunan vs patronase",
+      "tip": "Gunakan kajian data objektif dan rencana resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-173",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Nasionalisme dalam pelayanan publik",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Sebuah unit layanan pertanahan menyederhanakan alur birokrasi agar petani kecil dapat mengurus sertifikat secara transparan tanpa perantara. Manfaat kebangsaan utamanya adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengurangi kewajiban warga untuk memverifikasi batas tanah"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan ruang diskresi penuh kepada petugas tanpa pengawasan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus fungsi pencatatan arsip resmi pemerintah"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meningkatkan kepercayaan rakyat terhadap negara dan kepastian hukum warga"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menaikkan tarif resmi agar jumlah pemohon berkurang"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pelayanan bersih dan mudah menumbuhkan kepercayaan publik sebagai fondasi persatuan nasional."
+        }
+      ],
+      "key_concept": "Trust publik terhadap negara",
+      "tip": "Birokrasi bersih memperkuat ikatan rakyat dan negara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-174",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Nasionalisme dalam pelayanan publik",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Penggunaan bahasa Indonesia yang santun dan sesuai kaidah dalam surat resmi kepada masyarakat mencerminkan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kewajiban menggunakan istilah asing agar surat terlihat profesional"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghargaan terhadap martabat bahasa negara dan keterbukaan layanan publik"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penolakan terhadap budaya daerah setempat dalam komunikasi informal"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Upaya memperumit informasi agar warga bergantung pada petugas"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengabaian terhadap kebutuhan warga yang membutuhkan penjelasan cepat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Bahasa negara yang tertib dalam tata naskah dinas memperkuat identitas nasional dan kejelasan komunikasi publik."
+        }
+      ],
+      "key_concept": "Bahasa negara dalam layanan",
+      "tip": "Bahasa resmi harus lugas, santun, dan baku."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-175",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Wawasan kebangsaan menghadapi tantangan global",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Arus globalisasi memudahkan masuknya budaya populer asing. Sikap wawasan kebangsaan yang tepat bagi generasi muda adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membatasi akses pendidikan internasional bagi pelajar berprestasi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak seluruh teknologi dan informasi dari luar negeri tanpa kecuali"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meninggalkan tradisi lokal karena dianggap menghambat pergaulan dunia"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyaring secara kritis dengan menyerap hal positif dan tetap mengakar pada nilai Pancasila"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengadopsi seluruh tren luar negeri termasuk yang bertentangan dengan norma bangsa"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Filter kebangsaan (Pancasila) memungkinkan bangsa maju di kancah global tanpa kehilangan jati diri."
+        }
+      ],
+      "key_concept": "Sikap selektif terhadap globalisasi",
+      "tip": "Formula tepat: terbuka pada kemajuan, kokoh pada jati diri."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-176",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Wawasan kebangsaan menghadapi tantangan global",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Serbuan konten algoritma media sosial global dapat melemahkan minat generasi muda terhadap sejarah lokal. Langkah strategis paling berkelanjutan adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus pelajaran sejarah dari kurikulum pendidikan formal"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan generasi muda kehilangan pemahaman sejarah karena dianggap tak relevan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melarang seluruh warga negara menggunakan internet dan media sosial"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengganti narasi sejarah nasional dengan kisah fiksi negara lain"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengemas sejarah dan budaya Indonesia secara kreatif dalam format digital yang menarik dan akurat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Adaptasi kreatif di ruang digital menjaga relevansi identitas kebangsaan di tengah persaingan informasi global."
+        }
+      ],
+      "key_concept": "Diplomasi budaya digital",
+      "tip": "Lawan banjir konten asing dengan karya lokal bermutu."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-177",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Wawasan kebangsaan menghadapi tantangan global",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di era perdagangan bebas, kedaulatan pangan nasional menjadi bagian penting wawasan kebangsaan karena ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melarang inovasi benih unggul dari kerja sama riset internasional"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mewajibkan Indonesia menghentikan ekspor seluruh komoditas pertanian"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengganti seluruh lahan industri dengan sawah tanpa kajian tata ruang"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup akses informasi harga pangan bagi petani lokal"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengurangi kerentanan bangsa terhadap gejolak harga dan ketergantungan impor pangan global"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Ketahanan pangan menopang stabilitas ekonomi, sosial, dan kemandirian politik negara."
+        }
+      ],
+      "key_concept": "Kedaulatan pangan nasional",
+      "tip": "Kemandirian pangan = ketahanan strategis bangsa."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-178",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Wawasan kebangsaan menghadapi tantangan global",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang ASN yang menghadiri forum kerja sama internasional tetap menyuarakan kepentingan perlindungan pekerja migran Indonesia secara bermartabat. Hal ini menunjukkan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Diplomasi kebangsaan yang melindungi warga negara tanpa melanggar etika internasional"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Upaya mengintervensi urusan dalam negeri negara mitra secara sepihak"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengabaian terhadap standar hak asasi manusia universal"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sikap menutup diri dari kesepakatan kerja sama lintas negara"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Prioritas menjaga citra pribadi dibanding keselamatan warga negara"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Melindungi segenap bangsa Indonesia termasuk warga di luar negeri adalah amanat konstitusi dalam pergaulan global."
+        }
+      ],
+      "key_concept": "Perlindungan WNI di forum global",
+      "tip": "Berlandaskan konstitusi dan penghormatan hukum internasional."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-179",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Wawasan kebangsaan menghadapi tantangan global",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Fenomena 'brain drain' atau banyaknya talenta unggul yang memilih berkarier permanen di luar negeri perlu direspons negara secara kebangsaan dengan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menciptakan ekosistem riset, meritokrasi, dan penghargaan kerja yang kompetitif di dalam negeri"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencabut hak kewarganegaraan setiap lulusan yang menempuh studi di luar negeri"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus program beasiswa pendidikan luar negeri sepenuhnya"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melarang perguruan tinggi bekerja sama dengan kampus luar negeri"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memaksa seluruh pelajar kembali tanpa menyediakan ruang pengabdian yang layak"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Menarik dan menjaga talenta bangsa membutuhkan ekosistem produktif, adil, dan terbuka bagi inovasi."
+        }
+      ],
+      "key_concept": "Pengelolaan talenta diaspora",
+      "tip": "Solusi struktural: perbaiki ekosistem dan meritokrasi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-NAS-180",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "subcompetency": "Wawasan kebangsaan menghadapi tantangan global",
+    "indicator": "Mengamalkan nilai nasionalisme dalam konteks kebangsaan dan pelayanan publik",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam menghadapi isu perubahan iklim global, bentuk kontribusi nasionalis warga negara yang paling relevan adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu seluruh negara industri menyelesaikan masalah lingkungan terlebih dahulu"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membakar sampah di area terbuka agar biaya pengangkutan berkurang"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap pencemaran lokal bukan bagian dari tanggung jawab warga"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghemat energi, mengurangi sampah plastik, dan menjaga kelestarian lingkungan tanah air"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak seluruh kebijakan energi terbarukan demi mempertahankan kebiasaan lama"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Menjaga bumi tanah air dari kerusakan lingkungan merupakan bentuk nyata cinta tanah air di abad ke-21."
+        }
+      ],
+      "key_concept": "Ekologi dan cinta tanah air",
+      "tip": "Aksi lokal menjaga keberlanjutan masa depan bangsa."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

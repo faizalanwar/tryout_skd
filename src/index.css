@@ -1,0 +1,432 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Material Design 3 Color Tokens — Light Scheme (Seed: #0F4C5C) */
+  --md-sys-color-primary: #0F4C5C;
+  --md-sys-color-on-primary: #FFFFFF;
+  --md-sys-color-primary-container: #C4E7F1;
+  --md-sys-color-on-primary-container: #001F26;
+
+  --md-sys-color-secondary: #4B6269;
+  --md-sys-color-on-secondary: #FFFFFF;
+  --md-sys-color-secondary-container: #CEE7EE;
+  --md-sys-color-on-secondary-container: #061E24;
+
+  --md-sys-color-tertiary: #7A541F;
+  --md-sys-color-on-tertiary: #FFFFFF;
+  --md-sys-color-tertiary-container: #FFE0B7;
+  --md-sys-color-on-tertiary-container: #2B1700;
+
+  --md-sys-color-error: #B3261E;
+  --md-sys-color-on-error: #FFFFFF;
+  --md-sys-color-error-container: #F9DEDC;
+  --md-sys-color-on-error-container: #410E0B;
+
+  --md-sys-color-surface: #F6FAFB;
+  --md-sys-color-surface-dim: #D6DBDD;
+  --md-sys-color-surface-bright: #F6FAFB;
+  --md-sys-color-surface-container-lowest: #FFFFFF;
+  --md-sys-color-surface-container-low: #F0F5F6;
+  --md-sys-color-surface-container: #E9EFF1;
+  --md-sys-color-surface-container-high: #E3E9EB;
+  --md-sys-color-surface-container-highest: #DDE4E6;
+  --md-sys-color-on-surface: #171D1F;
+  --md-sys-color-on-surface-variant: #40484B;
+
+  --md-sys-color-outline: #70787C;
+  --md-sys-color-outline-variant: #C2C9CC;
+
+  --md-sys-color-inverse-surface: #2C3133;
+  --md-sys-color-inverse-on-surface: #EEF2F4;
+  --md-sys-color-inverse-primary: #8FD0E2;
+
+  /* MD3 Shape Tokens */
+  --md-sys-shape-corner-extra-small: 4px;
+  --md-sys-shape-corner-small: 8px;
+  --md-sys-shape-corner-medium: 12px;
+  --md-sys-shape-corner-large: 16px;
+  --md-sys-shape-corner-extra-large: 28px;
+  --md-sys-shape-corner-full: 9999px;
+
+  /* MD3 Motion Tokens */
+  --md-sys-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --md-sys-motion-easing-emphasized-decel: cubic-bezier(0.05, 0.7, 0.1, 1);
+  --md-sys-motion-duration-short: 180ms;
+  --md-sys-motion-duration-medium: 280ms;
+
+  /* Safe-area CSS vars */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+html.dark {
+  color-scheme: dark;
+
+  /* Material Design 3 Color Tokens — Dark Scheme (Seed: #0F4C5C) */
+  --md-sys-color-primary: #8FD0E2;
+  --md-sys-color-on-primary: #003542;
+  --md-sys-color-primary-container: #004E5F;
+  --md-sys-color-on-primary-container: #C4E7F1;
+
+  --md-sys-color-secondary: #B2CBD2;
+  --md-sys-color-on-secondary: #1D343A;
+  --md-sys-color-secondary-container: #334A51;
+  --md-sys-color-on-secondary-container: #CEE7EE;
+
+  --md-sys-color-tertiary: #F0C07C;
+  --md-sys-color-on-tertiary: #442B00;
+  --md-sys-color-tertiary-container: #5F4008;
+  --md-sys-color-on-tertiary-container: #FFE0B7;
+
+  --md-sys-color-error: #FFB4AB;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #93000A;
+  --md-sys-color-on-error-container: #FFDAD6;
+
+  --md-sys-color-surface: #0F1517;
+  --md-sys-color-surface-dim: #0B1012;
+  --md-sys-color-surface-bright: #343A3D;
+  --md-sys-color-surface-container-lowest: #161D20;
+  --md-sys-color-surface-container-low: #1B2326;
+  --md-sys-color-surface-container: #20292D;
+  --md-sys-color-surface-container-high: #273135;
+  --md-sys-color-surface-container-highest: #313C41;
+  --md-sys-color-on-surface: #E1E7E9;
+  --md-sys-color-on-surface-variant: #B3BEC2;
+
+  --md-sys-color-outline: #7D898D;
+  --md-sys-color-outline-variant: #374347;
+
+  --md-sys-color-inverse-surface: #E1E7E9;
+  --md-sys-color-inverse-on-surface: #2C3133;
+  --md-sys-color-inverse-primary: #0F4C5C;
+}
+
+/* Dark overrides for hardcoded semantic Tailwind utilities (keeps SVG .diagram-frame white) */
+html.dark .bg-white:not(.diagram-frame) {
+  background-color: var(--md-sys-color-surface-container-lowest) !important;
+}
+html.dark .bg-white\/90 {
+  background-color: rgba(22, 29, 32, 0.92) !important;
+}
+html.dark .bg-white\/95 {
+  background-color: rgba(22, 29, 32, 0.95) !important;
+}
+html.dark .diagram-frame {
+  background-color: #FFFFFF !important;
+  color: #171D1F;
+}
+html.dark .diagram-frame figcaption {
+  color: #40484B;
+}
+
+html.dark .bg-teal-50,
+html.dark .bg-teal-50\/50,
+html.dark .bg-teal-50\/60,
+html.dark .bg-teal-50\/70 {
+  background-color: rgba(15, 76, 92, 0.34) !important;
+}
+html.dark .border-teal-200,
+html.dark .border-teal-200\/80 {
+  border-color: rgba(143, 208, 226, 0.32) !important;
+}
+html.dark .text-teal-700,
+html.dark .text-teal-800,
+html.dark .text-teal-900 {
+  color: #A7DCEB !important;
+}
+
+html.dark .bg-emerald-50,
+html.dark .bg-emerald-50\/60,
+html.dark .bg-emerald-50\/80,
+html.dark .bg-emerald-100 {
+  background-color: rgba(16, 102, 71, 0.30) !important;
+}
+html.dark .border-emerald-200,
+html.dark .border-emerald-300 {
+  border-color: rgba(110, 231, 183, 0.34) !important;
+}
+html.dark .text-emerald-700,
+html.dark .text-emerald-800,
+html.dark .text-emerald-900,
+html.dark .text-emerald-950 {
+  color: #86EFAC !important;
+}
+
+html.dark .bg-amber-50,
+html.dark .bg-amber-50\/60,
+html.dark .bg-amber-50\/70,
+html.dark .bg-amber-50\/80,
+html.dark .bg-amber-50\/90,
+html.dark .bg-amber-100,
+html.dark .hover\:bg-amber-100:hover {
+  background-color: rgba(146, 90, 14, 0.30) !important;
+}
+html.dark .border-amber-200,
+html.dark .border-amber-300,
+html.dark .border-amber-400 {
+  border-color: rgba(251, 191, 36, 0.38) !important;
+}
+html.dark .text-amber-700,
+html.dark .text-amber-800,
+html.dark .text-amber-900,
+html.dark .text-amber-950 {
+  color: #FCD34D !important;
+}
+
+html.dark .bg-rose-50,
+html.dark .bg-rose-50\/40,
+html.dark .bg-rose-50\/70,
+html.dark .bg-rose-100,
+html.dark .hover\:bg-rose-50:hover,
+html.dark .hover\:bg-rose-100:hover {
+  background-color: rgba(159, 18, 57, 0.28) !important;
+}
+html.dark .border-rose-200,
+html.dark .border-rose-300 {
+  border-color: rgba(253, 164, 175, 0.38) !important;
+}
+html.dark .text-rose-700,
+html.dark .text-rose-800,
+html.dark .text-rose-900 {
+  color: #FDA4AF !important;
+}
+
+html.dark .bg-sky-50 {
+  background-color: rgba(12, 74, 110, 0.34) !important;
+}
+html.dark .border-sky-200 {
+  border-color: rgba(125, 211, 252, 0.32) !important;
+}
+html.dark .text-sky-900 {
+  color: #BAE6FD !important;
+}
+
+html.dark .bg-slate-100 {
+  background-color: rgba(51, 65, 85, 0.55) !important;
+}
+html.dark .border-slate-200 {
+  border-color: rgba(148, 163, 184, 0.3) !important;
+}
+html.dark .text-slate-800 {
+  color: #E2E8F0 !important;
+}
+
+html.dark .fc-back {
+  background-image: linear-gradient(to bottom, rgba(15, 76, 92, 0.42), var(--md-sys-color-surface-container-lowest)) !important;
+}
+
+html.dark select option {
+  background-color: var(--md-sys-color-surface-container-low);
+  color: var(--md-sys-color-on-surface);
+}
+
+/* Fix Tailwind v3 skipped opacity modifiers on CSS-var colors (light & dark) */
+.border-md-outline-variant\/60,
+.border-md-outline-variant\/70,
+.border-md-outline-variant\/80 {
+  border-color: var(--md-sys-color-outline-variant);
+}
+.divide-md-outline-variant\/50 > :not([hidden]) ~ :not([hidden]) {
+  border-color: var(--md-sys-color-outline-variant);
+}
+.border-md-primary\/30,
+.hover\:border-md-primary\/50:hover,
+.hover\:border-md-primary\/60:hover {
+  border-color: var(--md-sys-color-primary);
+}
+.bg-md-surface-container-lowest\/80 {
+  background-color: var(--md-sys-color-surface-container-lowest);
+}
+.bg-md-surface-container\/60 {
+  background-color: var(--md-sys-color-surface-container);
+}
+.bg-md-primary-container\/70,
+.hover\:bg-md-primary-container\/40:hover,
+.hover\:bg-md-primary-container\/50:hover {
+  background-color: var(--md-sys-color-primary-container);
+}
+.bg-md-tertiary-container\/70 {
+  background-color: var(--md-sys-color-tertiary-container);
+}
+.bg-md-error-container\/60 {
+  background-color: var(--md-sys-color-error-container);
+}
+.bg-md-primary\/15 {
+  background-color: var(--md-sys-color-secondary-container);
+}
+.text-md-on-primary-container\/80 {
+  color: var(--md-sys-color-on-primary-container);
+  opacity: 0.82;
+}
+.text-muted\/60 {
+  color: var(--md-sys-color-on-surface-variant);
+  opacity: 0.65;
+}
+.bg-ink\/40 {
+  background-color: rgba(0, 0, 0, 0.45);
+}
+.bg-ink\/50 {
+  background-color: rgba(0, 0, 0, 0.55);
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    width: 100%;
+    background-color: var(--md-sys-color-surface);
+    color: var(--md-sys-color-on-surface);
+    font-family: 'Roboto', 'Segoe UI', 'Helvetica Neue', Arial, system-ui, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  button,
+  a,
+  select,
+  input {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.safe-bottom {
+  padding-bottom: max(0.5rem, var(--safe-bottom));
+}
+
+.safe-top {
+  padding-top: max(0.5rem, var(--safe-top));
+}
+
+.question-prose {
+  font-size: 0.96875rem;
+  line-height: 1.65;
+  color: var(--md-sys-color-on-surface);
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.question-prose p + p {
+  margin-top: 0.65rem;
+}
+
+/* MD3 state layer feedback (WebView-friendly, no heavy shadows) */
+.md-state {
+  position: relative;
+  overflow: hidden;
+  transition:
+    background-color var(--md-sys-motion-duration-short) var(--md-sys-motion-easing-standard),
+    border-color var(--md-sys-motion-duration-short) var(--md-sys-motion-easing-standard),
+    transform 120ms var(--md-sys-motion-easing-standard);
+}
+
+.md-state:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+/* MD3 surface card defaults */
+.md-card {
+  background-color: var(--md-sys-color-surface-container-lowest);
+  border: 1px solid var(--md-sys-color-outline-variant);
+  border-radius: var(--md-sys-shape-corner-large);
+}
+
+.md-card-tonal {
+  background-color: var(--md-sys-color-surface-container-low);
+  border-radius: var(--md-sys-shape-corner-large);
+}
+
+/* Smooth thin scrollbars for WebView / desktop */
+.thin-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: var(--md-sys-color-outline-variant);
+  border-radius: 999px;
+}
+
+/* 3D Flashcard flip */
+.fc-scene {
+  perspective: 1200px;
+}
+.fc-card {
+  position: relative;
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.fc-card.is-flipped {
+  transform: rotateY(180deg);
+}
+.fc-face {
+  grid-area: 1 / 1;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.fc-back {
+  transform: rotateY(180deg);
+}
+@media (prefers-reduced-motion: reduce) {
+  .fc-card {
+    transition: none;
+  }
+}
+
+/* Smart TV / D-pad Remote Accessibility & Overscan */
+:focus-visible {
+  outline: 3px solid var(--md-sys-color-primary);
+  outline-offset: 2px;
+}
+
+html.is-tv body {
+  overflow-x: hidden;
+}
+
+html.is-tv :focus {
+  outline: 3px solid var(--md-sys-color-primary) !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 6px rgba(15, 76, 92, 0.22);
+}
+
+html.is-tv.dark :focus {
+  box-shadow: 0 0 0 6px rgba(143, 208, 226, 0.30);
+}
+
+html.is-tv .question-prose {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* TV mode forces desktop sidebar only on TV/landscape screens (never crush mobile) */
+@media (min-width: 768px) {
+  html.is-tv {
+    font-size: 18px;
+  }
+  html.is-tv .tv-overscan {
+    padding-left: max(28px, 2.5vw);
+    padding-right: max(28px, 2.5vw);
+  }
+  html.is-tv .tv-sidebar {
+    display: flex !important;
+  }
+  html.is-tv .tv-bottom-nav {
+    display: none !important;
+  }
+  html.is-tv .tv-main {
+    padding-left: 15rem !important;
+    padding-bottom: 2rem !important;
+  }
+  html.is-tv .tv-content {
+    max-width: 1680px !important;
+  }
+}

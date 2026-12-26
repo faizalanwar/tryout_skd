@@ -1,0 +1,3642 @@
+[
+  {
+    "id": "TKP-PP-201",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima menit sebelum loket tutup, seorang ibu lansia tiba dari desa jauh untuk mengurus surat keterangan darurat rumah sakit, namun satu berkas fotokopi kurang."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan berkas kurang dengan sopan dan meminta beliau kembali besok pagi membawa fotokopi."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melayani verifikasi awal sekarang, membantu fotokopi bila tersedia atau memberi akses prioritas esok pagi dengan catatan jelas agar beliau tidak mengantre ulang."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap memeriksa berkas utama dan memberikan nomor antrean prioritas untuk besok pagi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyuruh beliau mencari tempat fotokopi di luar dan menerima bila sempat kembali."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak melayani karena jam operasional loket hampir berakhir."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 4,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → A(3) → D(2) → E(1)**.\n\nSkor 5 memadukan empati tinggi, solusi praktis segera, dan tetap taat prosedur verifikasi."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-202",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Warga dengan gangguan pendengaran tampak bingung membaca petunjuk alur antrean di ruang tunggu pelayanan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkannya karena petunjuk sudah ditempel cukup besar di dinding."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu hingga warga tersebut bertanya langsung ke meja informasi."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghampiri dengan ramah, berkomunikasi melalui tulisan jelas atau media visual, lalu mendampingi hingga ia memahami alur loket."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan selebaran alur layanan dan menunjuk arah loket secara ramah."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta rekan lain yang tidak sibuk untuk membantu menjelaskan."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 5,
+      "D": 4,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → E(3) → B(2) → A(1)**.\n\nLayanan inklusif proaktif memberi bantuan komunikasi langsung tanpa menunggu warga kebingungan lebih lama."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-203",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Sistem antrean daring mengalami gangguan selama dua jam sehingga ruang tunggu dipadati warga yang mulai gelisah."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap duduk di loket sambil sesekali menjawab warga yang datang bertanya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan gangguan ke tim TI dan menunggu instruksi atasan sebelum memberi tahu warga."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera mengumumkan penyebab serta estimasi waktu pulih, beralih sementara ke antrean manual tertib, dan berkoordinasi dengan tim TI."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengumumkan adanya gangguan sistem dan meminta warga mengambil nomor manual."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup loket sementara tanpa memberikan penjelasan apa pun kepada warga."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 3,
+      "C": 5,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → B(3) → A(2) → E(1)**.\n\nTransparansi kondisi, mitigasi antrean manual, dan koordinasi teknis menjaga kepercayaan publik."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-204",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang pemohon marah keras di loket karena merasa dokumennya diproses lebih lama daripada pemohon lain yang datang belakangan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta petugas keamanan berjaga sambil menyuruh warga mengecilkan suara."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta maaf atas ketidaknyamanan dan segera mengecek posisi berkas pemohon di sistem."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas dengan nada tinggi bahwa warga tidak memahami aturan kantor."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan urutan prosedur pemrosesan standar secara tenang."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menenangkan dengan nada empatik, memeriksa status kedua berkas secara transparan, dan menjelaskan perbedaan kelengkapan atau jalur prosedur secara jelas."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 4,
+      "C": 1,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → B(4) → D(3) → A(2) → C(1)**.\n\nPenanganan keluhan efektif menggabungkan empati, verifikasi fakta, dan penjelasan transparan."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-205",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Anda mengetahui ada kerabat jauh ikut mengantre dan diam-diam meminta didahulukan dalam antrean layanan perizinan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memintanya tetap mengikuti antrean normal sambil menyapanya singkat."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengalihkan proses layanannya kepada rekan loket lain agar tidak canggung."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak dengan sopan, menjelaskan komitmen keadilan antrean bagi seluruh warga, lalu melayaninya tepat sesuai nomor urut."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendahulukannya secara diam-diam karena merasa sungkan terhadap keluarga."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyuruhnya menunggu sampai antrean sepi baru diproses di akhir jam."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → B(3) → E(2) → D(1)**.\n\nKeadilan tanpa diskriminasi menempatkan semua warga setara pada nomor antrean."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-206",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang warga kurang memahami bahasa Indonesia formal pada formulir pendaftaran layanan kesehatan daerah."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan poin-poin utama formulir lalu mempersilakan warga mengisinya sendiri."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan contoh formulir yang sudah terisi agar mudah ditiru."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membantu menjelaskan setiap poin formulir dengan bahasa sederhana yang mudah dipahami tanpa mengarahkan pilihan pribadi warga."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan warga meminta bantuan pengunjung lain di ruang tunggu."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memintanya pulang terlebih dahulu dan kembali bersama penerjemah."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → B(3) → D(2) → E(1)**.\n\nKomunikasi adaptif dan jelas membantu warga mengakses hak layanan publiknya dengan benar."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-207",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Anda menemukan informasi tarif layanan di papan pengumuman ruang tunggu masih menampilkan tarif lama yang sudah turun."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan temuan ke bagian umum dan langsung menyampaikan tarif baru kepada setiap pemohon."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menempel catatan sementara berisi tarif terbaru di samping papan lama."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera melaporkan kepada atasan, menutup atau memperbarui papan pengumuman dengan tarif terbaru yang sah, dan memastikan warga membayar sesuai aturan baru."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya mengoreksi saat ada warga yang menanyakan selisih biaya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan papan lama karena bukan tanggung jawab langsung meja Anda."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → B(3) → D(2) → E(1)**.\n\nKeterbukaan informasi akurat melindungi hak warga dan mencegah kesalahpahaman biaya."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-208",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat jam istirahat, masih terdapat tiga pemohon penyandang disabilitas fisik yang menunggu dokumen siap cetak karena tadi sempat kendala printer."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meninggalkan loket tepat waktu tanpa memberi kabar status cetak dokumen."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta mereka menunggu di ruang tunggu hingga pukul 13.00 WIB."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan dengan sopan bahwa proses dilanjutkan tepat setelah jam istirahat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berkoordinasi dengan rekan untuk mengatur giliran istirahat sehingga dokumen warga disabilitas tetap diselesaikan tanpa menunggu terlalu lama."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyelesaikan pencetakan satu dokumen dahulu lalu beristirahat bergantian."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "D": 5,
+      "E": 4
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → E(4) → C(3) → B(2) → A(1)**.\n\nPelayanan responsif mengutamakan kelompok rentan melalui pengaturan tim yang fleksibel."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-209",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Masyarakat mengeluhkan waktu tunggu pengurusan surat pindah terlalu lama melalui kolom ulasan daring instansi."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat ulasan tersebut untuk dibahas dalam rapat evaluasi bulanan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus atau mengabaikan ulasan negatif agar penilaian kantor tetap tinggi."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat keluhan, mengevaluasi titik hambatan bersama tim, membalas ulasan secara santun disertai langkah perbaikan, dan memantau waktu layanan mingguan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas ulasan dengan ucapan terima kasih dan meneruskannya ke kepala seksi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas dengan tautan standar operasional prosedur resmi."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 1,
+      "C": 5,
+      "D": 4,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → A(3) → E(2) → B(1)**.\n\nUmpan balik publik menjadi peluang perbaikan terukur bila direspons terbuka dan ditindaklanjuti."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-210",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pemohon usaha mikro kesulitan mengunggah dokumen pada aplikasi layanan karena ukuran berkas terlalu besar."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memandu langsung cara memperkecil ukuran berkas hingga berhasil unggah serta mengusulkan penambahan fitur kompres otomatis pada tim pengembang."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan brosur panduan teknis agar pemohon mencoba ulang di rumah."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak berkas begitu saja karena tidak sesuai spesifikasi unggah."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membantu memperkecil ukuran berkas pemohon agar pengajuan segera masuk."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan batas ukuran berkas dan aplikasi gratis yang dapat digunakan."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 2,
+      "C": 1,
+      "D": 4,
+      "E": 3
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → D(4) → E(3) → B(2) → C(1)**.\n\nSkor 5 menyelesaikan kendala warga sekaligus memberi usulan perbaikan sistem jangka panjang."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-211",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, lima menit sebelum loket tutup, seorang ibu lansia tiba dari desa jauh untuk mengurus surat keterangan darurat rumah sakit, namun satu berkas fotokopi kurang."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan berkas kurang dengan sopan dan meminta beliau kembali besok pagi membawa fotokopi."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melayani verifikasi awal sekarang, membantu fotokopi bila tersedia atau memberi akses prioritas esok pagi dengan catatan jelas agar beliau tidak mengantre ulang."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyuruh beliau mencari tempat fotokopi di luar dan menerima bila sempat kembali."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak melayani karena jam operasional loket hampir berakhir."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap memeriksa berkas utama dan memberikan nomor antrean prioritas untuk besok pagi."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → A(3) → C(2) → D(1)**.\n\nSkor 5 memadukan empati tinggi, solusi praktis segera, dan tetap taat prosedur verifikasi."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-212",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, warga dengan gangguan pendengaran tampak bingung membaca petunjuk alur antrean di ruang tunggu pelayanan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkannya karena petunjuk sudah ditempel cukup besar di dinding."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta rekan lain yang tidak sibuk untuk membantu menjelaskan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghampiri dengan ramah, berkomunikasi melalui tulisan jelas atau media visual, lalu mendampingi hingga ia memahami alur loket."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan selebaran alur layanan dan menunjuk arah loket secara ramah."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu hingga warga tersebut bertanya langsung ke meja informasi."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 3,
+      "C": 5,
+      "D": 4,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → B(3) → E(2) → A(1)**.\n\nLayanan inklusif proaktif memberi bantuan komunikasi langsung tanpa menunggu warga kebingungan lebih lama."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-213",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, sistem antrean daring mengalami gangguan selama dua jam sehingga ruang tunggu dipadati warga yang mulai gelisah."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup loket sementara tanpa memberikan penjelasan apa pun kepada warga."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap duduk di loket sambil sesekali menjawab warga yang datang bertanya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengumumkan adanya gangguan sistem dan meminta warga mengambil nomor manual."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan gangguan ke tim TI dan menunggu instruksi atasan sebelum memberi tahu warga."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera mengumumkan penyebab serta estimasi waktu pulih, beralih sementara ke antrean manual tertib, dan berkoordinasi dengan tim TI."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → D(3) → B(2) → A(1)**.\n\nTransparansi kondisi, mitigasi antrean manual, dan koordinasi teknis menjaga kepercayaan publik."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-214",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, seorang pemohon marah keras di loket karena merasa dokumennya diproses lebih lama daripada pemohon lain yang datang belakangan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta maaf atas ketidaknyamanan dan segera mengecek posisi berkas pemohon di sistem."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas dengan nada tinggi bahwa warga tidak memahami aturan kantor."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta petugas keamanan berjaga sambil menyuruh warga mengecilkan suara."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menenangkan dengan nada empatik, memeriksa status kedua berkas secara transparan, dan menjelaskan perbedaan kelengkapan atau jalur prosedur secara jelas."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan urutan prosedur pemrosesan standar secara tenang."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 2,
+      "D": 5,
+      "E": 3
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → A(4) → E(3) → C(2) → B(1)**.\n\nPenanganan keluhan efektif menggabungkan empati, verifikasi fakta, dan penjelasan transparan."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-215",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, anda mengetahui ada kerabat jauh ikut mengantre dan diam-diam meminta didahulukan dalam antrean layanan perizinan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendahulukannya secara diam-diam karena merasa sungkan terhadap keluarga."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyuruhnya menunggu sampai antrean sepi baru diproses di akhir jam."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memintanya tetap mengikuti antrean normal sambil menyapanya singkat."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak dengan sopan, menjelaskan komitmen keadilan antrean bagi seluruh warga, lalu melayaninya tepat sesuai nomor urut."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengalihkan proses layanannya kepada rekan loket lain agar tidak canggung."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 5,
+      "E": 3
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → C(4) → E(3) → B(2) → A(1)**.\n\nKeadilan tanpa diskriminasi menempatkan semua warga setara pada nomor antrean."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-216",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, seorang warga kurang memahami bahasa Indonesia formal pada formulir pendaftaran layanan kesehatan daerah."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan warga meminta bantuan pengunjung lain di ruang tunggu."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membantu menjelaskan setiap poin formulir dengan bahasa sederhana yang mudah dipahami tanpa mengarahkan pilihan pribadi warga."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan contoh formulir yang sudah terisi agar mudah ditiru."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memintanya pulang terlebih dahulu dan kembali bersama penerjemah."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan poin-poin utama formulir lalu mempersilakan warga mengisinya sendiri."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 5,
+      "C": 3,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → C(3) → A(2) → D(1)**.\n\nKomunikasi adaptif dan jelas membantu warga mengakses hak layanan publiknya dengan benar."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-217",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, anda menemukan informasi tarif layanan di papan pengumuman ruang tunggu masih menampilkan tarif lama yang sudah turun."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menempel catatan sementara berisi tarif terbaru di samping papan lama."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan temuan ke bagian umum dan langsung menyampaikan tarif baru kepada setiap pemohon."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera melaporkan kepada atasan, menutup atau memperbarui papan pengumuman dengan tarif terbaru yang sah, dan memastikan warga membayar sesuai aturan baru."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan papan lama karena bukan tanggung jawab langsung meja Anda."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya mengoreksi saat ada warga yang menanyakan selisih biaya."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → A(3) → E(2) → D(1)**.\n\nKeterbukaan informasi akurat melindungi hak warga dan mencegah kesalahpahaman biaya."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-218",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, saat jam istirahat, masih terdapat tiga pemohon penyandang disabilitas fisik yang menunggu dokumen siap cetak karena tadi sempat kendala printer."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta mereka menunggu di ruang tunggu hingga pukul 13.00 WIB."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berkoordinasi dengan rekan untuk mengatur giliran istirahat sehingga dokumen warga disabilitas tetap diselesaikan tanpa menunggu terlalu lama."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meninggalkan loket tepat waktu tanpa memberi kabar status cetak dokumen."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyelesaikan pencetakan satu dokumen dahulu lalu beristirahat bergantian."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan dengan sopan bahwa proses dilanjutkan tepat setelah jam istirahat."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 5,
+      "C": 1,
+      "D": 4,
+      "E": 3
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → D(4) → E(3) → A(2) → C(1)**.\n\nPelayanan responsif mengutamakan kelompok rentan melalui pengaturan tim yang fleksibel."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-219",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, masyarakat mengeluhkan waktu tunggu pengurusan surat pindah terlalu lama melalui kolom ulasan daring instansi."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas dengan tautan standar operasional prosedur resmi."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat ulasan tersebut untuk dibahas dalam rapat evaluasi bulanan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat keluhan, mengevaluasi titik hambatan bersama tim, membalas ulasan secara santun disertai langkah perbaikan, dan memantau waktu layanan mingguan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas ulasan dengan ucapan terima kasih dan meneruskannya ke kepala seksi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus atau mengabaikan ulasan negatif agar penilaian kantor tetap tinggi."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 3,
+      "C": 5,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → B(3) → A(2) → E(1)**.\n\nUmpan balik publik menjadi peluang perbaikan terukur bila direspons terbuka dan ditindaklanjuti."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-220",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, pemohon usaha mikro kesulitan mengunggah dokumen pada aplikasi layanan karena ukuran berkas terlalu besar."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan batas ukuran berkas dan aplikasi gratis yang dapat digunakan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memandu langsung cara memperkecil ukuran berkas hingga berhasil unggah serta mengusulkan penambahan fitur kompres otomatis pada tim pengembang."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak berkas begitu saja karena tidak sesuai spesifikasi unggah."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membantu memperkecil ukuran berkas pemohon agar pengajuan segera masuk."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan brosur panduan teknis agar pemohon mencoba ulang di rumah."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 1,
+      "D": 4,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → D(4) → A(3) → E(2) → C(1)**.\n\nSkor 5 menyelesaikan kendala warga sekaligus memberi usulan perbaikan sistem jangka panjang."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-221",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, lima menit sebelum loket tutup, seorang ibu lansia tiba dari desa jauh untuk mengurus surat keterangan darurat rumah sakit, namun satu berkas fotokopi kurang."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak melayani karena jam operasional loket hampir berakhir."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melayani verifikasi awal sekarang, membantu fotokopi bila tersedia atau memberi akses prioritas esok pagi dengan catatan jelas agar beliau tidak mengantre ulang."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan berkas kurang dengan sopan dan meminta beliau kembali besok pagi membawa fotokopi."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyuruh beliau mencari tempat fotokopi di luar dan menerima bila sempat kembali."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap memeriksa berkas utama dan memberikan nomor antrean prioritas untuk besok pagi."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 5,
+      "C": 3,
+      "D": 2,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → C(3) → D(2) → A(1)**.\n\nSkor 5 memadukan empati tinggi, solusi praktis segera, dan tetap taat prosedur verifikasi."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-222",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, warga dengan gangguan pendengaran tampak bingung membaca petunjuk alur antrean di ruang tunggu pelayanan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan selebaran alur layanan dan menunjuk arah loket secara ramah."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta rekan lain yang tidak sibuk untuk membantu menjelaskan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghampiri dengan ramah, berkomunikasi melalui tulisan jelas atau media visual, lalu mendampingi hingga ia memahami alur loket."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu hingga warga tersebut bertanya langsung ke meja informasi."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkannya karena petunjuk sudah ditempel cukup besar di dinding."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → B(3) → D(2) → E(1)**.\n\nLayanan inklusif proaktif memberi bantuan komunikasi langsung tanpa menunggu warga kebingungan lebih lama."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-223",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, sistem antrean daring mengalami gangguan selama dua jam sehingga ruang tunggu dipadati warga yang mulai gelisah."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera mengumumkan penyebab serta estimasi waktu pulih, beralih sementara ke antrean manual tertib, dan berkoordinasi dengan tim TI."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap duduk di loket sambil sesekali menjawab warga yang datang bertanya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengumumkan adanya gangguan sistem dan meminta warga mengambil nomor manual."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup loket sementara tanpa memberikan penjelasan apa pun kepada warga."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan gangguan ke tim TI dan menunggu instruksi atasan sebelum memberi tahu warga."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 2,
+      "C": 4,
+      "D": 1,
+      "E": 3
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → C(4) → E(3) → B(2) → D(1)**.\n\nTransparansi kondisi, mitigasi antrean manual, dan koordinasi teknis menjaga kepercayaan publik."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-224",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, seorang pemohon marah keras di loket karena merasa dokumennya diproses lebih lama daripada pemohon lain yang datang belakangan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan urutan prosedur pemrosesan standar secara tenang."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta petugas keamanan berjaga sambil menyuruh warga mengecilkan suara."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas dengan nada tinggi bahwa warga tidak memahami aturan kantor."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta maaf atas ketidaknyamanan dan segera mengecek posisi berkas pemohon di sistem."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menenangkan dengan nada empatik, memeriksa status kedua berkas secara transparan, dan menjelaskan perbedaan kelengkapan atau jalur prosedur secara jelas."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 2,
+      "C": 1,
+      "D": 4,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → D(4) → A(3) → B(2) → C(1)**.\n\nPenanganan keluhan efektif menggabungkan empati, verifikasi fakta, dan penjelasan transparan."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-225",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, anda mengetahui ada kerabat jauh ikut mengantre dan diam-diam meminta didahulukan dalam antrean layanan perizinan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyuruhnya menunggu sampai antrean sepi baru diproses di akhir jam."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak dengan sopan, menjelaskan komitmen keadilan antrean bagi seluruh warga, lalu melayaninya tepat sesuai nomor urut."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengalihkan proses layanannya kepada rekan loket lain agar tidak canggung."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendahulukannya secara diam-diam karena merasa sungkan terhadap keluarga."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memintanya tetap mengikuti antrean normal sambil menyapanya singkat."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 5,
+      "C": 3,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → C(3) → A(2) → D(1)**.\n\nKeadilan tanpa diskriminasi menempatkan semua warga setara pada nomor antrean."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-226",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, seorang warga kurang memahami bahasa Indonesia formal pada formulir pendaftaran layanan kesehatan daerah."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan poin-poin utama formulir lalu mempersilakan warga mengisinya sendiri."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memintanya pulang terlebih dahulu dan kembali bersama penerjemah."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membantu menjelaskan setiap poin formulir dengan bahasa sederhana yang mudah dipahami tanpa mengarahkan pilihan pribadi warga."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan contoh formulir yang sudah terisi agar mudah ditiru."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan warga meminta bantuan pengunjung lain di ruang tunggu."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 5,
+      "D": 3,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → D(3) → E(2) → B(1)**.\n\nKomunikasi adaptif dan jelas membantu warga mengakses hak layanan publiknya dengan benar."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-227",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, anda menemukan informasi tarif layanan di papan pengumuman ruang tunggu masih menampilkan tarif lama yang sudah turun."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera melaporkan kepada atasan, menutup atau memperbarui papan pengumuman dengan tarif terbaru yang sah, dan memastikan warga membayar sesuai aturan baru."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menempel catatan sementara berisi tarif terbaru di samping papan lama."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan temuan ke bagian umum dan langsung menyampaikan tarif baru kepada setiap pemohon."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan papan lama karena bukan tanggung jawab langsung meja Anda."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya mengoreksi saat ada warga yang menanyakan selisih biaya."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 3,
+      "C": 4,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → C(4) → B(3) → E(2) → D(1)**.\n\nKeterbukaan informasi akurat melindungi hak warga dan mencegah kesalahpahaman biaya."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-228",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, saat jam istirahat, masih terdapat tiga pemohon penyandang disabilitas fisik yang menunggu dokumen siap cetak karena tadi sempat kendala printer."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meninggalkan loket tepat waktu tanpa memberi kabar status cetak dokumen."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berkoordinasi dengan rekan untuk mengatur giliran istirahat sehingga dokumen warga disabilitas tetap diselesaikan tanpa menunggu terlalu lama."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyelesaikan pencetakan satu dokumen dahulu lalu beristirahat bergantian."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan dengan sopan bahwa proses dilanjutkan tepat setelah jam istirahat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta mereka menunggu di ruang tunggu hingga pukul 13.00 WIB."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 5,
+      "C": 4,
+      "D": 3,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → D(3) → E(2) → A(1)**.\n\nPelayanan responsif mengutamakan kelompok rentan melalui pengaturan tim yang fleksibel."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-229",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, masyarakat mengeluhkan waktu tunggu pengurusan surat pindah terlalu lama melalui kolom ulasan daring instansi."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat keluhan, mengevaluasi titik hambatan bersama tim, membalas ulasan secara santun disertai langkah perbaikan, dan memantau waktu layanan mingguan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas dengan tautan standar operasional prosedur resmi."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat ulasan tersebut untuk dibahas dalam rapat evaluasi bulanan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus atau mengabaikan ulasan negatif agar penilaian kantor tetap tinggi."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas ulasan dengan ucapan terima kasih dan meneruskannya ke kepala seksi."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 2,
+      "C": 3,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → E(4) → C(3) → B(2) → D(1)**.\n\nUmpan balik publik menjadi peluang perbaikan terukur bila direspons terbuka dan ditindaklanjuti."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-230",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, pemohon usaha mikro kesulitan mengunggah dokumen pada aplikasi layanan karena ukuran berkas terlalu besar."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memandu langsung cara memperkecil ukuran berkas hingga berhasil unggah serta mengusulkan penambahan fitur kompres otomatis pada tim pengembang."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan batas ukuran berkas dan aplikasi gratis yang dapat digunakan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membantu memperkecil ukuran berkas pemohon agar pengajuan segera masuk."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan brosur panduan teknis agar pemohon mencoba ulang di rumah."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak berkas begitu saja karena tidak sesuai spesifikasi unggah."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 3,
+      "C": 4,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → C(4) → B(3) → D(2) → E(1)**.\n\nSkor 5 menyelesaikan kendala warga sekaligus memberi usulan perbaikan sistem jangka panjang."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-231",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, lima menit sebelum loket tutup, seorang ibu lansia tiba dari desa jauh untuk mengurus surat keterangan darurat rumah sakit, namun satu berkas fotokopi kurang."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan berkas kurang dengan sopan dan meminta beliau kembali besok pagi membawa fotokopi."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap memeriksa berkas utama dan memberikan nomor antrean prioritas untuk besok pagi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak melayani karena jam operasional loket hampir berakhir."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melayani verifikasi awal sekarang, membantu fotokopi bila tersedia atau memberi akses prioritas esok pagi dengan catatan jelas agar beliau tidak mengantre ulang."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyuruh beliau mencari tempat fotokopi di luar dan menerima bila sempat kembali."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 4,
+      "C": 1,
+      "D": 5,
+      "E": 2
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → B(4) → A(3) → E(2) → C(1)**.\n\nSkor 5 memadukan empati tinggi, solusi praktis segera, dan tetap taat prosedur verifikasi."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-232",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, warga dengan gangguan pendengaran tampak bingung membaca petunjuk alur antrean di ruang tunggu pelayanan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta rekan lain yang tidak sibuk untuk membantu menjelaskan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan selebaran alur layanan dan menunjuk arah loket secara ramah."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu hingga warga tersebut bertanya langsung ke meja informasi."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkannya karena petunjuk sudah ditempel cukup besar di dinding."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghampiri dengan ramah, berkomunikasi melalui tulisan jelas atau media visual, lalu mendampingi hingga ia memahami alur loket."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 4,
+      "C": 2,
+      "D": 1,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → B(4) → A(3) → C(2) → D(1)**.\n\nLayanan inklusif proaktif memberi bantuan komunikasi langsung tanpa menunggu warga kebingungan lebih lama."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-233",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, sistem antrean daring mengalami gangguan selama dua jam sehingga ruang tunggu dipadati warga yang mulai gelisah."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengumumkan adanya gangguan sistem dan meminta warga mengambil nomor manual."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera mengumumkan penyebab serta estimasi waktu pulih, beralih sementara ke antrean manual tertib, dan berkoordinasi dengan tim TI."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan gangguan ke tim TI dan menunggu instruksi atasan sebelum memberi tahu warga."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap duduk di loket sambil sesekali menjawab warga yang datang bertanya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup loket sementara tanpa memberikan penjelasan apa pun kepada warga."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 5,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → A(4) → C(3) → D(2) → E(1)**.\n\nTransparansi kondisi, mitigasi antrean manual, dan koordinasi teknis menjaga kepercayaan publik."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-234",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, seorang pemohon marah keras di loket karena merasa dokumennya diproses lebih lama daripada pemohon lain yang datang belakangan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menenangkan dengan nada empatik, memeriksa status kedua berkas secara transparan, dan menjelaskan perbedaan kelengkapan atau jalur prosedur secara jelas."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan urutan prosedur pemrosesan standar secara tenang."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta maaf atas ketidaknyamanan dan segera mengecek posisi berkas pemohon di sistem."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas dengan nada tinggi bahwa warga tidak memahami aturan kantor."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta petugas keamanan berjaga sambil menyuruh warga mengecilkan suara."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 3,
+      "C": 4,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → C(4) → B(3) → E(2) → D(1)**.\n\nPenanganan keluhan efektif menggabungkan empati, verifikasi fakta, dan penjelasan transparan."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-235",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, anda mengetahui ada kerabat jauh ikut mengantre dan diam-diam meminta didahulukan dalam antrean layanan perizinan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak dengan sopan, menjelaskan komitmen keadilan antrean bagi seluruh warga, lalu melayaninya tepat sesuai nomor urut."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memintanya tetap mengikuti antrean normal sambil menyapanya singkat."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendahulukannya secara diam-diam karena merasa sungkan terhadap keluarga."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyuruhnya menunggu sampai antrean sepi baru diproses di akhir jam."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengalihkan proses layanannya kepada rekan loket lain agar tidak canggung."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 4,
+      "C": 1,
+      "D": 2,
+      "E": 3
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → B(4) → E(3) → D(2) → C(1)**.\n\nKeadilan tanpa diskriminasi menempatkan semua warga setara pada nomor antrean."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-236",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, seorang warga kurang memahami bahasa Indonesia formal pada formulir pendaftaran layanan kesehatan daerah."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membantu menjelaskan setiap poin formulir dengan bahasa sederhana yang mudah dipahami tanpa mengarahkan pilihan pribadi warga."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan poin-poin utama formulir lalu mempersilakan warga mengisinya sendiri."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan contoh formulir yang sudah terisi agar mudah ditiru."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memintanya pulang terlebih dahulu dan kembali bersama penerjemah."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan warga meminta bantuan pengunjung lain di ruang tunggu."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → B(4) → C(3) → E(2) → D(1)**.\n\nKomunikasi adaptif dan jelas membantu warga mengakses hak layanan publiknya dengan benar."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-237",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, anda menemukan informasi tarif layanan di papan pengumuman ruang tunggu masih menampilkan tarif lama yang sudah turun."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan temuan ke bagian umum dan langsung menyampaikan tarif baru kepada setiap pemohon."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya mengoreksi saat ada warga yang menanyakan selisih biaya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera melaporkan kepada atasan, menutup atau memperbarui papan pengumuman dengan tarif terbaru yang sah, dan memastikan warga membayar sesuai aturan baru."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menempel catatan sementara berisi tarif terbaru di samping papan lama."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan papan lama karena bukan tanggung jawab langsung meja Anda."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 5,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → D(3) → B(2) → E(1)**.\n\nKeterbukaan informasi akurat melindungi hak warga dan mencegah kesalahpahaman biaya."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-238",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Transparansi, adil, dan tanpa diskriminasi",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, saat jam istirahat, masih terdapat tiga pemohon penyandang disabilitas fisik yang menunggu dokumen siap cetak karena tadi sempat kendala printer."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berkoordinasi dengan rekan untuk mengatur giliran istirahat sehingga dokumen warga disabilitas tetap diselesaikan tanpa menunggu terlalu lama."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan dengan sopan bahwa proses dilanjutkan tepat setelah jam istirahat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meninggalkan loket tepat waktu tanpa memberi kabar status cetak dokumen."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta mereka menunggu di ruang tunggu hingga pukul 13.00 WIB."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyelesaikan pencetakan satu dokumen dahulu lalu beristirahat bergantian."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 3,
+      "C": 1,
+      "D": 2,
+      "E": 4
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → E(4) → B(3) → D(2) → C(1)**.\n\nPelayanan responsif mengutamakan kelompok rentan melalui pengaturan tim yang fleksibel."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-239",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Penanganan keluhan dan standar pelayanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, masyarakat mengeluhkan waktu tunggu pengurusan surat pindah terlalu lama melalui kolom ulasan daring instansi."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat keluhan, mengevaluasi titik hambatan bersama tim, membalas ulasan secara santun disertai langkah perbaikan, dan memantau waktu layanan mingguan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas dengan tautan standar operasional prosedur resmi."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas ulasan dengan ucapan terima kasih dan meneruskannya ke kepala seksi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus atau mengabaikan ulasan negatif agar penilaian kantor tetap tinggi."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat ulasan tersebut untuk dibahas dalam rapat evaluasi bulanan."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 2,
+      "C": 4,
+      "D": 1,
+      "E": 3
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → C(4) → E(3) → B(2) → D(1)**.\n\nUmpan balik publik menjadi peluang perbaikan terukur bila direspons terbuka dan ditindaklanjuti."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PP-240",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "subcompetency": "Responsivitas dan empati layanan",
+    "indicator": "Menunjukkan pelayanan publik yang empatik, adil, cepat, dan transparan",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, pemohon usaha mikro kesulitan mengunggah dokumen pada aplikasi layanan karena ukuran berkas terlalu besar."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membantu memperkecil ukuran berkas pemohon agar pengajuan segera masuk."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjelaskan batas ukuran berkas dan aplikasi gratis yang dapat digunakan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan brosur panduan teknis agar pemohon mencoba ulang di rumah."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memandu langsung cara memperkecil ukuran berkas hingga berhasil unggah serta mengusulkan penambahan fitur kompres otomatis pada tim pengembang."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak berkas begitu saja karena tidak sesuai spesifikasi unggah."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 5,
+      "E": 1
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → A(4) → B(3) → C(2) → E(1)**.\n\nSkor 5 menyelesaikan kendala warga sekaligus memberi usulan perbaikan sistem jangka panjang."
+        }
+      ],
+      "key_concept": "Pelayanan Publik prima",
+      "tip": "Pilih opsi yang paling solutif bagi warga sekaligus patuh aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

@@ -1,0 +1,3642 @@
+[
+  {
+    "id": "TKP-TIK-201",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Instansi meluncurkan aplikasi persuratan elektronik baru untuk menggantikan disposisi kertas, sementara sebagian pegawai senior masih terbiasa cara manual."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memakai aplikasi hanya untuk surat wajib sementara sisanya tetap cetak kertas."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menguasai aplikasi baru dan membantu rekan bila mereka meminta bantuan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari fitur utama secara mandiri lebih dulu, menyusun panduan singkat bergambar, lalu mendampingi rekan senior berlatih bertahap."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengikuti jadwal pelatihan resmi kantor dan mulai memakai sistem secara bertahap."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak beralih ke sistem digital karena merasa cara lama sudah cukup efektif."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 4,
+      "C": 5,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → D(3) → A(2) → E(1)**.\n\nSkor 5 menunjukkan adaptasi cepat sekaligus inisiatif membantu tim bermigrasi mulus."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-202",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Anda menerima surel mencurigakan mengatasnamakan admin TI yang meminta kata sandi akun dinas melalui tautan luar."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak mengklik tautan, segera memverifikasi langsung ke kanal resmi tim TI, dan melaporkan surel phishing agar rekan lain waspada."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan surel tanpa membuka tautan di dalamnya."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuka tautan sekadar untuk melihat apakah tampilannya meyakinkan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memasukkan kata sandi sementara karena takut akun dinas dinonaktifkan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus surel tersebut dan menginformasikan kepada rekan satu meja."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → E(4) → B(3) → C(2) → D(1)**.\n\nDisiplin keamanan siber mencakup menolak phishing, verifikasi resmi, dan pelaporan dini."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-203",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Laporan bulanan masih direkap manual dari 15 berkas berbeda sehingga memakan waktu dua hari penuh setiap akhir bulan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan proses dua hari tersebut karena sudah berlangsung bertahun-tahun."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan pelatihan pengolahan data kepada atasan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap merekap manual namun meminta tambahan satu rekan membantu."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan rumus spreadsheet untuk mempercepat rekap bagian tugas sendiri."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Merancang templat otomatis berbasis rumus/validasi standar, menguji akurasinya bersama tim, dan mendokumentasikan cara pakainya."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 3,
+      "C": 2,
+      "D": 4,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → D(4) → B(3) → C(2) → A(1)**.\n\nPemanfaatan TIK efisien lahir dari otomasi terukur, teruji, dan mudah dipakai tim."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-204",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Anda melihat rekan mengunggah foto dokumen kerja yang memuat nomor induk kependudukan warga ke grup pesan tidak resmi untuk menanyakan format."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut meneruskan gambar tersebut ke grup lain agar lebih cepat mendapat jawaban."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan secara sopan untuk menghapus gambar tersebut, menyamarkan data sensitif bila perlu berdiskusi, dan memakai kanal resmi terenkripsi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan rekan segera menutup bagian data pribadi pada gambar tersebut."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kejadian tersebut kepada pengawas keamanan informasi internal."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ikut mengunduh gambar itu namun tidak memberi tahu rekan."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 5,
+      "C": 4,
+      "D": 3,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → D(3) → E(2) → A(1)**.\n\nPerlindungan data pribadi membutuhkan tindakan cepat dan santun untuk meminimalkan paparan."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-205",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Koneksi internet kantor mendadak lambat menjelang tenggat rapat daring penting bersama mitra provinsi."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan gangguan jaringan ke tim TI dan menunggu sambungan pulih."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera beralih ke jaringan cadangan aman (hotspot resmi/kabel LAN), mematikan kamera sementara agar audio stabil, dan menyiapkan ringkasan cadangan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan jaringan cadangan ponsel sambil tetap mengikuti rapat."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap bertahan di sambungan yang terputus-putus tanpa memberi kabar."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keluar dari rapat daring begitu saja tanpa konfirmasi ulang."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 4,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → A(3) → D(2) → E(1)**.\n\nKetangkasan teknis dan rencana cadangan menjaga kelancaran komunikasi kedinasan."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-206",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Terdapat fitur baru berbasis analitik sederhana pada dasbor layanan yang belum pernah diajarkan pada pelatihan sebelumnya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meluangkan waktu mempelajari dokumentasi resmi, mencoba pada data simulasi aman, lalu membagikan temuan bermanfaat dalam rapat tim."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari fitur tersebut untuk mempermudah pemantauan tugas pribadi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat fitur baru itu untuk ditanyakan saat ada pelatihan lanjutan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghindari pemakaian fitur baru karena khawatir merusak tampilan laporan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikannya selama fitur lama masih bisa dipakai."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → B(4) → C(3) → E(2) → D(1)**.\n\nPembelajaran mandiri terhadap TIK menjaga relevansi dan produktivitas ASN."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-207",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Atasan meminta penyimpanan arsip tim dipindahkan ke layanan awan resmi instansi, namun beberapa berkas belum terstruktur namanya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengunggah berkas dengan nama yang rapi dan memberi tahu struktur foldernya."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak pemindahan karena takut lupa letak berkas lama."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan sebagian berkas penting tetap di komputer pribadi saja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memindahkan seluruh berkas apa adanya agar selesai lebih cepat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun standar penamaan folder/berkas bersama tim, menata arsip terstruktur, mengatur hak akses sesuai peran, dan melakukan pencadangan."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 2,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → D(3) → C(2) → B(1)**.\n\nTata kelola arsip digital memadukan kerapian metadata, kontrol akses, dan backup."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-208",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Warga menyarankan agar informasi jadwal layanan keliling juga dibagikan dalam bentuk infografis digital yang mudah dibaca di ponsel."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengarahkan warga membaca pengumuman PDF panjang di situs web."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat saran warga untuk disampaikan kepada tim humas."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak saran karena menganggap warga cukup datang melihat papan pengumuman."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengolah jadwal resmi menjadi infografis ringkas, jelas, aksesibel, memvalidasi isinya ke atasan, lalu memublikasikannya di kanal resmi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuat ringkasan teks terstruktur untuk diunggah di media sosial kantor."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 3,
+      "C": 1,
+      "D": 5,
+      "E": 4
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → E(4) → B(3) → A(2) → C(1)**.\n\nPemanfaatan TIK berorientasi pengguna memperluas jangkauan keterbukaan informasi."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-209",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Komputer kerja menampilkan notifikasi pembaruan keamanan sistem operasi penting di tengah minggu kerja padat."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bertanya kepada tim TI kapan jadwal pembaruan serentak kantor."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mematikan fitur pembaruan otomatis secara permanen."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunda pembaruan selama beberapa minggu karena khawatir lambat."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjadwalkan pembaruan resmi di luar jam layanan aktif setelah menyimpan seluruh pekerjaan dan membuat cadangan singkat."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan pembaruan keamanan pada akhir jam kerja hari itu juga."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 1,
+      "C": 2,
+      "D": 5,
+      "E": 4
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → E(4) → A(3) → C(2) → B(1)**.\n\nPembaruan sistem tepat waktu menutup celah kerentanan tanpa mengganggu jam layanan."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-210",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Rekan mengusulkan menggunakan aplikasi gratis tidak resmi dari internet untuk menggabungkan dokumen rahasia kontrak pengadaan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus nama instansi terlebih dahulu sebelum mengunggah ke situs gratis."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan perangkat lunak resmi kantor saja untuk memproses dokumen rahasia."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung mengunggah dokumen kontrak utuh agar proses penggabungan cepat selesai."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta izin tim TI sebelum mengunggah dokumen ke layanan mana pun."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak dengan sopan, menjelaskan risiko kebocoran data pada situs pihak ketiga, dan menyarankan perangkat luring resmi yang disetujui kantor."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 4,
+      "C": 1,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → B(4) → D(3) → A(2) → C(1)**.\n\nKerahasiaan dokumen negara tidak boleh dipertaruhkan pada alat daring tak terverifikasi."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-211",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, instansi meluncurkan aplikasi persuratan elektronik baru untuk menggantikan disposisi kertas, sementara sebagian pegawai senior masih terbiasa cara manual."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menguasai aplikasi baru dan membantu rekan bila mereka meminta bantuan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak beralih ke sistem digital karena merasa cara lama sudah cukup efektif."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengikuti jadwal pelatihan resmi kantor dan mulai memakai sistem secara bertahap."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memakai aplikasi hanya untuk surat wajib sementara sisanya tetap cetak kertas."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari fitur utama secara mandiri lebih dulu, menyusun panduan singkat bergambar, lalu mendampingi rekan senior berlatih bertahap."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 3,
+      "D": 2,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → C(3) → D(2) → B(1)**.\n\nSkor 5 menunjukkan adaptasi cepat sekaligus inisiatif membantu tim bermigrasi mulus."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-212",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, anda menerima surel mencurigakan mengatasnamakan admin TI yang meminta kata sandi akun dinas melalui tautan luar."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus surel tersebut dan menginformasikan kepada rekan satu meja."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan surel tanpa membuka tautan di dalamnya."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuka tautan sekadar untuk melihat apakah tampilannya meyakinkan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak mengklik tautan, segera memverifikasi langsung ke kanal resmi tim TI, dan melaporkan surel phishing agar rekan lain waspada."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memasukkan kata sandi sementara karena takut akun dinas dinonaktifkan."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 5,
+      "E": 1
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → A(4) → B(3) → C(2) → E(1)**.\n\nDisiplin keamanan siber mencakup menolak phishing, verifikasi resmi, dan pelaporan dini."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-213",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, laporan bulanan masih direkap manual dari 15 berkas berbeda sehingga memakan waktu dua hari penuh setiap akhir bulan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan proses dua hari tersebut karena sudah berlangsung bertahun-tahun."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Merancang templat otomatis berbasis rumus/validasi standar, menguji akurasinya bersama tim, dan mendokumentasikan cara pakainya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap merekap manual namun meminta tambahan satu rekan membantu."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan pelatihan pengolahan data kepada atasan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan rumus spreadsheet untuk mempercepat rekap bagian tugas sendiri."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 5,
+      "C": 2,
+      "D": 3,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → D(3) → C(2) → A(1)**.\n\nPemanfaatan TIK efisien lahir dari otomasi terukur, teruji, dan mudah dipakai tim."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-214",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, anda melihat rekan mengunggah foto dokumen kerja yang memuat nomor induk kependudukan warga ke grup pesan tidak resmi untuk menanyakan format."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kejadian tersebut kepada pengawas keamanan informasi internal."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan secara sopan untuk menghapus gambar tersebut, menyamarkan data sensitif bila perlu berdiskusi, dan memakai kanal resmi terenkripsi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut meneruskan gambar tersebut ke grup lain agar lebih cepat mendapat jawaban."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ikut mengunduh gambar itu namun tidak memberi tahu rekan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan rekan segera menutup bagian data pribadi pada gambar tersebut."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 1,
+      "D": 2,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → A(3) → D(2) → C(1)**.\n\nPerlindungan data pribadi membutuhkan tindakan cepat dan santun untuk meminimalkan paparan."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-215",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, koneksi internet kantor mendadak lambat menjelang tenggat rapat daring penting bersama mitra provinsi."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan gangguan jaringan ke tim TI dan menunggu sambungan pulih."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap bertahan di sambungan yang terputus-putus tanpa memberi kabar."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keluar dari rapat daring begitu saja tanpa konfirmasi ulang."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan jaringan cadangan ponsel sambil tetap mengikuti rapat."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera beralih ke jaringan cadangan aman (hotspot resmi/kabel LAN), mematikan kamera sementara agar audio stabil, dan menyiapkan ringkasan cadangan."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 2,
+      "C": 1,
+      "D": 4,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → D(4) → A(3) → B(2) → C(1)**.\n\nKetangkasan teknis dan rencana cadangan menjaga kelancaran komunikasi kedinasan."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-216",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, terdapat fitur baru berbasis analitik sederhana pada dasbor layanan yang belum pernah diajarkan pada pelatihan sebelumnya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari fitur tersebut untuk mempermudah pemantauan tugas pribadi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikannya selama fitur lama masih bisa dipakai."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meluangkan waktu mempelajari dokumentasi resmi, mencoba pada data simulasi aman, lalu membagikan temuan bermanfaat dalam rapat tim."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat fitur baru itu untuk ditanyakan saat ada pelatihan lanjutan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghindari pemakaian fitur baru karena khawatir merusak tampilan laporan."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 5,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → D(3) → B(2) → E(1)**.\n\nPembelajaran mandiri terhadap TIK menjaga relevansi dan produktivitas ASN."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-217",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, atasan meminta penyimpanan arsip tim dipindahkan ke layanan awan resmi instansi, namun beberapa berkas belum terstruktur namanya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan sebagian berkas penting tetap di komputer pribadi saja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak pemindahan karena takut lupa letak berkas lama."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun standar penamaan folder/berkas bersama tim, menata arsip terstruktur, mengatur hak akses sesuai peran, dan melakukan pencadangan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengunggah berkas dengan nama yang rapi dan memberi tahu struktur foldernya."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memindahkan seluruh berkas apa adanya agar selesai lebih cepat."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 1,
+      "C": 5,
+      "D": 4,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → E(3) → A(2) → B(1)**.\n\nTata kelola arsip digital memadukan kerapian metadata, kontrol akses, dan backup."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-218",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, warga menyarankan agar informasi jadwal layanan keliling juga dibagikan dalam bentuk infografis digital yang mudah dibaca di ponsel."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat saran warga untuk disampaikan kepada tim humas."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak saran karena menganggap warga cukup datang melihat papan pengumuman."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengarahkan warga membaca pengumuman PDF panjang di situs web."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengolah jadwal resmi menjadi infografis ringkas, jelas, aksesibel, memvalidasi isinya ke atasan, lalu memublikasikannya di kanal resmi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuat ringkasan teks terstruktur untuk diunggah di media sosial kantor."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 1,
+      "C": 2,
+      "D": 5,
+      "E": 4
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → E(4) → A(3) → C(2) → B(1)**.\n\nPemanfaatan TIK berorientasi pengguna memperluas jangkauan keterbukaan informasi."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-219",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, komputer kerja menampilkan notifikasi pembaruan keamanan sistem operasi penting di tengah minggu kerja padat."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bertanya kepada tim TI kapan jadwal pembaruan serentak kantor."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjadwalkan pembaruan resmi di luar jam layanan aktif setelah menyimpan seluruh pekerjaan dan membuat cadangan singkat."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan pembaruan keamanan pada akhir jam kerja hari itu juga."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mematikan fitur pembaruan otomatis secara permanen."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunda pembaruan selama beberapa minggu karena khawatir lambat."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 4,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → A(3) → E(2) → D(1)**.\n\nPembaruan sistem tepat waktu menutup celah kerentanan tanpa mengganggu jam layanan."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-220",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, rekan mengusulkan menggunakan aplikasi gratis tidak resmi dari internet untuk menggabungkan dokumen rahasia kontrak pengadaan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung mengunggah dokumen kontrak utuh agar proses penggabungan cepat selesai."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan perangkat lunak resmi kantor saja untuk memproses dokumen rahasia."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus nama instansi terlebih dahulu sebelum mengunggah ke situs gratis."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak dengan sopan, menjelaskan risiko kebocoran data pada situs pihak ketiga, dan menyarankan perangkat luring resmi yang disetujui kantor."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta izin tim TI sebelum mengunggah dokumen ke layanan mana pun."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 4,
+      "C": 2,
+      "D": 5,
+      "E": 3
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → B(4) → E(3) → C(2) → A(1)**.\n\nKerahasiaan dokumen negara tidak boleh dipertaruhkan pada alat daring tak terverifikasi."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-221",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, instansi meluncurkan aplikasi persuratan elektronik baru untuk menggantikan disposisi kertas, sementara sebagian pegawai senior masih terbiasa cara manual."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengikuti jadwal pelatihan resmi kantor dan mulai memakai sistem secara bertahap."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak beralih ke sistem digital karena merasa cara lama sudah cukup efektif."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menguasai aplikasi baru dan membantu rekan bila mereka meminta bantuan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari fitur utama secara mandiri lebih dulu, menyusun panduan singkat bergambar, lalu mendampingi rekan senior berlatih bertahap."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memakai aplikasi hanya untuk surat wajib sementara sisanya tetap cetak kertas."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 1,
+      "C": 4,
+      "D": 5,
+      "E": 2
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → C(4) → A(3) → E(2) → B(1)**.\n\nSkor 5 menunjukkan adaptasi cepat sekaligus inisiatif membantu tim bermigrasi mulus."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-222",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, anda menerima surel mencurigakan mengatasnamakan admin TI yang meminta kata sandi akun dinas melalui tautan luar."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuka tautan sekadar untuk melihat apakah tampilannya meyakinkan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus surel tersebut dan menginformasikan kepada rekan satu meja."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memasukkan kata sandi sementara karena takut akun dinas dinonaktifkan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak mengklik tautan, segera memverifikasi langsung ke kanal resmi tim TI, dan melaporkan surel phishing agar rekan lain waspada."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan surel tanpa membuka tautan di dalamnya."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 4,
+      "C": 1,
+      "D": 5,
+      "E": 3
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → B(4) → E(3) → A(2) → C(1)**.\n\nDisiplin keamanan siber mencakup menolak phishing, verifikasi resmi, dan pelaporan dini."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-223",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, laporan bulanan masih direkap manual dari 15 berkas berbeda sehingga memakan waktu dua hari penuh setiap akhir bulan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Merancang templat otomatis berbasis rumus/validasi standar, menguji akurasinya bersama tim, dan mendokumentasikan cara pakainya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan pelatihan pengolahan data kepada atasan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap merekap manual namun meminta tambahan satu rekan membantu."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan rumus spreadsheet untuk mempercepat rekap bagian tugas sendiri."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan proses dua hari tersebut karena sudah berlangsung bertahun-tahun."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 3,
+      "C": 2,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → D(4) → B(3) → C(2) → E(1)**.\n\nPemanfaatan TIK efisien lahir dari otomasi terukur, teruji, dan mudah dipakai tim."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-224",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, anda melihat rekan mengunggah foto dokumen kerja yang memuat nomor induk kependudukan warga ke grup pesan tidak resmi untuk menanyakan format."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan secara sopan untuk menghapus gambar tersebut, menyamarkan data sensitif bila perlu berdiskusi, dan memakai kanal resmi terenkripsi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut meneruskan gambar tersebut ke grup lain agar lebih cepat mendapat jawaban."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kejadian tersebut kepada pengawas keamanan informasi internal."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ikut mengunduh gambar itu namun tidak memberi tahu rekan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan rekan segera menutup bagian data pribadi pada gambar tersebut."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 1,
+      "C": 3,
+      "D": 2,
+      "E": 4
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → E(4) → C(3) → D(2) → B(1)**.\n\nPerlindungan data pribadi membutuhkan tindakan cepat dan santun untuk meminimalkan paparan."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-225",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, koneksi internet kantor mendadak lambat menjelang tenggat rapat daring penting bersama mitra provinsi."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keluar dari rapat daring begitu saja tanpa konfirmasi ulang."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan jaringan cadangan ponsel sambil tetap mengikuti rapat."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan gangguan jaringan ke tim TI dan menunggu sambungan pulih."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera beralih ke jaringan cadangan aman (hotspot resmi/kabel LAN), mematikan kamera sementara agar audio stabil, dan menyiapkan ringkasan cadangan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap bertahan di sambungan yang terputus-putus tanpa memberi kabar."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 4,
+      "C": 3,
+      "D": 5,
+      "E": 2
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → B(4) → C(3) → E(2) → A(1)**.\n\nKetangkasan teknis dan rencana cadangan menjaga kelancaran komunikasi kedinasan."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-226",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, terdapat fitur baru berbasis analitik sederhana pada dasbor layanan yang belum pernah diajarkan pada pelatihan sebelumnya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat fitur baru itu untuk ditanyakan saat ada pelatihan lanjutan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meluangkan waktu mempelajari dokumentasi resmi, mencoba pada data simulasi aman, lalu membagikan temuan bermanfaat dalam rapat tim."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari fitur tersebut untuk mempermudah pemantauan tugas pribadi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikannya selama fitur lama masih bisa dipakai."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghindari pemakaian fitur baru karena khawatir merusak tampilan laporan."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 4,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → A(3) → D(2) → E(1)**.\n\nPembelajaran mandiri terhadap TIK menjaga relevansi dan produktivitas ASN."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-227",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, atasan meminta penyimpanan arsip tim dipindahkan ke layanan awan resmi instansi, namun beberapa berkas belum terstruktur namanya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memindahkan seluruh berkas apa adanya agar selesai lebih cepat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengunggah berkas dengan nama yang rapi dan memberi tahu struktur foldernya."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun standar penamaan folder/berkas bersama tim, menata arsip terstruktur, mengatur hak akses sesuai peran, dan melakukan pencadangan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak pemindahan karena takut lupa letak berkas lama."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan sebagian berkas penting tetap di komputer pribadi saja."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → A(3) → E(2) → D(1)**.\n\nTata kelola arsip digital memadukan kerapian metadata, kontrol akses, dan backup."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-228",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, warga menyarankan agar informasi jadwal layanan keliling juga dibagikan dalam bentuk infografis digital yang mudah dibaca di ponsel."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengarahkan warga membaca pengumuman PDF panjang di situs web."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat saran warga untuk disampaikan kepada tim humas."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengolah jadwal resmi menjadi infografis ringkas, jelas, aksesibel, memvalidasi isinya ke atasan, lalu memublikasikannya di kanal resmi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak saran karena menganggap warga cukup datang melihat papan pengumuman."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuat ringkasan teks terstruktur untuk diunggah di media sosial kantor."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 3,
+      "C": 5,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → E(4) → B(3) → A(2) → D(1)**.\n\nPemanfaatan TIK berorientasi pengguna memperluas jangkauan keterbukaan informasi."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-229",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, komputer kerja menampilkan notifikasi pembaruan keamanan sistem operasi penting di tengah minggu kerja padat."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunda pembaruan selama beberapa minggu karena khawatir lambat."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjadwalkan pembaruan resmi di luar jam layanan aktif setelah menyimpan seluruh pekerjaan dan membuat cadangan singkat."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bertanya kepada tim TI kapan jadwal pembaruan serentak kantor."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mematikan fitur pembaruan otomatis secara permanen."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan pembaruan keamanan pada akhir jam kerja hari itu juga."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 5,
+      "C": 3,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → C(3) → A(2) → D(1)**.\n\nPembaruan sistem tepat waktu menutup celah kerentanan tanpa mengganggu jam layanan."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-230",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, rekan mengusulkan menggunakan aplikasi gratis tidak resmi dari internet untuk menggabungkan dokumen rahasia kontrak pengadaan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak dengan sopan, menjelaskan risiko kebocoran data pada situs pihak ketiga, dan menyarankan perangkat luring resmi yang disetujui kantor."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus nama instansi terlebih dahulu sebelum mengunggah ke situs gratis."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta izin tim TI sebelum mengunggah dokumen ke layanan mana pun."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan perangkat lunak resmi kantor saja untuk memproses dokumen rahasia."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung mengunggah dokumen kontrak utuh agar proses penggabungan cepat selesai."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 2,
+      "C": 3,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → D(4) → C(3) → B(2) → E(1)**.\n\nKerahasiaan dokumen negara tidak boleh dipertaruhkan pada alat daring tak terverifikasi."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-231",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, instansi meluncurkan aplikasi persuratan elektronik baru untuk menggantikan disposisi kertas, sementara sebagian pegawai senior masih terbiasa cara manual."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menguasai aplikasi baru dan membantu rekan bila mereka meminta bantuan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari fitur utama secara mandiri lebih dulu, menyusun panduan singkat bergambar, lalu mendampingi rekan senior berlatih bertahap."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengikuti jadwal pelatihan resmi kantor dan mulai memakai sistem secara bertahap."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak beralih ke sistem digital karena merasa cara lama sudah cukup efektif."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memakai aplikasi hanya untuk surat wajib sementara sisanya tetap cetak kertas."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 5,
+      "C": 3,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → A(4) → C(3) → E(2) → D(1)**.\n\nSkor 5 menunjukkan adaptasi cepat sekaligus inisiatif membantu tim bermigrasi mulus."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-232",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, anda menerima surel mencurigakan mengatasnamakan admin TI yang meminta kata sandi akun dinas melalui tautan luar."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuka tautan sekadar untuk melihat apakah tampilannya meyakinkan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memasukkan kata sandi sementara karena takut akun dinas dinonaktifkan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus surel tersebut dan menginformasikan kepada rekan satu meja."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak mengklik tautan, segera memverifikasi langsung ke kanal resmi tim TI, dan melaporkan surel phishing agar rekan lain waspada."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan surel tanpa membuka tautan di dalamnya."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 1,
+      "C": 4,
+      "D": 5,
+      "E": 3
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → C(4) → E(3) → A(2) → B(1)**.\n\nDisiplin keamanan siber mencakup menolak phishing, verifikasi resmi, dan pelaporan dini."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-233",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, laporan bulanan masih direkap manual dari 15 berkas berbeda sehingga memakan waktu dua hari penuh setiap akhir bulan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan proses dua hari tersebut karena sudah berlangsung bertahun-tahun."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap merekap manual namun meminta tambahan satu rekan membantu."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Merancang templat otomatis berbasis rumus/validasi standar, menguji akurasinya bersama tim, dan mendokumentasikan cara pakainya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan pelatihan pengolahan data kepada atasan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan rumus spreadsheet untuk mempercepat rekap bagian tugas sendiri."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 5,
+      "D": 3,
+      "E": 4
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → E(4) → D(3) → B(2) → A(1)**.\n\nPemanfaatan TIK efisien lahir dari otomasi terukur, teruji, dan mudah dipakai tim."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-234",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, anda melihat rekan mengunggah foto dokumen kerja yang memuat nomor induk kependudukan warga ke grup pesan tidak resmi untuk menanyakan format."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ikut mengunduh gambar itu namun tidak memberi tahu rekan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan secara sopan untuk menghapus gambar tersebut, menyamarkan data sensitif bila perlu berdiskusi, dan memakai kanal resmi terenkripsi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan rekan segera menutup bagian data pribadi pada gambar tersebut."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kejadian tersebut kepada pengawas keamanan informasi internal."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut meneruskan gambar tersebut ke grup lain agar lebih cepat mendapat jawaban."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 5,
+      "C": 4,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → D(3) → A(2) → E(1)**.\n\nPerlindungan data pribadi membutuhkan tindakan cepat dan santun untuk meminimalkan paparan."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-235",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, koneksi internet kantor mendadak lambat menjelang tenggat rapat daring penting bersama mitra provinsi."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan gangguan jaringan ke tim TI dan menunggu sambungan pulih."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keluar dari rapat daring begitu saja tanpa konfirmasi ulang."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan jaringan cadangan ponsel sambil tetap mengikuti rapat."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera beralih ke jaringan cadangan aman (hotspot resmi/kabel LAN), mematikan kamera sementara agar audio stabil, dan menyiapkan ringkasan cadangan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap bertahan di sambungan yang terputus-putus tanpa memberi kabar."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 1,
+      "C": 4,
+      "D": 5,
+      "E": 2
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → C(4) → A(3) → E(2) → B(1)**.\n\nKetangkasan teknis dan rencana cadangan menjaga kelancaran komunikasi kedinasan."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-236",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, terdapat fitur baru berbasis analitik sederhana pada dasbor layanan yang belum pernah diajarkan pada pelatihan sebelumnya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghindari pemakaian fitur baru karena khawatir merusak tampilan laporan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat fitur baru itu untuk ditanyakan saat ada pelatihan lanjutan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari fitur tersebut untuk mempermudah pemantauan tugas pribadi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikannya selama fitur lama masih bisa dipakai."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meluangkan waktu mempelajari dokumentasi resmi, mencoba pada data simulasi aman, lalu membagikan temuan bermanfaat dalam rapat tim."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 3,
+      "C": 4,
+      "D": 2,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → B(3) → D(2) → A(1)**.\n\nPembelajaran mandiri terhadap TIK menjaga relevansi dan produktivitas ASN."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-237",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, atasan meminta penyimpanan arsip tim dipindahkan ke layanan awan resmi instansi, namun beberapa berkas belum terstruktur namanya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak pemindahan karena takut lupa letak berkas lama."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan sebagian berkas penting tetap di komputer pribadi saja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memindahkan seluruh berkas apa adanya agar selesai lebih cepat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun standar penamaan folder/berkas bersama tim, menata arsip terstruktur, mengatur hak akses sesuai peran, dan melakukan pencadangan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengunggah berkas dengan nama yang rapi dan memberi tahu struktur foldernya."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "D": 5,
+      "E": 4
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → E(4) → C(3) → B(2) → A(1)**.\n\nTata kelola arsip digital memadukan kerapian metadata, kontrol akses, dan backup."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-238",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Keamanan siber, etika digital, dan perlindungan data",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, warga menyarankan agar informasi jadwal layanan keliling juga dibagikan dalam bentuk infografis digital yang mudah dibaca di ponsel."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak saran karena menganggap warga cukup datang melihat papan pengumuman."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengarahkan warga membaca pengumuman PDF panjang di situs web."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuat ringkasan teks terstruktur untuk diunggah di media sosial kantor."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengolah jadwal resmi menjadi infografis ringkas, jelas, aksesibel, memvalidasi isinya ke atasan, lalu memublikasikannya di kanal resmi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat saran warga untuk disampaikan kepada tim humas."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 5,
+      "E": 3
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → C(4) → E(3) → B(2) → A(1)**.\n\nPemanfaatan TIK berorientasi pengguna memperluas jangkauan keterbukaan informasi."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-239",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pembelajaran mandiri terhadap sistem baru",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, komputer kerja menampilkan notifikasi pembaruan keamanan sistem operasi penting di tengah minggu kerja padat."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bertanya kepada tim TI kapan jadwal pembaruan serentak kantor."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjadwalkan pembaruan resmi di luar jam layanan aktif setelah menyimpan seluruh pekerjaan dan membuat cadangan singkat."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mematikan fitur pembaruan otomatis secara permanen."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunda pembaruan selama beberapa minggu karena khawatir lambat."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan pembaruan keamanan pada akhir jam kerja hari itu juga."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 1,
+      "D": 2,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → A(3) → D(2) → C(1)**.\n\nPembaruan sistem tepat waktu menutup celah kerentanan tanpa mengganggu jam layanan."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-TIK-240",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "subcompetency": "Pemanfaatan teknologi untuk efisiensi kerja",
+    "indicator": "Memanfaatkan TIK secara efisien, aman, etis, dan terus belajar mandiri",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, rekan mengusulkan menggunakan aplikasi gratis tidak resmi dari internet untuk menggabungkan dokumen rahasia kontrak pengadaan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan perangkat lunak resmi kantor saja untuk memproses dokumen rahasia."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak dengan sopan, menjelaskan risiko kebocoran data pada situs pihak ketiga, dan menyarankan perangkat luring resmi yang disetujui kantor."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta izin tim TI sebelum mengunggah dokumen ke layanan mana pun."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung mengunggah dokumen kontrak utuh agar proses penggabungan cepat selesai."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus nama instansi terlebih dahulu sebelum mengunggah ke situs gratis."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 5,
+      "C": 3,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → A(4) → C(3) → E(2) → D(1)**.\n\nKerahasiaan dokumen negara tidak boleh dipertaruhkan pada alat daring tak terverifikasi."
+        }
+      ],
+      "key_concept": "Adaptasi TIK aman & efisien",
+      "tip": "Pilih opsi yang mengoptimalkan teknologi sekaligus menjaga keamanan data."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

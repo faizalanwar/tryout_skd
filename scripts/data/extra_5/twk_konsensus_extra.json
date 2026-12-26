@@ -1,0 +1,3162 @@
+[
+  {
+    "id": "TWK-EK-201",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Pancasila",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Kedudukan Pancasila sebagai **sumber dari segala sumber hukum negara** mengandung konsekuensi bahwa ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Seluruh peraturan perundang-undangan tidak boleh bertentangan dengan nilai-nilai Pancasila"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Nilai Pancasila hanya berlaku bagi pejabat pusat dan tidak mengikat warga biasa"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Peraturan daerah boleh mengesampingkan Pancasila apabila disepakati tokoh lokal"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pancasila dapat diubah oleh peraturan menteri sesuai kebutuhan teknis"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Undang-undang yang berlaku lama otomatis kebal dari pengujian konstitusional"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Sebagai staatsfundamentalnorm / sumber dari segala sumber hukum, semua aturan di bawahnya wajib selaras dengan Pancasila."
+        }
+      ],
+      "key_concept": "Pancasila sumber hukum negara",
+      "tip": "Hirarki: tidak boleh ada aturan bertentangan dengan Pancasila."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-202",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Pancasila",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Sila ke-2 Pancasila (Kemanusiaan yang adil dan beradab) dalam kehidupan bernegara menolak praktik ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pelestarian tarian tradisional daerah di sekolah"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Musyawarah dalam memilih ketua lingkungan RT"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Perundungan, diskriminasi martabat manusia, dan perlakuan sewenang-wenang"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghormatan terhadap kebebasan beribadah pemeluk agama lain"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Gotong royong membangun fasilitas umum di desa"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Sila ke-2 menempatkan setiap manusia setara harkat dan martabatnya serta wajib diperlakukan secara adil dan beradab."
+        }
+      ],
+      "key_concept": "Implementasi sila ke-2",
+      "tip": "Kunci sila 2: martabat manusia, kesetaraan, anti-diskriminasi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-203",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Pancasila",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Sifat Pancasila sebagai **ideologi terbuka** ditunjukkan oleh kemampuannya ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak segala perkembangan ilmu pengetahuan dan teknologi modern"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjaga nilai dasar yang tetap sementara nilai instrumental dan praksisnya berkembang sesuai zaman"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengganti dasar negara dengan ideologi asing saat krisis ekonomi"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengubah kelima sila sepenuhnya setiap pergantian pemerintahan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyeragamkan seluruh pandangan warga tanpa ruang dialog"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Ideologi terbuka memiliki nilai dasar permanen, namun nilai instrumental (UU/kebijakan) dan praksis (perilaku) adaptif."
+        }
+      ],
+      "key_concept": "Pancasila ideologi terbuka",
+      "tip": "Tetap: nilai dasar. Dinamis: instrumental & praksis."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-204",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Pancasila",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Contoh pengamalan sila ke-4 Pancasila di ruang kelas perguruan tinggi adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memaksakan kehendak pribadi dengan menghentikan diskusi ketika tidak disetujui"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghargai pendapat teman saat diskusi kelompok dan melaksanakan hasil kesepakatan bersama"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meninggalkan ruangan saat kelompok menyepakati keputusan berbeda"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menilai kualitas pendapat teman berdasarkan asal daerahnya"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membatasi hak bicara hanya bagi ketua kelompok saja"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Sila ke-4 menekankan hikmat kebijaksanaan dalam musyawarah serta tanggung jawab melaksanakan keputusan bersama."
+        }
+      ],
+      "key_concept": "Implementasi sila ke-4",
+      "tip": "Musyawarah + hargai beda pendapat + jalankan keputusan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-205",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Pancasila",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perbedaan utama antara pengamalan sila ke-2 dan sila ke-5 Pancasila sering diuji melalui konteksnya. Fokus khas sila ke-5 adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pemerataan kesejahteraan, keadilan distribusi ekonomi, dan pemenuhan hak sosial masyarakat luas"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tata krama pergaulan sopan antarindividu secara langsung"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kebebasan melaksanakan ibadah sesuai kepercayaan masing-masing"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penetapan bahasa persatuan dalam upacara kenegaraan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjaga keutuhan wilayah kepulauan dari ancaman luar"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Sila ke-2 berfokus pada martabat kemanusiaan universal; sila ke-5 berfokus pada keadilan sosial dan kesejahteraan bersama."
+        }
+      ],
+      "key_concept": "Bedakan sila ke-2 vs sila ke-5",
+      "tip": "Sila 2: kemanusiaan/martabat. Sila 5: distribusi/kesejahteraan/ekonomi adil."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-206",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Pancasila",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada sidang BPUPK 1 Juni 1945, Soekarno mengusulkan lima asas dasar negara dan menyebut bahwa kelimanya dapat diperas menjadi Trisila lalu Ekasila, yaitu ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Federalisme"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Liberalisme"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Monarki konstitusional"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Gotong royong"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Individualisme"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam pidato 1 Juni 1945, Ekasila yang diusulkan Soekarno adalah 'Gotong Royong' sebagai saripati solidaritas bangsa Indonesia."
+        }
+      ],
+      "key_concept": "Pidato 1 Juni 1945 (Ekasila)",
+      "tip": "Trisila -> Ekasila = Gotong royong."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-207",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Pancasila",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Piagam Jakarta (22 Juni 1945) dirumuskan oleh ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Panitia Sembilan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kabinet Parlementer"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dewan Pertimbangan Agung"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mahkamah Konstitusi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "BPK RI"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Panitia Sembilan merumuskan Piagam Jakarta sebagai rancangan awal Pembukaan UUD sebelum disempurnakan pada 18 Agustus 1945."
+        }
+      ],
+      "key_concept": "Sejarah Piagam Jakarta",
+      "tip": "Dirumuskan Panitia Sembilan pada 22 Juni 1945."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-208",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Pancasila",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Menghormati tetangga yang sedang menjalankan ibadah puasa dengan menjaga ketenangan lingkungan merupakan penerapan sila ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kelima (Keadilan sosial bagi seluruh rakyat Indonesia)"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keempat (Kerakyatan yang dipimpin oleh hikmat kebijaksanaan)"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pertama (Ketuhanan Yang Maha Esa)"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua (Kemanusiaan yang adil dan beradab)"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ketiga (Persatuan Indonesia)"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Toleransi antarumat beragama dan penghormatan kebebasan beribadah merupakan wujud langsung sila pertama."
+        }
+      ],
+      "key_concept": "Implementasi sila ke-1",
+      "tip": "Kunci sila 1: toleransi dan kerukunan beragama."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-209",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Pancasila",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Prinsip 'tidak menggunakan hak milik untuk hal-hal yang bersifat pemborosan dan gaya hidup mewah' merupakan butir pengamalan sila ke- ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dua"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Satu"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Lima"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Empat"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tiga"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Sederhana, tidak boros, dan tidak merugikan kepentingan umum adalah bagian butir pengamalan sila kelima (Keadilan Sosial)."
+        }
+      ],
+      "key_concept": "Butir sila ke-5 (hidup sederhana)",
+      "tip": "Kaya/hak milik tidak boleh dipakai merugikan publik atau pamer mewah."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-210",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Pancasila",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dimensi **realitas** Pancasila sebagai ideologi terbuka berarti ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Realitas ekonomi meniadakan nilai moral dalam bernegara"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Nilai-nilai dasar Pancasila bersumber dari realitas budaya dan kehidupan masyarakat Indonesia sendiri"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pancasila harus diubah mengikuti hasil survei opini mingguan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Nilai Pancasila hanya relevan pada masa revolusi fisik tahun 1945"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pancasila diimpor secara utuh dari teori politik negara Eropa"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Tiga dimensi keterbukaan ideologi: Realitas (berakar dari bangsa), Idealitas (cita-cita), dan Fleksibilitas (mampu berkembang)."
+        }
+      ],
+      "key_concept": "Tiga dimensi ideologi terbuka",
+      "tip": "Realitas=berakar, Idealitas=cita-cita, Fleksibilitas=adaptif."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-211",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "UUD Negara Republik Indonesia Tahun 1945",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Menurut Pasal 1 ayat (2) UUD 1945 hasil amandemen, kedaulatan berada di tangan rakyat dan dilaksanakan menurut ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Undang-Undang Dasar"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Instruksi pemimpin partai pemenang pemilu"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ketetapan tunggal MPR tanpa batas"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Peraturan menteri koordinator"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keputusan presiden secara mutlak"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pasal 1 ayat (2) menegaskan: kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar (konstitusional)."
+        }
+      ],
+      "key_concept": "Pasal 1 ayat (2) UUD 1945",
+      "tip": "Perubahan penting pasca-amandemen: dilaksanakan menurut UUD."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-212",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "UUD Negara Republik Indonesia Tahun 1945",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pasal 1 ayat (3) UUD 1945 menegaskan secara eksplisit bahwa negara Indonesia adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara dengan satu partai politik tunggal"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara monarki parlementer"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara kekuasaan absolut"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara federasi serikat"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara hukum"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pasal 1 ayat (3) (hasil amandemen ke-3) menegaskan: 'Negara Indonesia adalah negara hukum.'"
+        }
+      ],
+      "key_concept": "Pasal 1 ayat (3) UUD 1945",
+      "tip": "Indonesia = negara hukum (rechtsstaat), bukan kekuasaan belaka."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-213",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "UUD Negara Republik Indonesia Tahun 1945",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lembaga negara yang berwenang menguji undang-undang terhadap Undang-Undang Dasar menurut Pasal 24C ayat (1) UUD 1945 adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Badan Pemeriksa Keuangan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dewan Perwakilan Daerah"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mahkamah Konstitusi"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mahkamah Agung"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Komisi Yudisial"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "MK menguji UU terhadap UUD (judicial review). MA menguji peraturan perundang-undangan di bawah UU terhadap UU."
+        }
+      ],
+      "key_concept": "Wewenang MK vs MA",
+      "tip": "UU vs UUD = MK. Di bawah UU vs UU = MA."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-214",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "UUD Negara Republik Indonesia Tahun 1945",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan Pasal 28I ayat (1) UUD 1945, hak asasi manusia yang tidak dapat dikurangi dalam keadaan apa pun (non-derogable rights) meliputi ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hak memperoleh subsidi kendaraan pribadi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hak untuk hidup dan hak untuk tidak disiksa"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hak mengabaikan pajak pada tahun pemilu"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hak menjadi pejabat publik tanpa mengikuti seleksi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hak bebas melanggar rambu lalu lintas saat darurat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Non-derogable rights mencakup hak hidup, tidak disiksa, kemerdekaan pikiran/hati nurani, beragama, tidak diperbudak, diakui sebagai pribadi di hadapan hukum, dan tidak dituntut hukum berlaku surut."
+        }
+      ],
+      "key_concept": "HAM non-derogable (Pasal 28I)",
+      "tip": "Ingat: hidup, tidak disiksa, beragama, tidak diperbudak, non-retroaktif."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-215",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "UUD Negara Republik Indonesia Tahun 1945",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Menurut Pasal 31 ayat (4) UUD 1945, negara memprioritaskan anggaran pendidikan sekurang-kurangnya sebesar ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "5% dari APBN saja"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "15% dari dana desa nasional"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "10% dari pendapatan pajak daerah"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "50% dari seluruh belanja kementerian"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "20% dari APBN dan APBD"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pasal 31 ayat (4) mewajibkan alokasi anggaran pendidikan minimal 20% dari APBN serta dari APBD."
+        }
+      ],
+      "key_concept": "Anggaran pendidikan UUD 1945",
+      "tip": "Angka wajib konstitusi: minimal 20%."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-216",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "UUD Negara Republik Indonesia Tahun 1945",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bagian UUD 1945 yang tidak boleh diubah berdasarkan kesepakatan MPR dan Pasal 37 ayat (5) secara khusus adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tata tertib persidangan Mahkamah Agung"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Masa sidang tahunan DPR RI"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jumlah komisi pada DPR RI"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Prosedur teknis pemilihan kepala daerah"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bentuk Negara Kesatuan Republik Indonesia (serta Pembukaan UUD 1945 sesuai konsensus)"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pasal 37 ayat (5): khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan."
+        }
+      ],
+      "key_concept": "Pasal 37 ayat (5) UUD 1945",
+      "tip": "Bentuk NKRI bersifat final, tidak dapat diubah."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-217",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "UUD Negara Republik Indonesia Tahun 1945",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Masa jabatan Presiden dan Wakil Presiden menurut Pasal 7 UUD 1945 hasil amandemen adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "5 tahun tanpa dapat dipilih kembali untuk periode kedua"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "5 tahun dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk satu kali masa jabatan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "6 tahun dengan evaluasi MPR setiap dua tahun"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "4 tahun dan dapat dipilih kembali tanpa batas"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Seumur hidup sepanjang mendapat dukungan DPR"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pembatasan dua periode (maksimal 10 tahun pada jabatan yang sama) menjaga demokrasi dan mencegah absolutisme."
+        }
+      ],
+      "key_concept": "Pasal 7 UUD 1945",
+      "tip": "5 tahun + dapat dipilih kembali 1 kali = maksimal 2 periode."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-218",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "UUD Negara Republik Indonesia Tahun 1945",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Menurut Pasal 23E ayat (1) UUD 1945, pemeriksaan pengelolaan dan tanggung jawab keuangan negara dilakukan oleh lembaga bebas dan mandiri yaitu ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Komisi Pemberantasan Korupsi (KPK)"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dewan Pertimbangan Presiden"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Badan Pemeriksa Keuangan (BPK)"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Otoritas Jasa Keuangan (OJK)"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Lembaga Sandi Negara"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "BPK bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara secara bebas dan mandiri dan menyerahkan hasilnya ke DPR, DPD, dan DPRD."
+        }
+      ],
+      "key_concept": "Fungsi BPK (Pasal 23E)",
+      "tip": "Auditor eksternal negara di UUD = BPK."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-219",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "UUD Negara Republik Indonesia Tahun 1945",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Rancangan Undang-Undang yang berkaitan dengan otonomi daerah serta hubungan pusat dan daerah dibahas dengan mengikutsertakan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bank Indonesia (BI)"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dewan Perwakilan Daerah (DPD)"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ombudsman RI"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mahkamah Konstitusi (MK)"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Komisi Yudisial (KY)"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pasal 22D ayat (2) memberi kewenangan DPD ikut membahas RUU terkait otonomi daerah, hubungan pusat-daerah, dan pengelolaan SDA daerah."
+        }
+      ],
+      "key_concept": "Fungsi DPD (Pasal 22D)",
+      "tip": "Isu daerah & otonomi: libatkan DPD."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-220",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "UUD Negara Republik Indonesia Tahun 1945",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pasal 33 ayat (3) UUD 1945 menyatakan bahwa bumi, air, dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dana kampanye partai politik setiap lima tahun"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kepentingan kelompok elite pemilik modal"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Cadangan pribadi kepala daerah setempat"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keuntungan mutlak perusahaan asing penambang"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebesar-besar kemakmuran rakyat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pasal 33 ayat (3) menjadi landasan kedaulatan sumber daya alam demi kesejahteraan seluruh rakyat Indonesia."
+        }
+      ],
+      "key_concept": "Pasal 33 ayat (3) UUD 1945",
+      "tip": "Kata kunci konstitusi: dikuasai negara untuk kemakmuran rakyat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-221",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "NKRI",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bentuk negara Indonesia sebagaimana tercantum dalam Pasal 1 ayat (1) UUD 1945 adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara Konfederasi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara Kesatuan yang berbentuk Republik"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara Persemakmuran"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara Monarki Konstitusional"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara Serikat dengan parlemen ganda"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pasal 1 ayat (1): 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik.'"
+        }
+      ],
+      "key_concept": "Bentuk negara & pemerintahan",
+      "tip": "Kesatuan = bentuk negara; Republik = bentuk pemerintahan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-222",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "NKRI",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam sistem otonomi daerah di dalam bingkai NKRI, urusan pemerintahan absolut yang tetap menjadi kewenangan mutlak pemerintah pusat mencakup ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengaturan pos ronda di tingkat rukun tetangga"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penetapan jadwal festival kuliner kabupaten"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pemeliharaan perpustakaan tingkat kelurahan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Politik luar negeri, pertahanan, keamanan, yustisi, moneter/fiskal nasional, dan agama"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengelolaan pasar tradisional, parkir, dan kebersihan taman kota"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "UU Pemerintahan Daerah menetapkan 6 urusan absolut pemerintah pusat: polugri, pertahanan, keamanan, yustisi, moneter/fiskal, agama."
+        }
+      ],
+      "key_concept": "6 urusan absolut pusat",
+      "tip": "Ingat: Lugri, Han, Kam, Yustisi, Moneter-Fiskal, Agama."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-223",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "NKRI",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Makna penting **Deklarasi Djuanda 13 Desember 1957** bagi keutuhan wilayah NKRI adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyatukan laut di antara pulau-pulau Indonesia sebagai satu kesatuan wilayah yang tak terpisahkan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyerahkan seluruh jalur pelayaran antar pulau ke negara asing"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus konsep batas wilayah udara nasional"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuka kebebasan negara lain mengeksploitasi ikan di laut dalam Indonesia"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memisahkan batas laut Jawa dari perairan Sumatera dan Kalimantan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Deklarasi Djuanda melahirkan konsep negara kepulauan (Wawasan Nusantara) yang diakui dalam UNCLOS 1982."
+        }
+      ],
+      "key_concept": "Deklarasi Djuanda 1957",
+      "tip": "Laut bukan pemisah, melainkan pemersatu pulau."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-224",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "NKRI",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Makna dari **Wawasan Nusantara** sebagai cara pandang bangsa Indonesia adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memandang diri dan lingkungannya sebagai satu kesatuan politik, ekonomi, sosial budaya, dan pertahanan keamanan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memandang tiap provinsi sebagai entitas terpisah yang saling bersaing bebas"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengutamakan pembangunan satu pulau besar saja sebagai pusat kemajuan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup hubungan perdagangan antarpulau di luar Jawa"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membatasi hak warga berpindah domisili antarprovinsi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Wawasan Nusantara menjaga keutuhan dan kesatuan menyeluruh wilayah serta bangsa Indonesia."
+        }
+      ],
+      "key_concept": "Hakikat Wawasan Nusantara",
+      "tip": "Satu kesatuan ipoleksosbudhankam."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-225",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "NKRI",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tujuan utama diberlakukannya desentralisasi dan otonomi daerah dalam NKRI adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberi hak penuh daerah untuk mendirikan negara merdeka terpisah"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memungkinkan daerah membuat mata uang sendiri yang terpisah dari rupiah"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mewajibkan seluruh pejabat daerah berasal dari satu marga tertentu"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempercepat pelayanan publik dan kesejahteraan daerah sesuai potensi lokal tanpa memisahkan diri dari NKRI"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus koordinasi pengawasan antara pemerintah pusat dan daerah"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Otonomi daerah adalah instrumen pelayanan efektif dan pemerataan pembangunan tetap di bawah kedaulatan NKRI."
+        }
+      ],
+      "key_concept": "Tujuan otonomi daerah",
+      "tip": "Efisiensi lokal tetap dalam satu kedaulatan nasional."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-226",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "NKRI",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perbedaan utama antara asas **dekonsentrasi** dan **desentralisasi** dalam penyelenggaraan pemerintahan Indonesia adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Desentralisasi hanya berlaku di kementerian luar negeri"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dekonsentrasi menyerahkan urusan pertahanan negara ke pemerintah desa"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dekonsentrasi menghapus peran daerah otonom sepenuhnya"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keduanya bermakna identik tanpa perbedaan pertanggungjawaban"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dekonsentrasi pelimpahan wewenang kepada gubernur/instansi vertikal sebagai wakil pusat, sedangkan desentralisasi penyerahan urusan ke daerah otonom"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Desentralisasi = penyerahan urusan ke daerah otonom. Dekonsentrasi = pelimpahan ke gubernur/perangkat pusat di daerah. Tugas pembantuan = penugasan melaksanakan urusan tertentu."
+        }
+      ],
+      "key_concept": "Desentralisasi vs dekonsentrasi",
+      "tip": "Serah = desentralisasi; limpah ke wakil pusat = dekonsentrasi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-227",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "NKRI",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Upaya memperkuat rasa memiliki terhadap NKRI di wilayah terdepan, terluar, dan tertinggal (3T) paling tepat diwujudkan melalui ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pembangunan infrastruktur konektivitas, pendidikan, kesehatan, dan sinyal komunikasi yang merata"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pemusatan seluruh fasilitas rumah sakit besar hanya di ibu kota negara"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pembatasan kunjungan pejabat pusat ke pulau-pulau terluar"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengabaian pelayanan administrasi kependudukan di desa perbatasan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghentian subsidi transportasi laut antar pulau kecil"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pemerataan pembangunan di wilayah 3T membuktikan kehadiran negara bagi seluruh warga negara tanpa terkecuali."
+        }
+      ],
+      "key_concept": "Penguatan wilayah 3T",
+      "tip": "Konektivitas + layanan dasar = benteng terdepan NKRI."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-228",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "NKRI",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Batas wilayah negara Indonesia diakui secara internasional melalui konvensi hukum laut PBB tahun 1982 (UNCLOS) yang mengakui Indonesia sebagai ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara Persemakmuran Laut"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara Federasi Maritim"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara Kepulauan (Archipelagic State)"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara Terkurung Daratan (Landlocked State)"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Negara Koloni Samudra"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "UNCLOS 1982 mengukuhkan status hukum Indonesia sebagai Negara Kepulauan berdasarkan prinsip Deklarasi Djuanda."
+        }
+      ],
+      "key_concept": "UNCLOS 1982 dan status kepulauan",
+      "tip": "Archipelagic State = negara kepulauan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-229",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "NKRI",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Jika sebuah peraturan daerah bertentangan dengan peraturan perundang-undangan yang lebih tinggi atau kepentingan umum, langkah sesuai prinsip NKRI adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Diperluas ke seluruh provinsi lain meski melanggar undang-undang"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dibatalkan melalui aksi main hakim sendiri tanpa prosedur hukum"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dibiarkan berlaku permanen atas nama kebebasan daerah tanpa batas"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dijadikan alasan untuk memisahkan diri dari negara kesatuan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dilakukan evaluasi dan mekanisme pembatalan/pengujian hukum sesuai ketentuan perundang-undangan yang berlaku"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam negara kesatuan berlandaskan hukum, keselarasan regulasi daerah dan pusat dijaga melalui mekanisme hukum resmi."
+        }
+      ],
+      "key_concept": "Harmonisasi perda dan hukum nasional",
+      "tip": "Uji/evaluasi resmi menjaga kesatuan hukum NKRI."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-230",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "NKRI",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Mengapa pemilihan kepala daerah secara langsung tetap wajib berada di dalam kerangka pengawasan sistem ketatanegaraan nasional?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Agar hanya satu partai politik yang boleh mencalonkan kepala daerah"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Agar warga tidak perlu mengetahui program kerja calon pemimpin"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Agar daerah tidak memiliki wewenang menyusun anggaran belanja daerah"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Agar pemerintah pusat dapat membatalkan seluruh hasil suara tanpa bukti"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Agar demokrasi lokal tetap menjunjung konstitusi, integritas pemilu, dan persatuan nasional"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Demokrasi lokal dan kedaulatan NKRI berjalan beriringan melalui aturan pemilu seragam dan pengawasan hukum."
+        }
+      ],
+      "key_concept": "Demokrasi lokal dalam NKRI",
+      "tip": "Otonomi + demokrasi tetap di bawah konstitusi nasional."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-231",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Bhinneka Tunggal Ika",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Semboyan **Bhinneka Tunggal Ika** berasal dari kitab Kakawin Sutasoma karya ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mpu Tantular"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mpu Panuluh"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mpu Prapanca"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ranggawarsita"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mpu Sedah"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kakawin Sutasoma ditulis oleh Mpu Tantular pada masa Majapahit dan mengandung kalimat 'Bhinneka Tunggal Ika, tan hana dharma mangrwa'."
+        }
+      ],
+      "key_concept": "Asal semboyan Bhinneka Tunggal Ika",
+      "tip": "Sutasoma = Mpu Tantular (Negarakertagama = Mpu Prapanca)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-232",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Bhinneka Tunggal Ika",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Prinsip Bhinneka Tunggal Ika bersifat **inklusif**, artinya ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap kelompok mayoritas berhak menyingkirkan hak kelompok minoritas"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya menerima kelompok yang memiliki latar belakang ekonomi serupa"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Merangkul seluruh kelompok dalam masyarakat tanpa membedakan suku, agama, ras, atau golongan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup diri dari keberagaman tradisi di daerah terpencil"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mewajibkan seluruh warga melepas identitas budayanya masing-masing"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Inklusif berarti terbuka dan merangkul seluruh perbedaan menjadi kekuatan bersama bangsa."
+        }
+      ],
+      "key_concept": "Prinsip inklusif BTI",
+      "tip": "Terbuka, setara, tidak eksklusif."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-233",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Bhinneka Tunggal Ika",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam sebuah rapat desa, warga dari berbagai latar belakang agama sepakat mengatur jadwal kerja bakti agar tidak berbenturan dengan waktu ibadah masing-masing. Sikap ini mencerminkan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghapusan kewajiban gotong royong di tingkat desa"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sikap apatis terhadap kegiatan kebersihan lingkungan bersama"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pemisahan wilayah kerja bakti berdasarkan agama warga"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Toleransi aktif dan akomodasi yang saling menghormati dalam keberagaman"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penerapan aturan sepihak hanya untuk satu kelompok tertentu"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Toleransi aktif terlihat dari upaya nyata menyesuaikan agenda bersama agar seluruh pihak merasa dihormati."
+        }
+      ],
+      "key_concept": "Toleransi aktif BTI",
+      "tip": "Akomodasi ruang bersama tanpa mengorbankan ibadah siapa pun."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-234",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Bhinneka Tunggal Ika",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bhinneka Tunggal Ika menolak sikap **etnosentrisme**, yaitu sikap ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari sejarah dan bahasa daerah asal orang tua"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengikuti upacara adat setempat dengan sikap hormat"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap kebudayaan sukunya sendiri paling unggul dan merendahkan budaya lain"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memperkenalkan tarian tradisional pada acara pertukaran budaya"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengapresiasi kuliner khas dari berbagai pulau di Indonesia"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Etnosentrisme berlebihan memicu prasangka dan konflik antarsuku; Bhinneka Tunggal Ika menuntut kesetaraan martabat budaya."
+        }
+      ],
+      "key_concept": "Penolakan etnosentrisme",
+      "tip": "Bangga budaya sendiri boleh; merendahkan budaya lain dilarang."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-235",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Bhinneka Tunggal Ika",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Prinsip **konvergen** dalam Bhinneka Tunggal Ika mengandung arti bahwa ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Seluruh perbedaan budaya harus dihapus menjadi satu gaya hidup seragam"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Perbedaan yang ada tidak dibiarkan memicu perpecahan melainkan diarahkan mencari titik temu bersama"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Setiap daerah harus bersaing menjatuhkan daerah lain agar unggul"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keberagaman dipisahkan dalam aturan hukum yang bertolak belakang"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Konflik identitas dibiarkan tanpa mediasi sampai hilang sendiri"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Konvergen berarti menyatu ke arah kepentingan bersama tanpa menghilangkan keunikan masing-masing."
+        }
+      ],
+      "key_concept": "Prinsip konvergen BTI",
+      "tip": "Cari titik temu bersama (divergen = makin menjauh/memecah)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-236",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Bhinneka Tunggal Ika",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ketika seorang pegawai baru dipindahtugaskan ke daerah dengan adat istiadat berbeda, sikap paling tepat sesuai Bhinneka Tunggal Ika adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memaksa masyarakat lokal mengikuti seluruh tradisi daerah asalnya"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak berinteraksi dengan warga setempat di luar jam kantor"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Belajar memahami dan menghormati adat setempat sambil tetap menjalankan aturan kedinasan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan prasangka negatif terhadap pegawai asli daerah tersebut"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menertawakan kebiasaan lokal yang berbeda dari daerah asalnya"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Adaptasi budaya secara santun mempererat hubungan sosial dan efektivitas pelayanan publik."
+        }
+      ],
+      "key_concept": "Adaptasi lintas budaya",
+      "tip": "Hormati kearifan lokal + tetap patuh aturan ASN."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-237",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Bhinneka Tunggal Ika",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Frasa penutup **'tan hana dharma mangrwa'** dalam kitab Sutasoma secara hakiki bermakna ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kekayaan alam hanya milik penguasa tunggal"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Setiap kerajaan harus memiliki bahasa sendiri"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Perbedaan keyakinan harus dipisahkan secara fisik"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Perang merupakan satu-satunya jalan persatuan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada kebenaran (dharma) yang mendua"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kalimat lengkap Sutasoma mengingatkan bahwa meski beragam wujudnya, kebenaran/nilai kebajikan tetap satu."
+        }
+      ],
+      "key_concept": "Makna 'tan hana dharma mangrwa'",
+      "tip": "Artinya: tidak ada dharma/kebenaran yang mendua."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-238",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Bhinneka Tunggal Ika",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Mengapa keberagaman bahasa, kuliner, dan seni daerah justru menjadi aset strategis bagi Indonesia?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memperkaya identitas nasional, kreativitas ekonomi, dan daya tarik wisata budaya"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menciptakan batas pergaulan permanen antarprovinsi"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghambat pembentukan aturan hukum di tingkat nasional"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memaksa pemerintah menghapus seluruh tradisi daerah"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyebabkan rakyat tidak dapat menggunakan bahasa Indonesia"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Keberagaman merupakan modal sosial-budaya dan ekonomi kreatif yang memperkuat daya saing bangsa."
+        }
+      ],
+      "key_concept": "Keberagaman sebagai aset bangsa",
+      "tip": "Kaya budaya = modal persatuan dan ekonomi kreatif."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-239",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Bhinneka Tunggal Ika",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Menolak **sektarianisme** dalam organisasi pelayanan publik berarti ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melarang pegawai memiliki teman dari daerah berbeda"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menilai usulan rapat dari siapa yang berbicara, bukan mutunya"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak membentuk kubu tertutup atau memberi kemudahan layanan berdasarkan kesamaan golongan/kelompok"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengecualikan warga tertentu dari hak menyampaikan keluhan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membentuk dua jalur antrean berdasarkan latar belakang budaya"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Sektarianisme memicu eksklusivitas dan diskriminasi; ASN wajib melayani secara adil untuk seluruh warga."
+        }
+      ],
+      "key_concept": "Anti-sektarianisme ASN",
+      "tip": "Nilai gagasan & layani warga secara netral tanpa kubu."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-EK-240",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "subcompetency": "Bhinneka Tunggal Ika",
+    "indicator": "Memahami dan menerapkan Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bentuk pelanggaran nyata terhadap semangat Bhinneka Tunggal Ika di ruang digital adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengunggah resep masakan khas dari provinsi lain dengan apresiasi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuat video pengenalan kosakata bahasa daerah agar lestari"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membagikan dokumentasi pentas seni kolaborasi antardaerah"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengikuti diskusi daring lintas pulau dengan bahasa yang santun"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melontarkan stereotip merendahkan terhadap suku atau logat daerah tertentu di kolom komentar publik"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Ujaran stereotip dan penghinaan identitas merusak rasa persaudaraan sesama anak bangsa."
+        }
+      ],
+      "key_concept": "Etika digital ber-Bhinneka",
+      "tip": "Hindari stereotip/merendahkan identitas di media sosial."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

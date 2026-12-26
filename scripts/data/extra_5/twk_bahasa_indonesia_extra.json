@@ -1,0 +1,1977 @@
+[
+  {
+    "id": "TWK-BI-126",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Ide pokok dan kesimpulan paragraf",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bacalah paragraf berikut:\n\"Pengolahan sampah organik di tingkat rumah tangga mampu menekan volume limbah yang dikirim ke tempat pembuangan akhir. Selain mengurangi beban lahan, kompos yang dihasilkan juga dapat dimanfaatkan untuk menyuburkan tanaman pekarangan. Kebiasaan kecil ini membutuhkan konsistensi pemilahan sejak dari dapur.\"\n\nIde pokok paragraf tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Cara menanam sayuran hidroponik di halaman sempit"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Daftar harga pupuk kompos di toko pertanian lokal"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kekurangan lahan tempat pembuangan akhir di kota besar"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Manfaat dan kebutuhan konsistensi pengolahan sampah organik rumah tangga"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dampak banjir akibat penyumbatan saluran air kota"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kalimat utama terletak di awal paragraf dan diperjelas oleh manfaat kompos serta konsistensi pemilahan."
+        }
+      ],
+      "key_concept": "Ide pokok paragraf deduktif",
+      "tip": "Baca kalimat pertama dan uji apakah kalimat lain menjelaskannya."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-127",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Ide pokok dan kesimpulan paragraf",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bacalah paragraf berikut:\n\"Peningkatan kecepatan internet memang memperluas akses informasi masyarakat. Namun, tanpa kemampuan menilai sumber secara kritis, arus informasi cepat justru memperbesar risiko penyebaran hoaks. Oleh sebab itu, pembangunan infrastruktur digital perlu berjalan seiring dengan penguatan literasi informasi.\"\n\nSimpulan paling tepat paragraf tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hoaks hanya terjadi pada daerah yang belum memiliki jaringan digital"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Infrastruktur digital merupakan satu-satunya penyebab menurunnya budaya baca"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kecepatan internet sebaiknya diturunkan agar hoaks hilang sepenuhnya"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Masyarakat tidak lagi membutuhkan akses internet berkecepatan tinggi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Perluasan akses digital harus diimbangi penguatan literasi informasi guna mencegah hoaks"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan eksplisit ditandai penanda 'Oleh sebab itu' pada kalimat terakhir paragraf."
+        }
+      ],
+      "key_concept": "Simpulan paragraf argumentatif",
+      "tip": "Perhatikan kata kunci konklusi (oleh sebab itu, jadi, dengan demikian)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-128",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Ide pokok dan kesimpulan paragraf",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bacalah paragraf berikut:\n\"Penggunaan transportasi umum pada jam sibuk membantu mengurai kemacetan di jalan protokol. Selain menekan konsumsi bahan bakar, perjalanan kolektif juga menurunkan emisi gas buang secara signifikan. Layanan yang tepat waktu dan nyaman menjadi kunci agar warga bersedia beralih dari kendaraan pribadi.\"\n\nInformasi tersurat yang sesuai dengan paragraf tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Transportasi umum membutuhkan bahan bakar lebih banyak daripada mobil pribadi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kemacetan jalan protokol hanya terjadi pada hari libur nasional"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ketepatan waktu dan kenyamanan mendorong peralihan warga ke transportasi umum"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Emisi gas buang tidak berkaitan dengan jumlah kendaraan pribadi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Seluruh warga kota sudah dilarang menggunakan kendaraan pribadi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kalimat ketiga secara tersurat menyebutkan layanan tepat waktu dan nyaman menjadi kunci peralihan warga."
+        }
+      ],
+      "key_concept": "Informasi tersurat bacaan",
+      "tip": "Cocokkan pernyataan opsi langsung dengan teks, hindari kata mutlak."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-129",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Ide pokok dan kesimpulan paragraf",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bacalah paragraf berikut:\n\"Meskipun program beasiswa telah dibuka di berbagai daerah, jumlah pendaftar dari wilayah kepulauan terpencil masih rendah. Faktor utama bukan kurangnya minat belajar, melainkan terbatasnya informasi pendaftaran dan akses jaringan untuk mengunggah berkas.\"\n\nRekomendasi paling selaras dengan isi paragraf tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menambah jumlah syarat berkas digital bagi calon pendaftar terpencil"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memperluas sosialisasi luring dan menyediakan titik layanan unggah berkas di wilayah kepulauan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membatasi pendaftaran hanya bagi peserta di ibu kota provinsi"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus program beasiswa karena dianggap tidak diminati warga"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menurunkan anggaran pendidikan untuk daerah kepulauan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Masalah utamanya adalah akses informasi dan jaringan; solusinya harus menyasar dua kendala tersebut."
+        }
+      ],
+      "key_concept": "Evaluasi solusi berbasis teks",
+      "tip": "Hubungkan rekomendasi langsung dengan akar masalah dalam paragraf."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-130",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Ide pokok dan kesimpulan paragraf",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bacalah paragraf berikut:\n\"Perpustakaan modern tidak lagi sekadar tempat menyimpan buku cetak. Kini banyak perpustakaan menyediakan ruang diskusi, akses jurnal elektronik, hingga pelatihan keterampilan digital bagi masyarakat.\"\n\nGagasan utama paragraf tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kegagalan perpustakaan dalam menarik minat pembaca buku"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Larangan berdiskusi di seluruh ruang baca perpustakaan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghapusan seluruh koleksi buku cetak di perpustakaan kota"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Perluasan peran perpustakaan modern di luar fungsi penyimpanan buku cetak"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Biaya langganan jurnal elektronik yang sulit dijangkau pelajar"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Paragraf menyoroti transformasi fungsi perpustakaan menjadi pusat belajar dan aktivitas digital."
+        }
+      ],
+      "key_concept": "Gagasan utama perbandingan waktu",
+      "tip": "Tangkap pesan menyeluruh, bukan satu contoh kecil."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-131",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Ide pokok dan kesimpulan paragraf",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bacalah paragraf berikut:\n\"Arsip yang tertata rapi memudahkan pejabat mengambil keputusan cepat ketika dibutuhkan data historis. Sebaliknya, arsip yang tercecer memicu keterlambatan layanan dan berisiko menghilangkan bukti hukum penting.\"\n\nPola pengembangan paragraf tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Klasifikasi berdasarkan jenis kertas"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Perbandingan atau pertentangan (sebaliknya)"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Definisi istilah teknis ilmiah"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Urutan kronologis waktu sejarah"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Narasi cerita tokoh fiksi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Konjungsi 'Sebaliknya' menandai pertentangan akibat antara arsip rapi dan arsip tercecer."
+        }
+      ],
+      "key_concept": "Pola pengembangan paragraf",
+      "tip": "Konjungsi penanda: sebaliknya, namun, berbeda dengan = pertentangan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-132",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Kalimat efektif dan ejaan baku (EYD V)",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Manakah kalimat berikut yang merupakan **kalimat efektif** dan baku?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Para peserta-peserta ujian wajib membawa kartu identitas asli."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bagi para peserta ujian diwajibkan untuk membawa kartu identitas asli."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Peserta ujian wajib membawa kartu identitas asli yang asli."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Para peserta ujian wajib membawa kartu identitas asli."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kepada seluruh para peserta ujian harap membawa identitas asli."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Opsi benar hemat kata (tidak pleonasme 'para peserta-peserta') dan memiliki subjek jelas (tanpa 'Bagi' di awal subjek)."
+        }
+      ],
+      "key_concept": "Kalimat efektif (anti-pleonasme)",
+      "tip": "Hindari 'para peserta-peserta' dan preposisi di awal subjek."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-133",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Kalimat efektif dan ejaan baku (EYD V)",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Penulisan huruf kapital sesuai **EYD V** yang paling tepat terdapat pada kalimat ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rapat koordinasi itu dilaksanakan Di Gedung Balai Kota pada hari senin."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rapat koordinasi itu dilaksanakan di Gedung Balai Kota pada Hari Senin."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rapat koordinasi itu dilaksanakan di gedung balai kota pada Hari senin."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rapat Koordinasi Itu dilaksanakan di Gedung balai kota pada hari Senin."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rapat koordinasi itu dilaksanakan di Gedung Balai Kota pada hari Senin."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Nama gedung resmi ('Gedung Balai Kota') dan nama hari ('Senin') diawali huruf kapital; kata 'hari' tetap huruf kecil."
+        }
+      ],
+      "key_concept": "EYD V: huruf kapital nama hari & gedung",
+      "tip": "Nama hari kapital, kata 'hari' kecil; nama diri tempat kapital."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-134",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Kalimat efektif dan ejaan baku (EYD V)",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Penulisan bentuk terikat **di-** (imbuhan) dan kata depan **di** yang tepat sesuai EYD V terdapat pada kalimat ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berkas lamaran disimpan di lemari arsip yang telah di segel."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berkas lamaran disimpan dilemari arsip yang telah disegel."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berkas lamaran di simpan dilemari arsip yang telah di segel."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berkas lamaran di simpan di lemari arsip yang telah disegel."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berkas lamaran disimpan di lemari arsip yang telah disegel."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Awalan pasif 'di-' dirangkai (disimpan, disegel); kata depan tempat 'di' dipisah (di lemari)."
+        }
+      ],
+      "key_concept": "EYD V: di- vs di",
+      "tip": "Uji pasif: bisa diganti 'me-' -> rangkai. Tempat/waktu -> pisah."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-135",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Kalimat efektif dan ejaan baku (EYD V)",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Manakah penulisan tanda koma yang tepat dalam kalimat majemuk bertingkat sesuai EYD V?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Permohonan, dapat langsung diproses jika dokumen telah lengkap."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika dokumen telah lengkap permohonan dapat langsung diproses."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika dokumen telah lengkap, permohonan dapat langsung diproses."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika, dokumen telah lengkap permohonan dapat langsung diproses."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Permohonan dapat langsung diproses, jika dokumen telah lengkap."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Anak kalimat yang mendahului induk kalimat dipisahkan koma. Jika induk kalimat di depan, tidak perlu koma sebelum 'jika'."
+        }
+      ],
+      "key_concept": "EYD V: tanda koma anak kalimat",
+      "tip": "Anak kalimat di depan -> pakai koma. Di belakang -> tanpa koma."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-136",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Kalimat efektif dan ejaan baku (EYD V)",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Penulisan gelar akademik dan sapaan yang sesuai kaidah EYD V adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "dr. Ratna Sari, M.SI."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dr. Ratna Sari, M.Si."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "DR. Ratna Sari, M.Si"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dr Ratna Sari, MSi."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dr. Ratna Sari M.Si"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Doktor disingkat 'Dr.' (huruf awal kapital, titik); setelah nama diberi koma sebelum gelar belakang; setiap singkatan gelar diakhiri titik."
+        }
+      ],
+      "key_concept": "EYD V: penulisan gelar akademik",
+      "tip": "Dr. = Doktor; dr. = dokter medis. Pisahkan nama & gelar dengan koma."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-137",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Kalimat efektif dan ejaan baku (EYD V)",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perbaikan paling tepat agar kalimat *\"Agar supaya pelayanan menjadi lebih cepat maka petugas menambah loket\"* menjadi efektif adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Agar supaya pelayanan lebih cepat petugas menambah loket."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Agar pelayanan lebih cepat, petugas menambah loket."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Demi agar pelayanan lebih cepat, maka petugas menambah loket."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Supaya pelayanan menjadi cepat maka petugas menambah loket."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Agar pelayanan lebih cepat maka petugas-petugas menambah loket."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hilangkan konjungsi ganda ('agar supaya') dan kata 'maka' yang merusak struktur induk kalimat."
+        }
+      ],
+      "key_concept": "Kalimat efektif (konjungsi tunggal)",
+      "tip": "Pilih salah satu: 'agar' atau 'supaya'; buang 'maka'."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-138",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Kalimat efektif dan ejaan baku (EYD V)",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Penulisan gabungan kata **pascasarjana** dan **antarinstansi** yang benar menurut EYD V adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "pascasarjana dan antarinstansi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "pascasarjana dan antar instansi"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "pasca sarjana dan antar instansi"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "pasca sarjana dan antarinstansi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "pasca-sarjana dan antar-instansi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Bentuk terikat 'pasca-' dan 'antar-' ditulis serangkai dengan kata yang mengikutinya apabila bukan huruf kapital/singkatan."
+        }
+      ],
+      "key_concept": "EYD V: bentuk terikat",
+      "tip": "pasca-, antar-, non-, sub-, pra- dirangkai jika diikuti kata biasa."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-139",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Makna kata, istilah baku, dan kohesi-koherensi",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Manakah kelompok kata berikut yang seluruhnya merupakan **kata baku** menurut KBBI?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "analisis, aktivitas, ijin, resiko"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "analisa, aktivitas, ijin, risiko"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "analisis, aktivitas, izin, risiko"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "analisa, aktifitas, ijin, resiko"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "analisis, aktifitas, izin, resiko"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Bentuk baku KBBI: analisis (bukan analisa), aktivitas (bukan aktifitas), izin (bukan ijin), risiko (bukan resiko)."
+        }
+      ],
+      "key_concept": "Kata baku KBBI sering keluar",
+      "tip": "Hafalkan pasangan rawan: analisis, aktivitas, izin, risiko."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-140",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Makna kata, istilah baku, dan kohesi-koherensi",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Manakah penulisan kata baku yang tepat untuk melengkapi kalimat: *\"Tim menyusun ... kegiatan agar pelaksanaan berjalan sesuai ... waktu.\"*?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "jadwal; tenngat"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "jadual; tenggat"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "jadual; tenggang"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "jadwal; tenggang"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "jadwal; tenggat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "KBBI membakukan 'jadwal' (bukan jadual) dan 'tenggat' (batas waktu), bukan 'tenggang' (rentang/jeda/toleransi)."
+        }
+      ],
+      "key_concept": "KBBI: jadwal & tenggat vs tenggang",
+      "tip": "Tenggat = batas akhir; tenggang = jeda waktu / toleransi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-141",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Makna kata, istilah baku, dan kohesi-koherensi",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Kata **komprehensif** dalam kalimat *\"Pemerintah menyusun kajian komprehensif sebelum menetapkan kebijakan\"* bermakna ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sementara sambil menunggu keputusan baru"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyeluruh dan luas mencakup berbagai aspek penting"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rahasia sehingga tidak boleh diketahui publik"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Didasarkan pada perkiraan pribadi semata"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Singkat dan hanya menyoroti satu masalah kecil"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Komprehensif berarti luas, lengkap, dan mampu menangkap keseluruhan ruang lingkup persoalan."
+        }
+      ],
+      "key_concept": "Makna kosakata serapan",
+      "tip": "Komprehensif = menyeluruh/lengkap."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-142",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Makna kata, istilah baku, dan kohesi-koherensi",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Manakah penggunaan kata hubung **antarkalimat** yang tepat pada paragraf berikut?\n*\"Kapasitas ruang tunggu telah ditambah dua kali lipat. ..., antrean masih memanjang pada pagi hari.\"*"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sedangkan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Agar"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Namun"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetapi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melainkan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "'Namun' merupakan konjungsi pertentangan antarkalimat yang diletakkan di awal kalimat diikuti koma. 'Tetapi/sedangkan/melainkan' adalah konjungsi intrakalimat."
+        }
+      ],
+      "key_concept": "Konjungsi antarkalimat vs intrakalimat",
+      "tip": "Awal kalimat + koma -> 'Namun,' bukan 'Tetapi,'."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-143",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Makna kata, istilah baku, dan kohesi-koherensi",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pasangan kata baku menurut KBBI berikut ini yang seluruhnya benar adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "praktik, apotek, kuitansi, obyek"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "praktik, apotek, kuitansi, objek"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "praktik, apotik, kuitansi, objek"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "praktek, apotik, kwitansi, obyek"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "praktek, apotek, kwitansi, objek"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Bentuk baku KBBI: praktik, apotek, kuitansi, objek."
+        }
+      ],
+      "key_concept": "Kata baku KBBI (praktik/apotek/kuitansi)",
+      "tip": "Gunakan 'i' pada praktik/kuitansi, 'e' pada apotek, 'j' pada objek."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-144",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Makna kata, istilah baku, dan kohesi-koherensi",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Imbuhan **pe-an** dalam kata *\"pembangunan jembatan\"* menyatakan makna ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tempat tinggal para pekerja bangunan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hasil akhir yang sudah hancur"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kumpulan orang yang merancang gedung"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Alat khusus untuk menggali tanah"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Proses atau perbuatan membangun"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Konfiks pe-an pada kata dasar kerja (bangun) menyatakan proses atau tindakan."
+        }
+      ],
+      "key_concept": "Makna konfiks pe-an",
+      "tip": "Pembangunan = proses/perbuatan membangun."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-145",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Evaluasi informasi dan ragam bahasa dinas",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Penulisan kalimat penutup surat dinas yang paling efektif dan baku adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Demikian atas perhatian dan kerja samanya kami haturkan terima kasih."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Atas perhatian Bapak/Ibu diucapkan terima kasih yang sebesar-besarnya."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Atas perhatiannya kami mengucapkan banyak-banyak terima kasih."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Atas perhatian Bapak/Ibu, kami ucapkan terima kasih."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Terima kasih banyak atas perhatian saudara-saudara semuanya."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gunakan sapaan jelas ('Bapak/Ibu'), bukan '-nya', dan hindari pengulangan berlebih seperti 'banyak-banyak' atau 'sebesar-besarnya'."
+        }
+      ],
+      "key_concept": "Penutup surat dinas baku",
+      "tip": "Rumus aman: Atas perhatian Bapak/Ibu, kami ucapkan terima kasih."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-146",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Evaluasi informasi dan ragam bahasa dinas",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ciri utama **ragam bahasa dinas** yang baik dalam naskah pemerintahan adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Panjang bertele-tele agar terkesan formal dan berwibawa"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Puitis, penuh kiasan, dan menggunakan bahasa pergaulan santai"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Lugas, baku, objektif, santun, dan tidak menimbulkan tafsir ganda"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Didominasi istilah asing yang tidak memiliki padanan jelas"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan singkatan tidak resmi agar hemat kertas"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Naskah dinas bertujuan menyampaikan informasi resmi secara tepat, tegas, dan mudah dipahami."
+        }
+      ],
+      "key_concept": "Ciri bahasa naskah dinas",
+      "tip": "Lugas + baku + objektif + bebas multitafsir."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-147",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Evaluasi informasi dan ragam bahasa dinas",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Penulisan tanggal surat dinas yang sesuai kaidah tata naskah resmi Indonesia adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "26 Desember 2026."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dua puluh enam Desember 2026"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "26 Des 2026."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jakarta, 26-12-2026."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "26 Desember 2026"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada surat berkop instansi, nama kota tidak perlu diulang bila sudah jelas, bulan ditulis lengkap dengan huruf awal kapital, dan tanpa tanda titik di akhir."
+        }
+      ],
+      "key_concept": "Tata naskah: tanggal surat dinas",
+      "tip": "Tulis: '26 Desember 2026' (tanpa titik di akhir)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-148",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Evaluasi informasi dan ragam bahasa dinas",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Manakah penulisan alamat tujuan surat dinas yang paling baku menurut EYD V?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Yth. Kepala Dinas Pendidikan Provinsi Jawa Barat\nJalan Dr. Radjiman No. 6\nBandung"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kepada Yth: Kepala Dinas Pendidikan Provinsi Jawa Barat\nJl. Dr. Radjiman no 6\nBandung"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kepada Yth. Bapak Kepala Dinas Pendidikan Provinsi Jawa Barat\nJln. Dr. Radjiman No. 6\nBandung."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Yth. Bapak/Ibu Kepala Dinas Pendidikan\nJln. Dr. Radjiman Nomor 6\nBANDUNG"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "YTH. Kepala Dinas Pendidikan Provinsi Jawa Barat\nJl Radjiman No. 6\nBandung."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hindari 'Kepada' di depan 'Yth.' (mubazir), jangan tambah sapaan 'Bapak/Ibu' sebelum nama jabatan, tulis 'Jalan' tidak disingkat, tanpa titik akhir baris."
+        }
+      ],
+      "key_concept": "Tata naskah: alamat tujuan surat",
+      "tip": "Buang 'Kepada' sebelum 'Yth.'; jangan dobel 'Bapak' sebelum jabatan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-149",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Evaluasi informasi dan ragam bahasa dinas",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam sebuah notulen rapat dinas, informasi penting yang **wajib** dicatat agar dapat ditindaklanjuti adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Daftar menu konsumsi beserta komentar pribadi setiap peserta"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Percakapan candaan pembuka sebelum agenda dimulai"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keluhan informal yang disampaikan di luar ruang rapat"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Nomor rekening pribadi seluruh tamu undangan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hari/tanggal, peserta, pokok bahasan, keputusan rapat, penanggung jawab, dan tenggat waktu"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Notulen rapat harus memuat fakta keputusan serta tindak lanjut (siapa mengerjakan apa dan kapan selesai)."
+        }
+      ],
+      "key_concept": "Isi wajib notulen rapat",
+      "tip": "Fokus keputusan + penanggung jawab + tenggat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BI-150",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "subcompetency": "Evaluasi informasi dan ragam bahasa dinas",
+    "indicator": "Menerapkan penalaran bacaan, kalimat efektif, EYD V, KBBI, dan tata naskah dinas",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Manakah kalimat pengumuman resmi yang bebas dari **ambiguitas** (makna ganda)?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Istri pejabat yang baru dilantik itu hadir dalam acara."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bantuan buku sejarah baru dibagikan kepada sekolah."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengumuman bagi pegawai baru diangkat harus segera melapor."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pemohon wajib menyerahkan fotokopi KTP yang telah dilegalisasi sebelum pukul 14.00 WIB."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pelayanan kantor cabang yang lama akan dipindahkan bulan depan."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Opsi pertama memiliki rujukan yang jelas tanpa frasa bercabang. Empat kalimat lain bermakna ganda (mis. 'yang baru dilantik' = istri atau pejabat; 'sejarah baru' = buku baru atau sejarah baru)."
+        }
+      ],
+      "key_concept": "Hindari kalimat ambigu dalam dinas",
+      "tip": "Uji apakah suatu frasa bisa merujuk dua objek berbeda."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

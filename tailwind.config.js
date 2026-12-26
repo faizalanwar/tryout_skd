@@ -1,0 +1,78 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        // Material Design 3 semantic tokens (light tonal palette seeded from #0F4C5C)
+        md: {
+          primary: 'var(--md-sys-color-primary)',
+          'on-primary': 'var(--md-sys-color-on-primary)',
+          'primary-container': 'var(--md-sys-color-primary-container)',
+          'on-primary-container': 'var(--md-sys-color-on-primary-container)',
+          secondary: 'var(--md-sys-color-secondary)',
+          'on-secondary': 'var(--md-sys-color-on-secondary)',
+          'secondary-container': 'var(--md-sys-color-secondary-container)',
+          'on-secondary-container': 'var(--md-sys-color-on-secondary-container)',
+          tertiary: 'var(--md-sys-color-tertiary)',
+          'on-tertiary': 'var(--md-sys-color-on-tertiary)',
+          'tertiary-container': 'var(--md-sys-color-tertiary-container)',
+          'on-tertiary-container': 'var(--md-sys-color-on-tertiary-container)',
+          error: 'var(--md-sys-color-error)',
+          'on-error': 'var(--md-sys-color-on-error)',
+          'error-container': 'var(--md-sys-color-error-container)',
+          'on-error-container': 'var(--md-sys-color-on-error-container)',
+          surface: 'var(--md-sys-color-surface)',
+          'surface-dim': 'var(--md-sys-color-surface-dim)',
+          'surface-bright': 'var(--md-sys-color-surface-bright)',
+          'surface-container-lowest': 'var(--md-sys-color-surface-container-lowest)',
+          'surface-container-low': 'var(--md-sys-color-surface-container-low)',
+          'surface-container': 'var(--md-sys-color-surface-container)',
+          'surface-container-high': 'var(--md-sys-color-surface-container-high)',
+          'surface-container-highest': 'var(--md-sys-color-surface-container-highest)',
+          'on-surface': 'var(--md-sys-color-on-surface)',
+          'on-surface-variant': 'var(--md-sys-color-on-surface-variant)',
+          outline: 'var(--md-sys-color-outline)',
+          'outline-variant': 'var(--md-sys-color-outline-variant)',
+        },
+        // Compatibility aliases mapped to MD3 tokens
+        canvas: 'var(--md-sys-color-surface)',
+        surface: 'var(--md-sys-color-surface-container-lowest)',
+        ink: 'var(--md-sys-color-on-surface)',
+        muted: 'var(--md-sys-color-on-surface-variant)',
+        border: 'var(--md-sys-color-outline-variant)',
+        teal: {
+          50: '#EAF3F5',
+          100: '#CBE5EC',
+          200: '#9ACBD8',
+          500: '#1D6B7E',
+          600: '#145B6B',
+          700: '#0F4C5C',
+          800: '#083946',
+          900: '#00242E',
+        },
+        warm: {
+          50: 'var(--md-sys-color-surface-container-low)',
+          100: 'var(--md-sys-color-surface-container)',
+          200: 'var(--md-sys-color-surface-container-highest)',
+        },
+      },
+      fontFamily: {
+        sans: ['Roboto', 'Segoe UI', 'Helvetica Neue', 'Arial', 'system-ui', 'sans-serif'],
+        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Consolas', 'monospace'],
+      },
+      borderRadius: {
+        'md-xs': 'var(--md-sys-shape-corner-extra-small)',
+        'md-sm': 'var(--md-sys-shape-corner-small)',
+        'md-md': 'var(--md-sys-shape-corner-medium)',
+        'md-lg': 'var(--md-sys-shape-corner-large)',
+        'md-xl': 'var(--md-sys-shape-corner-extra-large)',
+      },
+      boxShadow: {
+        soft: '0 1px 2px rgba(0, 31, 38, 0.06), 0 1px 3px rgba(0, 31, 38, 0.04)',
+        card: '0 2px 6px rgba(0, 31, 38, 0.08), 0 1px 2px rgba(0, 31, 38, 0.04)',
+      },
+    },
+  },
+  plugins: [],
+};

@@ -1,0 +1,722 @@
+[
+  {
+    "id": "FC-001",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "front": "Apa perbedaan utama nasionalisme dan chauvinisme?",
+    "back": "Nasionalisme mencintai bangsa sendiri dengan tetap menghormati bangsa lain; chauvinisme berlebihan dan merendahkan bangsa lain.",
+    "explanation": "Dalam soal TWK, pilih selalu opsi cinta tanah air yang terbuka, konstruktif, dan non-xenofobia."
+  },
+  {
+    "id": "FC-002",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "front": "Bagaimana wujud cinta tanah air dalam pengadaan barang/jasa instansi?",
+    "back": "Memprioritaskan produk dalam negeri berstandar mutu (SNI/TKDN) melalui mekanisme resmi.",
+    "explanation": "Nasionalisme birokrasi selalu berjalan seiring dengan mutu dan transparansi."
+  },
+  {
+    "id": "FC-003",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "front": "Apa makna kedaulatan bahasa dalam pelayanan publik?",
+    "back": "Mengutamakan penggunaan Bahasa Indonesia baku pada dokumen, aplikasi, dan informasi resmi.",
+    "explanation": "Berlandaskan Pasal 36 UUD NRI 1945 dan UU No. 24/2009."
+  },
+  {
+    "id": "FC-004",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "front": "Bagaimana menyikapi kritik warga berbasis data terhadap kebijakan pemerintah?",
+    "back": "Menerimanya sebagai partisipasi konstruktif warga negara untuk perbaikan kebijakan.",
+    "explanation": "Kritik berbasis fakta bukan sikap anti-negara, melainkan kontrol sosial demokratis."
+  },
+  {
+    "id": "FC-005",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "front": "Apa sikap terbaik ASN menghadapi polarisasi politik pasca-pemilu?",
+    "back": "Menjaga netralitas dan memfokuskan seluruh energi kerja pada pelayanan publik setara.",
+    "explanation": "ASN adalah perekat persatuan bangsa di atas kepentingan golongan."
+  },
+  {
+    "id": "FC-006",
+    "category": "TWK",
+    "competency": "Nasionalisme",
+    "front": "Bagaimana nasionalisme menghadapi arus budaya populer global?",
+    "back": "Selektif, adaptif, dan memanfaatkan media digital untuk memajukan jati diri budaya Nusantara.",
+    "explanation": "Hindari isolasionisme tertutup maupun westernisasi tanpa filter."
+  },
+  {
+    "id": "FC-007",
+    "category": "TWK",
+    "competency": "Integritas",
+    "front": "Apa arti inti dari integritas bagi seorang ASN?",
+    "back": "Keselarasan antara pikiran, perkataan, sikap, dan tindakan berdasarkan kejujuran.",
+    "explanation": "Integritas diuji paling nyata ketika tidak ada pengawasan langsung."
+  },
+  {
+    "id": "FC-008",
+    "category": "TWK",
+    "competency": "Integritas",
+    "front": "Berapa batas waktu wajib lapor gratifikasi ke KPK/UPG?",
+    "back": "Paling lambat 30 hari kerja sejak tanggal gratifikasi diterima.",
+    "explanation": "Pemberian terkait jabatan/layanan wajib ditolak atau dilaporkan."
+  },
+  {
+    "id": "FC-009",
+    "category": "TWK",
+    "competency": "Integritas",
+    "front": "Apa yang harus dilakukan bila saudara kandung ikut seleksi yang Anda nilai?",
+    "back": "Mengungkapkan benturan kepentingan secara tertulis dan mengundurkan diri dari penilaian paket itu.",
+    "explanation": "Deklarasi dan penarikan diri melindungi objektivitas institusi."
+  },
+  {
+    "id": "FC-010",
+    "category": "TWK",
+    "competency": "Integritas",
+    "front": "Apa prinsip pertanggungjawaban biaya perjalanan dinas *at cost*?",
+    "back": "Berdasarkan bukti pengeluaran riil; seluruh sisa dana wajib dikembalikan ke kas.",
+    "explanation": "Menolak penggelembungan anggaran maupun kuitansi fiktif."
+  },
+  {
+    "id": "FC-011",
+    "category": "TWK",
+    "competency": "Integritas",
+    "front": "Kapan kewajiban netralitas politik ASN berlaku?",
+    "back": "Berlaku penuh di dalam maupun di luar jam kerja, baik luring maupun media sosial.",
+    "explanation": "Termasuk larangan simbol dukungan, like/share kampanye, dan lobi suara."
+  },
+  {
+    "id": "FC-012",
+    "category": "TWK",
+    "competency": "Integritas",
+    "front": "Apa tindakan benar bila menemukan kesalahan kecil pada data sebelum diserahkan?",
+    "back": "Mengakui jujur, memperbaiki dari bukti asli, dan melaporkan revisinya secara transparan.",
+    "explanation": "Integritas tidak mengenal kompromi pada manipulasi angka."
+  },
+  {
+    "id": "FC-013",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "front": "Sebutkan 5 nilai dasar bela negara!",
+    "back": "Cinta tanah air; sadar berbangsa-bernegara; setia Pancasila; rela berkorban; kemampuan awal bela negara.",
+    "explanation": "Dasar hukum: UU No. 23 Tahun 2019."
+  },
+  {
+    "id": "FC-014",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "front": "Apa saja contoh ancaman non-militer di ruang kerja ASN modern?",
+    "back": "Serangan siber (*phishing*), korupsi, penyalahgunaan narkotika, hoaks, dan paham ekstremisme.",
+    "explanation": "Bela negara ASN dilakukan melalui profesi, integritas, dan kewaspadaan."
+  },
+  {
+    "id": "FC-015",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "front": "Langkah pertama menerima surel *phishing* mengatasnamakan admin TI?",
+    "back": "Jangan klik tautan, verifikasi lewat kanal resmi, lalu laporkan ke tim TI/CSIRT.",
+    "explanation": "Memutus rantai sebaran melindungi seluruh sistem instansi."
+  },
+  {
+    "id": "FC-016",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "front": "Apa 3 cek cepat sebelum membagikan berita yang memicu emosi?",
+    "back": "Cek sumber resmi, tanggal kejadian, dan kesesuaian lokasi/konteks.",
+    "explanation": "Prinsip saring sebelum sharing mencegah polarisasi digital."
+  },
+  {
+    "id": "FC-017",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "front": "Apa bentuk kemampuan awal bela negara secara non-fisik?",
+    "back": "Menjaga kesehatan fisik/mental, literasi hukum, kesiapsiagaan bencana, dan disiplin kerja.",
+    "explanation": "Tidak terbatas pada latihan militer bersenjata."
+  },
+  {
+    "id": "FC-018",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "front": "Apa peran arsiparis atau analis data dalam bela negara?",
+    "back": "Melindungi aset informasi negara dan memastikan bantuan/kebijakan tepat sasaran.",
+    "explanation": "Setiap profesi memiliki kontribusi nyata menjaga ketahanan nasional."
+  },
+  {
+    "id": "FC-019",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "front": "Sebutkan 3 dimensi ideologi terbuka pada Pancasila!",
+    "back": "Nilai dasar (tetap), nilai instrumental (UU/kebijakan dinamis), dan nilai praksis (perilaku harian).",
+    "explanation": "Dimensi idealisme, normatif, dan realitas juga menjadi ciri ideologi terbuka."
+  },
+  {
+    "id": "FC-020",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "front": "Isi pokok Pasal 1 ayat (1)–(3) UUD NRI Tahun 1945?",
+    "back": "(1) Negara Kesatuan berbentuk Republik; (2) Kedaulatan rakyat menurut UUD; (3) Negara hukum.",
+    "explanation": "Tiga fondasi utama sistem ketatanegaraan Indonesia."
+  },
+  {
+    "id": "FC-021",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "front": "Pasal mana yang mengatur kesetaraan di hukum serta hak-wajib bela negara?",
+    "back": "Pasal 27 ayat (1) = kesetaraan hukum; Pasal 27 ayat (2) = pekerjaan layak; Pasal 27 ayat (3) = bela negara.",
+    "explanation": "Pasal wajib hafal SKD."
+  },
+  {
+    "id": "FC-022",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "front": "Pasal apa yang menegaskan batasan pelaksanaan HAM di Indonesia?",
+    "back": "Pasal 28J ayat (2) UUD NRI Tahun 1945.",
+    "explanation": "HAM tidak bebas tanpa batas; tunduk pada hukum dan hak orang lain."
+  },
+  {
+    "id": "FC-023",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "front": "Berapa minimal prioritas anggaran pendidikan menurut Pasal 31 ayat (4)?",
+    "back": "Sekurang-kurangnya 20% dari APBN dan APBD.",
+    "explanation": "Amanat konstitusi untuk mencerdaskan kehidupan bangsa."
+  },
+  {
+    "id": "FC-024",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "front": "Apa yang tidak dapat diubah menurut Pasal 37 ayat (5) UUD NRI 1945?",
+    "back": "Bentuk Negara Kesatuan Republik Indonesia (NKRI).",
+    "explanation": "Final dan mengikat seluruh penyelenggara negara."
+  },
+  {
+    "id": "FC-025",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "front": "Apa perbedaan NKRI berotonomi daerah dengan negara federal?",
+    "back": "NKRI memiliki satu konstitusi dan kedaulatan tunggal di pusat; otonomi adalah pelimpahan urusan layanan.",
+    "explanation": "Urusan hankam, luar negeri, moneter tetap kewenangan pusat."
+  },
+  {
+    "id": "FC-026",
+    "category": "TWK",
+    "competency": "Empat Konsensus Kebangsaan",
+    "front": "Apa makna utama Bhinneka Tunggal Ika dalam kebijakan publik?",
+    "back": "Persatuan tanpa menyeragamkan identitas budaya; menghormati keragaman secara inklusif.",
+    "explanation": "Keragaman adalah modal kreatif, bukan hambatan modernisasi."
+  },
+  {
+    "id": "FC-027",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "front": "Kapan kata *di* ditulis terpisah dan kapan serangkai?",
+    "back": "Terpisah bila menyatakan tempat (*di kantor, di dalam*); serangkai bila awalan verba pasif (*disimpan, ditandatangani*).",
+    "explanation": "Salah satu jebakan EYD V paling sering diuji."
+  },
+  {
+    "id": "FC-028",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "front": "Manakah bentuk baku KBBI: *aktifitas/aktivitas*, *resiko/risiko*, *menganalisa/menganalisis*?",
+    "back": "Baku: **aktivitas**, **risiko**, dan **menganalisis** (juga: kualitas, praktik, sistem, antre, apotek).",
+    "explanation": "Pola serapan *-ivity* selalu menjadi *-ivitas* dengan huruf **v**."
+  },
+  {
+    "id": "FC-029",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "front": "Mengapa kalimat 'Bagi peserta yang terlambat dilarang masuk' tidak efektif?",
+    "back": "Kehilangan subjek eksplisit karena diawali preposisi *bagi*.",
+    "explanation": "Perbaikan: 'Peserta yang terlambat dilarang masuk.'"
+  },
+  {
+    "id": "FC-030",
+    "category": "TWK",
+    "competency": "Bahasa Indonesia",
+    "front": "Bagaimana penulisan penutup & tanggal surat dinas yang baku?",
+    "back": "'Atas perhatian dan kerja sama Saudara, kami ucapkan terima kasih.' Tanggal tanpa titik di akhir: `14 Agustus 2026`.",
+    "explanation": "*Kerja sama* dan *terima kasih* ditulis terpisah; hindari *-nya* ambigu."
+  },
+  {
+    "id": "FC-031",
+    "category": "TIU",
+    "competency": "Verbal",
+    "front": "Rumus Modus Ponens & Modus Tollens dalam Silogisme?",
+    "back": "Ponens: P → Q, P ⊢ Q. Tollens: P → Q, ~Q ⊢ ~P.",
+    "explanation": "Hati-hati sesat pikir: P → Q, ~P TIDAK otomatis menghasilkan ~Q."
+  },
+  {
+    "id": "FC-032",
+    "category": "TIU",
+    "competency": "Verbal",
+    "front": "Apa bentuk ekuivalen (kontraposisi) dari implikasi P → Q?",
+    "back": "P → Q ≡ ~Q → ~P ≡ ~P ∨ Q.",
+    "explanation": "Gunakan trik ini saat tidak ada opsi yang persis berbentuk premis."
+  },
+  {
+    "id": "FC-033",
+    "category": "TIU",
+    "competency": "Verbal",
+    "front": "Apa negasi dari pernyataan 'Semua pegawai hadir tepat waktu'?",
+    "back": "'Ada/sebagian pegawai yang tidak hadir tepat waktu' (bukan 'Tidak ada pegawai hadir').",
+    "explanation": "Negasi kuantor universal selalu berupa kuantor partikular negatif."
+  },
+  {
+    "id": "FC-034",
+    "category": "TIU",
+    "competency": "Verbal",
+    "front": "Apa kaidah emas kuantor 'Semua + Sebagian'?",
+    "back": "Jika satu premis memakai 'sebagian', kesimpulan sah juga memakai 'sebagian'.",
+    "explanation": "Singkirkan opsi yang melompat menjadi 'semua'."
+  },
+  {
+    "id": "FC-035",
+    "category": "TIU",
+    "competency": "Verbal",
+    "front": "Apa fokus **Penalaran Induktif** (materi baru TIU 2026)?",
+    "back": "Menarik generalisasi atau pola paling proporsional & berpeluang benar dari sejumlah observasi.",
+    "explanation": "Waspadai kata mutlak pengecoh: *selalu, pasti, tidak pernah, satu-satunya*."
+  },
+  {
+    "id": "FC-036",
+    "category": "TIU",
+    "competency": "Verbal",
+    "front": "Apa bukti terkuat untuk menguji argumen sebab-akibat induktif?",
+    "back": "Keberadaan kelompok pembanding/kontrol serupa tanpa perlakuan.",
+    "explanation": "Juga periksa durasi pengamatan dan faktor perancu lain."
+  },
+  {
+    "id": "FC-037",
+    "category": "TIU",
+    "competency": "Verbal",
+    "front": "Urutan mengisi soal **Penalaran Analitis** posisi/urutan?",
+    "back": "1) **Posisi pasti** → 2) **Blok** (berdampingan) → 3) **Hitung tempat sisa** → 4) **Larangan** (tidak di X / tidak bersebelahan).",
+    "explanation": "Isi posisi tetap dulu, tempel blok bersebelahan, cek ruang kosong tersisa untuk menempatkan blok, lalu eliminasi kemungkinan lewat syarat larangan."
+  },
+  {
+    "id": "FC-038",
+    "category": "TIU",
+    "competency": "Verbal",
+    "front": "Kapan dua premis tidak bisa ditarik kesimpulan pasti?",
+    "back": "Ketika term penghubung (penengah) tidak terdistribusi sama sekali atau keduanya partikular/negatif.",
+    "explanation": "Contoh: 'Sebagian A adalah B' + 'Sebagian B adalah C' → tidak bisa disimpulkan."
+  },
+  {
+    "id": "FC-039",
+    "category": "TIU",
+    "competency": "Numerik",
+    "front": "Sebutkan 3 identitas aljabar cepat wajib TIU!",
+    "back": "a²−b² = (a−b)(a+b); (a+b)² = a²+2ab+b²; (a−b)² = a²−2ab+b².",
+    "explanation": "Memotong waktu hitung kuadrat besar dari 1 menit menjadi 5 detik."
+  },
+  {
+    "id": "FC-040",
+    "category": "TIU",
+    "competency": "Numerik",
+    "front": "Konversi cepat persentase istimewa ke pecahan!",
+    "back": "12,5%=1/8; 25%=1/4; 33⅓%=1/3; 37,5%=3/8; 62,5%=5/8; 66⅔%=2/3; 75%=3/4.",
+    "explanation": "Ubah % menjadi pecahan sebelum mengalikan bilangan besar."
+  },
+  {
+    "id": "FC-041",
+    "category": "TIU",
+    "competency": "Numerik",
+    "front": "Apakah diskon 20% lalu 10% sama dengan diskon tunggal 30%?",
+    "back": "TIDAK. Diskon beruntun = 1 − (0,8 × 0,9) = 28% (lebih kecil dari 30%).",
+    "explanation": "Jebakan klasik pada soal Perbandingan Kuantitatif."
+  },
+  {
+    "id": "FC-042",
+    "category": "TIU",
+    "competency": "Numerik",
+    "front": "Cara menghitung harga beli (HB) dari harga jual (HJ) & untung p%?",
+    "back": "HB = HJ × 100 / (100 + p).",
+    "explanation": "Jangan mengalikan p% langsung dari HJ!"
+  },
+  {
+    "id": "FC-043",
+    "category": "TIU",
+    "competency": "Numerik",
+    "front": "Urutan uji pola cepat untuk soal **Deret Angka**?",
+    "back": "1) Selisih tetap; 2) Bertingkat 2; 3) Loncat 1 suku (selang-seling); 4) Operasi ×,+; 5) Fibonacci/prima/kuadrat.",
+    "explanation": "Jika angka naik-turun, langsung curigai deret selang-seling."
+  },
+  {
+    "id": "FC-044",
+    "category": "TIU",
+    "competency": "Numerik",
+    "front": "Sebutkan 12 bilangan prima pertama!",
+    "back": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37.",
+    "explanation": "1 BUKAN bilangan prima; 2 satu-satunya prima genap."
+  },
+  {
+    "id": "FC-045",
+    "category": "TIU",
+    "competency": "Numerik",
+    "front": "Rumus waktu **berpapasan** dan **menyusul**?",
+    "back": "Berpapasan = Jarak ÷ (v₁+v₂). Menyusul = Selisih jarak awal ÷ (v₂−v₁).",
+    "explanation": "Pastikan satuan jarak dan kecepatan konsisten (km & km/jam)."
+  },
+  {
+    "id": "FC-046",
+    "category": "TIU",
+    "competency": "Numerik",
+    "front": "Jalan pintas waktu kerja bersama 2 pekerja (a dan b jam)?",
+    "back": "t = (a × b) ÷ (a + b).",
+    "explanation": "Jauh lebih cepat daripada menyamakan penyebut 1/a + 1/b."
+  },
+  {
+    "id": "FC-047",
+    "category": "TIU",
+    "competency": "Numerik",
+    "front": "Rumus perbandingan berbalik nilai (pekerja & waktu)?",
+    "back": "P₁ × T₁ = P₂ × T₂.",
+    "explanation": "Pekerja bertambah → waktu selesai berkurang."
+  },
+  {
+    "id": "FC-048",
+    "category": "TIU",
+    "competency": "Numerik",
+    "front": "Rumus irisan dua himpunan (Diagram Venn)?",
+    "back": "Total = A + B − (A∩B) + Tidak keduanya.",
+    "explanation": "Hati-hati membedakan 'hanya A' dengan 'A'."
+  },
+  {
+    "id": "FC-049",
+    "category": "TIU",
+    "competency": "Numerik",
+    "front": "Rumus kombinasi C(n, r) vs permutasi P(n, r)?",
+    "back": "Kombinasi (urutan diabaikan): n! / (r!(n−r)!). Permutasi (urutan penting): n! / (n−r)!.",
+    "explanation": "Pemilihan tim tanpa jabatan = Kombinasi; juara 1-2-3 = Permutasi."
+  },
+  {
+    "id": "FC-050",
+    "category": "TIU",
+    "competency": "Numerik",
+    "front": "Strategi soal **Perbandingan Kuantitatif 3 data (P, Q, R)**?",
+    "back": "Hitung nilai paling mudah dahulu, lalu bandingkan dua lainnya relatif tanpa harus dihitung penuh jika selisihnya jelas.",
+    "explanation": "Sesuai pembaruan kisi-kisi SKD 2026."
+  },
+  {
+    "id": "FC-051",
+    "category": "TIU",
+    "competency": "Figural",
+    "front": "Strategi cepat mengerjakan **Analogi Gambar** (A:B :: C:?)?",
+    "back": "Lacak 1 atribut tiap kali: rotasi → inversi warna/arsiran → gaya garis → posisi titik kecil.",
+    "explanation": "Eliminasi opsi langsung begitu menemukan 1 atribut tidak cocok."
+  },
+  {
+    "id": "FC-052",
+    "category": "TIU",
+    "competency": "Figural",
+    "front": "Apa yang berubah pada pola **Serial Gambar** yang memiliki dua jarum?",
+    "back": "Masing-masing jarum berputar dengan sudut/arah independen (mis. +45° CW dan −90° CCW).",
+    "explanation": "Lacak jarum pendek dahulu, baru jarum panjang."
+  },
+  {
+    "id": "FC-053",
+    "category": "TIU",
+    "competency": "Figural",
+    "front": "Trik menaklukkan **Serial Grid 3×3** (titik/sel bergerak)?",
+    "back": "Ubah posisi sel menjadi koordinat (baris, kolom) untuk menemukan pola belok atau lompat.",
+    "explanation": "Periksa apakah sel membentuk jejak 2 kotak atau hanya 1 kotak pindah."
+  },
+  {
+    "id": "FC-054",
+    "category": "TIU",
+    "competency": "Figural",
+    "front": "Apa prinsip **Latin Square** pada **Penalaran Matriks 3×3** (materi baru 2026)?",
+    "back": "Setiap baris dan kolom memuat tepat satu dari tiap bentuk/warna/jumlah tanpa pengulangan.",
+    "explanation": "Tentukan atribut yang 'hilang' pada baris ke-3 dan kolom ke-3."
+  },
+  {
+    "id": "FC-055",
+    "category": "TIU",
+    "competency": "Figural",
+    "front": "Bagaimana membedakan operasi **UNION** vs **XOR** di Penalaran Matriks?",
+    "back": "Cek 1 ruas yang ada di Kol 1 dan Kol 2: bila tetap muncul di Kol 3 → UNION; bila hilang → XOR.",
+    "explanation": "Teknik 3 detik paling ampuh untuk matriks ruas garis."
+  },
+  {
+    "id": "FC-056",
+    "category": "TIU",
+    "competency": "Figural",
+    "front": "Apa yang harus dicek pada matriks titik/elemen aritmetika?",
+    "back": "Apakah Kol 1 + Kol 2 = Kol 3 (atau Kol 1 − Kol 2), baik arah horizontal maupun vertikal.",
+    "explanation": "Konversi elemen visual ke angka di kertas buram."
+  },
+  {
+    "id": "FC-057",
+    "category": "TIU",
+    "competency": "Figural",
+    "front": "Bagaimana melacak rotasi ruas garis 8 arah mata angin?",
+    "back": "Pilih 1 ruas paling terpisah/unik, lalu hitung kelipatan 45° searah atau berlawanan jarum jam.",
+    "explanation": "Cek juga apakah jumlah total ruas tetap atau bertambah."
+  },
+  {
+    "id": "FC-058",
+    "category": "TIU",
+    "competency": "Figural",
+    "front": "Jenis soal figural apa yang DIHAPUS pada KepmenPANRB 674/2026?",
+    "back": "Ketidaksamaan gambar dihapus dan diganti dengan **Penalaran Matriks**.",
+    "explanation": "Analogi kata pada verbal juga diganti dengan **Penalaran Induktif**."
+  },
+  {
+    "id": "FC-059",
+    "category": "TIU",
+    "competency": "Figural",
+    "front": "Trik hemat waktu pada soal pertukaran bangun luar–dalam?",
+    "back": "Pastikan apakah warna isian ikut berpindah mengikuti bangunnya atau menetap di posisinya.",
+    "explanation": "Pengecoh utama biasanya menukar bentuk tanpa memindahkan warnanya."
+  },
+  {
+    "id": "FC-060",
+    "category": "TIU",
+    "competency": "Figural",
+    "front": "Berapa alokasi waktu ideal per soal TIU saat ujian 100 menit?",
+    "back": "Rata-rata ±55 detik per soal; tandai ragu dan lewati sementara bila mentok lebih dari 75 detik.",
+    "explanation": "Kumpulkan poin mudah lebih dahulu agar tidak kehabisan waktu."
+  },
+  {
+    "id": "FC-061",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "front": "Apa ciri utama opsi **skor 5** pada Pelayanan Publik?",
+    "back": "Proaktif, empatik, tuntas di tempat, transparan, adil tanpa diskriminasi, dan tetap taat prosedur.",
+    "explanation": "Opsi 'mengarahkan ke rekan/tunggu dulu' biasanya skor 3–4."
+  },
+  {
+    "id": "FC-062",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "front": "Bagaimana urutan emas menangani warga yang marah karena keterlambatan?",
+    "back": "Dengar aktif tanpa menyela → minta maaf empatik → cek fakta status → beri solusi & kepastian waktu.",
+    "explanation": "Jangan membela diri atau menyalahkan unit lain."
+  },
+  {
+    "id": "FC-063",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "front": "Bagaimana melayani kelompok rentan (lansia/disabilitas/ibu membawa bayi)?",
+    "back": "Berikan pendampingan proaktif & jalur prioritas secara transparan agar tidak memicu rasa tidak adil.",
+    "explanation": "Empati + kepastian aturan = skor 5."
+  },
+  {
+    "id": "FC-064",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "front": "Apa sikap terbaik saat menerima keluhan berulang soal alur layanan?",
+    "back": "Dokumentasikan pola keluhan dan usulkan perbaikan sistemik (panduan visual/penyederhanaan alur).",
+    "explanation": "Bukan sekadar sabar menjawab ulang setiap hari."
+  },
+  {
+    "id": "FC-065",
+    "category": "TKP",
+    "competency": "Pelayanan Publik",
+    "front": "Bagaimana menyikapi kenalan dekat yang minta didahulukan antreannya?",
+    "back": "Tolak dengan santun, jelaskan prinsip keadilan antrean, arahkan mengambil nomor resmi.",
+    "explanation": "Integritas layanan berlaku tanpa favoritisme."
+  },
+  {
+    "id": "FC-066",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "front": "Apa ciri utama opsi **skor 5** pada Jejaring Kerja?",
+    "back": "Inisiatif koordinasi, berbagi informasi terbuka, tujuan bersama, dan pembagian peran yang adil.",
+    "explanation": "Lebih unggul daripada bekerja sendiri maupun melempar tugas."
+  },
+  {
+    "id": "FC-067",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "front": "Bila rekan satu tim jatuh sakit menjelang tenggat paparan, apa langkah terbaik?",
+    "back": "Koordinasi membagi ulang tugas secara proporsional bersama tim agar target tetap tercapai.",
+    "explanation": "Mengerjakan semuanya sendirian biasanya hanya skor 4."
+  },
+  {
+    "id": "FC-068",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "front": "Bagaimana mengatasi miskomunikasi nada bicara yang tegang lewat pesan teks?",
+    "back": "Ajak bicara langsung/telepon secara tenang untuk meluruskan maksud dan memulihkan suasana tim.",
+    "explanation": "Pesan teks mudah kehilangan intonasi."
+  },
+  {
+    "id": "FC-069",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "front": "Kapan mitra eksternal/komunitas sebaiknya dilibatkan dalam program?",
+    "back": "Sejak tahap perencanaan sebagai mitra setara sesuai peran masing-masing.",
+    "explanation": "Meningkatkan rasa memiliki dan keberlanjutan program."
+  },
+  {
+    "id": "FC-070",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "front": "Apa yang dilakukan saat terjadi perbedaan metode di antara dua tim proyek?",
+    "back": "Kembali ke indikator tujuan bersama, bandingkan kelebihan secara objektif, sepakati pendekatan terbaik.",
+    "explanation": "Hindari ego kubu maupun voting tergesa-gesa."
+  },
+  {
+    "id": "FC-071",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "front": "Apa ciri utama opsi **skor 5** pada Sosial Budaya?",
+    "back": "Adaptif, terbuka, inklusif, menghormati adat/keyakinan tanpa merendahkan, dan aktif meredam konflik.",
+    "explanation": "Tidak hanya pasif menghindar."
+  },
+  {
+    "id": "FC-072",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "front": "Apa sikap terbaik saat ditempatkan di daerah dengan budaya lokal baru?",
+    "back": "Aktif mempelajari dan menghormati kebiasaan setempat sambil tetap menjaga profesionalitas kerja.",
+    "explanation": "Merendahkan tradisi lokal adalah skor 1."
+  },
+  {
+    "id": "FC-073",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "front": "Bagaimana menyikapi rekan kerja penyandang disabilitas di tim?",
+    "back": "Tanya kebutuhan aksesibilitas dengan sopan dan berikan tugas setara berdasarkan kompetensi.",
+    "explanation": "Hindari meremehkan kapasitasnya atas dasar rasa kasihan."
+  },
+  {
+    "id": "FC-074",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "front": "Bagaimana posisi ASN saat dua kelompok warga berselisih di ruang tunggu?",
+    "back": "Netral, tenang, verifikasi fakta secara terbuka, dan fokus pada penyelesaian layanan.",
+    "explanation": "Jangan memihak atau menyuruh keamanan mengusir tanpa penjelasan."
+  },
+  {
+    "id": "FC-075",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "front": "Bagaimana menyikapi program pembangunan yang bersinggungan dengan ruang adat?",
+    "back": "Dialog partisipatif bersama tokoh adat untuk mencari penyesuaian konstruktif yang bermanfaat bersama.",
+    "explanation": "Musyawarah mencegah konflik jangka panjang."
+  },
+  {
+    "id": "FC-076",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "front": "Apa dua pagar wajib ASN saat memakai AI untuk pekerjaan?",
+    "back": "Selalu verifikasi kebenaran fakta/bahasa baku dan dilarang keras memasukkan data rahasia negara.",
+    "explanation": "Teknologi adalah alat bantu; akuntabilitas tetap pada manusia."
+  },
+  {
+    "id": "FC-077",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "front": "Apa yang dilakukan ketika melihat komputer loket terbuka tanpa dikunci saat istirahat?",
+    "back": "Kunci layar perangkat sesuai prosedur dan ingatkan rekan secara sopan demi melindungi data warga.",
+    "explanation": "Disiplin keamanan fisik perangkat adalah inti perlindungan data."
+  },
+  {
+    "id": "FC-078",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "front": "Mengapa mencadangkan berkas di folder berbeda pada komputer yang sama tidak aman?",
+    "back": "Tidak melindungi dari kerusakan *hard disk* atau serangan *ransomware*.",
+    "explanation": "Gunakan jadwal cadangan terenkripsi di media resmi terpisah."
+  },
+  {
+    "id": "FC-079",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "front": "Apa sikap skor 5 ketika aplikasi kerja baru diluncurkan mendekati tenggat?",
+    "back": "Uji coba mandiri lebih awal dengan data contoh, catat kendala, dan bantu rekan beradaptasi.",
+    "explanation": "Inisiatif belajar + *knowledge sharing*."
+  },
+  {
+    "id": "FC-080",
+    "category": "TKP",
+    "competency": "Adaptasi terhadap Perkembangan TIK",
+    "front": "Bila menemukan *flashdisk* asing di lobi kantor, apa langkah paling aman?",
+    "back": "Cegah pemasangan ke komputer jaringan dinas dan serahkan ke tim TI/keamanan resmi.",
+    "explanation": "USB asing rawan membawa *malware* berbahaya."
+  },
+  {
+    "id": "FC-081",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "front": "Bagaimana menyikapi tiga tugas penting dengan tenggat berdekatan?",
+    "back": "Petakan urgensi & dampak, susun jadwal terukur, lalu komunikasikan prioritas kepada atasan.",
+    "explanation": "Komunikasi dini mencegah kegagalan tenggat."
+  },
+  {
+    "id": "FC-082",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "front": "Apa yang dilakukan saat hasil evaluasi menunjukkan program Anda kurang optimal?",
+    "back": "Akui fakta data secara jujur, cari akar kendala, dan ajukan penyesuaian berbasis bukti.",
+    "explanation": "Jangan menutupi angka kurang baik."
+  },
+  {
+    "id": "FC-083",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "front": "Bila atasan meminta melewati satu tahap verifikasi demi kecepatan?",
+    "back": "Tolak santun, jelaskan risiko hukumnya, dan tawarkan percepatan legal sesuai aturan.",
+    "explanation": "Kepatuhan prosedur melindungi Anda dan instansi."
+  },
+  {
+    "id": "FC-084",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "front": "Bagaimana sikap terbaik ketika proposal inovasi Anda belum lolos?",
+    "back": "Minta umpan balik penilai, evaluasi objektif, dan sempurnakan untuk kesempatan berikutnya.",
+    "explanation": "Wujud *growth mindset* & ketangguhan kerja."
+  },
+  {
+    "id": "FC-085",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "front": "Bagaimana menilai kinerja dua anggota yang salah satunya teman dekat?",
+    "back": "Gunakan indikator objektif & bukti capaian yang sama secara adil.",
+    "explanation": "Objektivitas menjaga kepercayaan tim."
+  },
+  {
+    "id": "FC-086",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "front": "Apa sikap skor 5 saat diajak masuk grup yang menolak Pancasila?",
+    "back": "Tolak tegas dan sopan, jangan sebarkan materinya, laporkan resmi bila berisiko mengancam lingkungan kerja.",
+    "explanation": "Penolakan pasif tanpa kewaspadaan biasanya skor lebih rendah."
+  },
+  {
+    "id": "FC-087",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "front": "Apa yang dilakukan saat menemukan selebaran provokatif tanpa identitas di lobi?",
+    "back": "Amankan sebagai bukti tanpa disebarkan ke grup, lalu laporkan ke pimpinan/keamanan resmi.",
+    "explanation": "Jangan viralkan konten provokatif."
+  },
+  {
+    "id": "FC-088",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "front": "Mengapa menekan *like* atau *share* pada unggahan kebencian dilarang bagi ASN?",
+    "back": "Interaksi digital memperluas jangkauan algoritma konten dan mencederai etika netralitas ASN.",
+    "explanation": "Waspadai jejak digital meski di luar jam kerja."
+  },
+  {
+    "id": "FC-089",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "front": "Bagaimana menyikapi rekan yang menolak bekerja sama karena perbedaan latar?",
+    "back": "Ingatkan secara tenang tentang komitmen ASN melayani dan berkolaborasi tanpa diskriminasi.",
+    "explanation": "Menyetujui pemisahan kelompok = skor 1."
+  },
+  {
+    "id": "FC-090",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "front": "Apa respons terbaik saat menjumpai akun palsu mengatasnamakan instansi menyebar ujaran kebencian?",
+    "back": "Verifikasi bersama humas/TI, rilis klarifikasi resmi, dan laporkan penertiban akun.",
+    "explanation": "Cepat, faktual, dan lewat kanal resmi."
+  }
+]

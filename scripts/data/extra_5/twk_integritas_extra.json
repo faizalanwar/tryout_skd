@@ -1,0 +1,2372 @@
+[
+  {
+    "id": "TWK-INT-151",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Kejujuran dan konsistensi sikap-tindakan",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang analis menyadari terdapat kesalahan kecil pada angka laporan yang sudah diserahkan kepada atasan, padahal kesalahan tersebut kemungkinan tidak akan disadari siapa pun. Tindakan paling berintegritas adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyalahkan rekan satu tim yang pernah membantu menyalin data"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan laporan apa adanya karena kesalahannya kecil"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera melaporkan kesalahan tersebut dan menyerahkan revisi data yang benar secara transparan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu sampai auditor menemukan kesalahan baru memperbaikinya"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus arsip data sumber agar kesalahan tidak bisa dilacak"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Integritas menuntut kejujuran bahkan saat tidak ada pihak yang mengawasi, serta keberanian memperbaiki kekeliruan."
+        }
+      ],
+      "key_concept": "Kejujuran saat tidak diawasi",
+      "tip": "Akui, laporkan, dan koreksi segera."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-152",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Kejujuran dan konsistensi sikap-tindakan",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Atasan meminta pegawai menandatangani daftar hadir rapat yang sebenarnya tidak dihadiri pegawai tersebut agar dokumen pencairan tampak lengkap. Respons paling tepat adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menandatangani daftar hadir karena menghormati perintah langsung atasan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak secara santun dan menjelaskan bahwa tanda tangan harus sesuai fakta kehadiran sebenarnya"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meninggalkan kantor tanpa memberi kejelasan kepada atasan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta rekan lain menirukan tanda tangan agar tidak terlibat langsung"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menandatangani namun meminta bagian dari biaya konsumsi rapat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Integritas menolak pemalsuan administrasi dalam bentuk apa pun, disampaikan secara profesional dan tegas."
+        }
+      ],
+      "key_concept": "Penolakan pemalsuan dokumen",
+      "tip": "Jangan tunduk pada instruksi yang melanggar kejujuran."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-153",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Kejujuran dan konsistensi sikap-tindakan",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam rapat koordinasi, seorang pejabat berjanji menyampaikan data perkembangan proyek secara terbuka setiap minggu. Konsistensi integritasnya terbukti apabila ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengubah indikator capaian setiap minggu agar angka selalu terlihat hijau"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghentikan pelaporan setelah bulan pertama karena merasa cukup"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rutin memublikasikan laporan mingguan lengkap termasuk kendala dan keterlambatan proyek"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya memublikasikan laporan saat proyek mencapai target sempurna"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membatasi akses laporan hanya untuk kelompok pendukungnya"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Konsistensi antara ucapan dan tindakan terlihat dari keterbukaan melaporkan baik capaian maupun kendala."
+        }
+      ],
+      "key_concept": "Konsistensi kata dan perbuatan",
+      "tip": "Transparan terhadap capaian maupun kekurangan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-154",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Kejujuran dan konsistensi sikap-tindakan",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ketika seorang pegawai menemukan dompet pengunjung tertinggal di ruang tunggu layanan, tindakan yang mencerminkan integritas adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkannya di kursi karena bukan tanggung jawab tugas utamanya"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuka dan mengunggah foto kartu identitas pemilik ke media sosial"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengambil sebagian uang sebagai imbalan menjaga barang tersebut"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengamankan dompet, mencatat di buku temuan dengan saksi petugas, lalu menghubungi pemiliknya"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpannya di laci pribadi tanpa melapor hingga ada yang menanyakan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Menjaga amanah dan melaporkan temuan secara akuntabel merupakan cerminan kejujuran dan tanggung jawab."
+        }
+      ],
+      "key_concept": "Amanah dan kejujuran harian",
+      "tip": "Catat resmi + saksi + kembalikan utuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-155",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Kejujuran dan konsistensi sikap-tindakan",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang ASN mengetahui bahwa standar kinerja unitnya terlihat tinggi karena praktik pencatatan waktu layanan dimulai setelah warga menunggu lama. Sikap berintegritas yang harus diambil adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempertahankan cara lama agar unit tetap meraih penghargaan tahunan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan perbaikan metode pengukuran agar mencerminkan waktu tunggu riil warga secara jujur"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengundurkan diri diam-diam tanpa menyampaikan evaluasi internal"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut mempercepat pencatatan fiktif agar tidak ketinggalan dari rekan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membocorkan data pribadi warga pemohon ke media sosial"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Manipulasi metrik kinerja merusak kualitas pelayanan publik dan bertentangan dengan nilai integritas."
+        }
+      ],
+      "key_concept": "Integritas pelaporan kinerja",
+      "tip": "Data kinerja harus mencerminkan kenyataan layanan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-156",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Kejujuran dan konsistensi sikap-tindakan",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pegawai yang berani mengingatkan rekannya secara sopan ketika memotong antrean layanan warga sedang mempraktikkan dimensi integritas yaitu ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ketidakmampuan menjaga solidaritas sesama pegawai"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sikap mencari kesalahan rekan demi keuntungan pribadi"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keberanian moral menegakkan aturan tanpa pandang bulu"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pelanggaran wewenang karena bukan pejabat penegak disiplin"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Upaya mempermalukan rekan kerja di hadapan masyarakat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Integritas mencakup keberanian mengingatkan ketidakbenaran secara santun demi keadilan semua pihak."
+        }
+      ],
+      "key_concept": "Keberanian moral",
+      "tip": "Tegur secara sopan, konsisten pada aturan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-157",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Anti korupsi dan penolakan gratifikasi",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Setelah izin usaha terbit tepat waktu, pemohon menitipkan parsel makanan bernilai besar kepada petugas loket sebagai tanda terima kasih. Sikap paling tepat adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima parsel dengan syarat tidak memberi tahu pimpinan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima parsel lalu membagikannya ke semua rekan kantor agar tidak terasa pribadi"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak secara sopan dan menjelaskan bahwa pelayanan gratis merupakan kewajiban ASN"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menahan dokumen usaha lain milik pemohon sebelum memberi tanda terima kasih"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta pemohon menggantinya dalam bentuk uang tunai agar lebih praktis"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gratifikasi yang berhubungan dengan jabatan dan berlawanan dengan kewajiban wajib ditolak sejak awal."
+        }
+      ],
+      "key_concept": "Penolakan gratifikasi",
+      "tip": "Berbagi hasil gratifikasi tetap merupakan pelanggaran."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-158",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Anti korupsi dan penolakan gratifikasi",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Apabila karena situasi mendesak suatu pemberian tidak dapat ditolak langsung di tempat, langkah sesuai regulasi antikorupsi bagi ASN adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan barang tersebut selama satu tahun sebelum memakainya"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghibahkan langsung kepada keluarga agar tidak terlihat di kantor"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membuangnya diam-diam tanpa membuat berita acara apa pun"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjual barang tersebut lalu memasukkan uangnya ke kas pribadi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkannya kepada Unit Pengendalian Gratifikasi (UPG) atau KPK paling lambat 30 hari kerja"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Sesuai ketentuan pengendalian gratifikasi, penerimaan yang tak terhindarkan wajib dilaporkan ke UPG/KPK maksimal 30 hari kerja."
+        }
+      ],
+      "key_concept": "Batas pelaporan gratifikasi (30 hari kerja)",
+      "tip": "Ingat angka baku: 30 hari kerja ke UPG/KPK."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-159",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Anti korupsi dan penolakan gratifikasi",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Penyedia barang menawarkan tiket perjalanan liburan keluarga kepada pejabat pembuat komitmen setelah proses tender berakhir. Tindakan yang benar adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta potongan harga setengahnya agar dianggap transaksi wajar"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengalihkan tiket atas nama kerabat agar tidak tercatat pada namanya"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak tegas dan mendokumentasikan penolakan serta melaporkannya bila berulang"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjadikannya fasilitas hadiah bagi pegawai yang berprestasi di kantor"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima tiket karena proses tender sudah resmi selesai"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gratifikasi pasca-layanan/tender tetap berisiko menciptakan konflik kepentingan di masa depan dan wajib ditolak."
+        }
+      ],
+      "key_concept": "Gratifikasi pasca-tender",
+      "tip": "Waktu pemberian (sesudah tender) tidak menghapus sifat gratifikasi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-160",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Anti korupsi dan penolakan gratifikasi",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Salah satu ciri utama sistem pencegahan korupsi yang efektif di instansi pemerintah dibandingkan sekadar sanksi tegas adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup akses masyarakat terhadap rincian anggaran kegiatan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Digitalisasi layanan, transparansi anggaran, dan pengawasan internal yang konsisten"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengurangi audit rutin untuk menghemat waktu pimpinan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memperbanyak diskresi pribadi petugas agar proses lebih cepat"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menambah jumlah loket tatap muka tanpa pencatatan elektronik"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Strategi antikorupsi memadukan penindakan, pencegahan sistemik (transparansi & digitalisasi), serta pendidikan."
+        }
+      ],
+      "key_concept": "Pencegahan korupsi sistemik",
+      "tip": "Kurangi ruang gelap lewat digitalisasi dan transparansi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-161",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Anti korupsi dan penolakan gratifikasi",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Menggunakan mobil dinas kantor untuk berlibur bersama keluarga pada akhir pekan tanpa izin resmi bertentangan dengan nilai ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Anti korupsi karena menyalahgunakan fasilitas negara untuk kepentingan pribadi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Nasionalisme karena kurang mempromosikan pariwisata daerah"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kreativitas karena tidak mencari alternatif kendaraan umum"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jejaring kerja karena tidak mengajak rekan sekantor ikut serta"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kesehatan kerja karena tidak beristirahat di rumah"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Aset negara hanya boleh digunakan untuk tugas kedinasan; pemakaian pribadi adalah penyalahgunaan wewenang/fasilitas."
+        }
+      ],
+      "key_concept": "Penyalahgunaan fasilitas negara",
+      "tip": "Aset dinas hanya untuk kepentingan dinas."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-162",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Anti korupsi dan penolakan gratifikasi",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Mengapa praktik 'uang pelicin' untuk mempercepat antrean layanan termasuk perilaku koruptif meskipun nominalnya kecil?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya karena uang tersebut tidak disimpan di bank pemerintah"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Baru dianggap pelanggaran apabila nilainya melebihi satu miliar rupiah"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak masalah selama seluruh petugas mengetahui besaran tarifnya"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Merusak prinsip keadilan layanan, melanggar aturan resmi, dan menormalisasi suap"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Merupakan budaya wajar untuk membantu kesejahteraan petugas"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Korupsi kecil (petty corruption) tetap merampas hak warga lain dan menggerus kepercayaan publik terhadap negara."
+        }
+      ],
+      "key_concept": "Petty corruption (suap kecil)",
+      "tip": "Nominal kecil tidak membenarkan pelanggaran etika/hukum."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-163",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Tanggung jawab dan akuntabilitas ASN",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Akuntabilitas dalam pengelolaan anggaran kegiatan kantor tercermin paling jelas melalui ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bukti belanja sesuai realisasi, laporan tepat waktu, dan capaian manfaat yang terukur"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penyerapan anggaran 100% tanpa peduli kualitas keluaran kegiatan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghindaran pemeriksaan inspektorat agar laporan cepat disahkan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penyimpanan dokumen pertanggungjawaban di rumah pribadi pejabat"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pembuatan kuitansi estimasi tanpa transaksi nyata"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Akuntabilitas mencakup kepatuhan bukti, efisiensi belanja, serta hasil yang dapat dipertanggungjawabkan ke publik."
+        }
+      ],
+      "key_concept": "Akuntabilitas anggaran",
+      "tip": "Bukan sekadar habis terserap, tetapi tepat guna dan berbukti sah."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-164",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Tanggung jawab dan akuntabilitas ASN",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat target penyelesaian layanan minggu ini tertunda karena gangguan sistem internal, langkah paling akuntabel adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberi tahu warga secara jujur, mencatat penyebab gangguan, dan menetapkan jadwal penyelesaian pasti"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyembunyikan gangguan sistem agar kantor tidak menerima kritik"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus daftar antrean pemohon yang belum tertangani"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyalahkan jaringan pribadi warga pemohon layanan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta warga datang berulang kali tanpa kepastian jadwal"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Tanggung jawab berarti mengelola risiko secara terbuka serta memberi kepastian informasi kepada publik."
+        }
+      ],
+      "key_concept": "Akuntabilitas komunikasi risiko",
+      "tip": "Jujur soal kendala + beri jadwal solusi jelas."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-165",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Tanggung jawab dan akuntabilitas ASN",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang bendahara menemukan selisih kas kecil yang tidak wajar dalam pembukuan bulanan. Langkah pertama yang paling bertanggung jawab adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengumumkan tuduhan ke rekan kerja sebelum ada pemeriksaan bukti"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan rekonsiliasi seluruh bukti transaksi dan melaporkan temuan sesuai prosedur ke pimpinan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan selisih hingga akhir tahun anggaran baru diperiksa"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus beberapa baris catatan agar saldo tampak seimbang"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup selisih dengan meminjam uang rekan tanpa mencatatnya"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Rekonsiliasi berbasis bukti dan pelaporan formal menjaga transparansi dan mencegah masalah membesar."
+        }
+      ],
+      "key_concept": "Tanggung jawab pengelolaan kas",
+      "tip": "Verifikasi bukti dulu, lapor resmi tanpa menutup-nutupi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-166",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Tanggung jawab dan akuntabilitas ASN",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam tim lintas bagian, sebuah proyek gagal memenuhi tenggat karena koordinasi kurang baik. Pemimpin tim yang akuntabel akan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyembunyikan kegagalan dari laporan evaluasi triwulanan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima tanggung jawab evaluasi tim, memetakan akar masalah, dan menyusun perbaikan proses kerja"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membubarkan tim tanpa dokumentasi pelajaran yang dapat dipetik"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunjuk satu anggota junior sebagai satu-satunya pihak yang bersalah"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak membahas proyek tersebut pada rapat evaluasi berikutnya"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Akuntabilitas kepemimpinan menuntut kesiapan mengevaluasi sistem dan memperbaiki kekurangan tanpa mencari kambing hitam."
+        }
+      ],
+      "key_concept": "Akuntabilitas kepemimpinan",
+      "tip": "Fokus pada akar masalah dan perbaikan sistem."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-167",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Tanggung jawab dan akuntabilitas ASN",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Menjaga kerahasiaan data pribadi warga yang tersimpan pada basis data instansi merupakan wujud tanggung jawab ASN terhadap ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kepatuhan semata agar tidak ditegur rekan sekantor"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Upaya menyulitkan peneliti luar mengakses informasi publik umum"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kepentingan pribadi untuk menyimpan arsip secara eksklusif"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kebiasaan menutup seluruh informasi jadwal pelayanan kantor"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Amanah jabatan, perlindungan hak warga, dan kepatuhan regulasi data"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Data pribadi wajib dilindungi agar tidak disalahgunakan; hanya informasi publik yang dibuka sesuai aturan."
+        }
+      ],
+      "key_concept": "Tanggung jawab kerahasiaan data",
+      "tip": "Pisahkan data pribadi (rahasia) dari informasi publik (terbuka)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-168",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Tanggung jawab dan akuntabilitas ASN",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang ASN menindaklanjuti setiap keluhan warga melalui nomor tiket resmi hingga benar-benar tuntas. Nilai integritas yang terlihat adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keinginan memamerkan jumlah tiket di grup informal kantor"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ketidakmampuan mendelegasikan masalah kepada pihak lain"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Komitmen menuntaskan amanah dan menjaga keandalan janji layanan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Upaya menghindari tugas teknis lain yang dianggap lebih berat"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penundaan penyelesaian agar terlihat memiliki beban kerja tinggi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Menyelesaikan pekerjaan hingga tuntas membuktikan tanggung jawab nyata terhadap hasil layanan."
+        }
+      ],
+      "key_concept": "Ketuntasan tanggung jawab",
+      "tip": "Catat, tindak lanjuti, pastikan selesai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-169",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Netralitas dan kepatuhan kode etik ASN",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada masa kampanye pemilu, seorang ASN diminta menghadiri acara deklarasi pasangan calon sambil mengenakan atribut partai. Tindakan yang tepat adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghadiri sambil tidak berfoto dengan pasangan calon"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan seragam dinas agar terlihat resmi dan berwibawa"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghadiri acara asalkan berdiri di barisan paling belakang"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak permintaan tersebut karena ASN wajib menjaga netralitas politik"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut berkampanye di media sosial menggunakan akun tanpa nama asli"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Asas netralitas mewajibkan ASN bebas dari pengaruh dan intervensi semua golongan serta partai politik."
+        }
+      ],
+      "key_concept": "Netralitas ASN dalam pemilu",
+      "tip": "Tidak boleh terlibat kampanye, atribut, maupun dukungan aktif."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-170",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Netralitas dan kepatuhan kode etik ASN",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Bentuk partisipasi politik yang tetap sah bagi ASN dalam pemilihan umum adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan hak pilih secara langsung, umum, bebas, dan rahasia di bilik suara"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membagikan poster dukungan calon tertentu di grup kantor resmi"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan tanda suka dan komentar dukungan kampanye memakai akun resmi instansi"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjadi pembicara utama pada panggung kampanye terbuka"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajak bawahan memilih calon tertentu demi kelancaran proyek"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "ASN tetap memiliki hak memilih di bilik suara secara rahasia, namun dilarang berkampanye atau mengarahkan pilihan pihak lain."
+        }
+      ],
+      "key_concept": "Hak pilih vs larangan kampanye ASN",
+      "tip": "Boleh memilih di bilik suara; dilarang berkampanye."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-171",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Netralitas dan kepatuhan kode etik ASN",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat memeriksa berkas pelanggaran disiplin seorang rekan dekat, sikap patuh kode etik ASN ditunjukkan dengan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membocorkan rincian pemeriksaan rekan tersebut ke luar kantor"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghilangkan beberapa lembar bukti pelanggaran yang memberatkan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengurangi sanksi secara sepihak demi menjaga persahabatan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan pemeriksaan secara objektif berdasarkan bukti atau mengajukan penggantian pemeriksa bila ada konflik kepentingan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memperlambat proses pemeriksaan hingga masa kedaluwarsa lewat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kode etik ASN mewajibkan objektivitas dan penghindaran benturan kepentingan dalam penegakan disiplin."
+        }
+      ],
+      "key_concept": "Objektivitas penegakan kode etik",
+      "tip": "Tegakkan bukti atau undurkan diri jika benturan kepentingan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-172",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Netralitas dan kepatuhan kode etik ASN",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang ASN mengelola akun media sosial instansi dan menerima komentar provokatif yang menyerang pejabat politik tertentu. Respons paling etis adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas komentar dengan dukungan terang-terangan kepada partai penguasa"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan akun instansi untuk mempromosikan bisnis pribadi"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengunggah sindiran balik menggunakan bahasa tidak pantas"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjaga komunikasi akun instansi tetap netral, informatif, dan fokus pada program pelayanan publik"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus seluruh informasi layanan publik sebagai bentuk protes"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kanal resmi instansi harus profesional, netral secara politik, dan bebas dari ujaran menyerang."
+        }
+      ],
+      "key_concept": "Etika komunikasi digital ASN",
+      "tip": "Kanal resmi = layanan publik, bukan opini politik."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-173",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Netralitas dan kepatuhan kode etik ASN",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Kepatuhan ASN terhadap kode etik dan kode perilaku terutama bertujuan untuk ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjaga martabat profesi, integritas pribadi, dan kepercayaan masyarakat kepada pemerintah"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengutamakan kenyamanan internal di atas kepuasan warga"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memperpanjang tahapan administrasi layanan agar sulit diakses"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghindari kewajiban evaluasi kinerja oleh pimpinan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membatasi seluruh kreativitas kerja pegawai di setiap unit"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kode etik menjadi kompas moral profesi ASN agar senantiasa terpercaya dan melayani secara bermartabat."
+        }
+      ],
+      "key_concept": "Tujuan kode etik ASN",
+      "tip": "Inti: martabat profesi dan kepercayaan publik."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-174",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Netralitas dan kepatuhan kode etik ASN",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Mengisi presensi masuk kantor milik rekan yang sebenarnya terlambat datang merupakan pelanggaran terhadap nilai ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Efisiensi waktu agar rapat pagi cepat dimulai"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kreativitas pemanfaatan perangkat teknologi kantor"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Solidaritas tinggi yang patut ditiru pegawai baru"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kejujuran dan disiplin kerja sesuai kode etik ASN"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penerapan budaya kerja fleksibel tanpa syarat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Manipulasi presensi adalah bentuk ketidakjujuran administratif dan merusak keadilan disiplin di lingkungan kerja."
+        }
+      ],
+      "key_concept": "Disiplin dan larangan titip absen",
+      "tip": "Bukan solidaritas, melainkan pelanggaran integritas."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-175",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Konflik kepentingan dan keteguhan moral",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang anggota panitia seleksi pengadaan mengetahui bahwa salah satu peserta lelang adalah perusahaan milik adik kandungnya. Langkah paling tepat adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengungkapkan hubungan keluarga secara tertulis dan mengundurkan diri dari proses evaluasi lelang tersebut"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Diam saja karena merasa penilaiannya tidak akan diketahui orang lain"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membocorkan rincian harga penawaran pesaing secara rahasia"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membantu perusahaan adik melengkapi dokumen agar bersaing setara"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap menilai namun berjanji di dalam hati akan bersikap netral"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Deklarasi potensi konflik kepentingan dan pengunduran diri dari panel menjaga kredibilitas serta keadilan pengadaan."
+        }
+      ],
+      "key_concept": "Deklarasi benturan kepentingan",
+      "tip": "Ungkap tertulis + mundur dari pengambilan keputusan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-176",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Konflik kepentingan dan keteguhan moral",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang pejabat mendapat tekanan halus dari pimpinan agar meloloskan izin bangunan yang belum memenuhi syarat keselamatan. Tindakan berintegritas adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan kajian teknis tertulis secara tegas bahwa izin belum dapat diterbitkan sebelum syarat terpenuhi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meloloskan izin dengan catatan lisan agar cepat selesai"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup komunikasi dengan pemohon selama beberapa bulan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengalihkan tanda tangan kepada staf baru tanpa menjelaskan kekurangannya"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerbitkan izin sementara tanpa dasar hukum untuk meredam tekanan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Keteguhan moral menjaga keselamatan publik dan hukum di atas tekanan hierarki yang keliru."
+        }
+      ],
+      "key_concept": "Keteguhan moral menghadapi tekanan",
+      "tip": "Dokumentasikan kajian teknis + tolak kompromi keselamatan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-177",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Konflik kepentingan dan keteguhan moral",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Manakah situasi berikut yang paling tepat dikategorikan sebagai potensi konflik kepentingan dalam tugas ASN?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menentukan penerima hibah daerah ketika organisasi miliknya sendiri ikut mengajukan proposal"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan penyuluhan gratis sesuai surat tugas resmi instansi"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengarsipkan surat masuk menggunakan sistem elektronik kantor"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan transportasi umum saat berangkat bekerja setiap pagi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengikuti rapat evaluasi anggaran bersama seluruh kepala seksi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Konflik kepentingan muncul saat kepentingan pribadi/keluarga/afiliasi berpotensi memengaruhi objektivitas keputusan jabatan."
+        }
+      ],
+      "key_concept": "Identifikasi konflik kepentingan",
+      "tip": "Uji: apakah ada irisan keuntungan pribadi/afiliasi dengan keputusan resmi?"
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-178",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Konflik kepentingan dan keteguhan moral",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang auditor menemukan indikasi penyimpangan yang melibatkan senior yang dahulu membimbingnya. Sikap profesional berintegritas adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membocorkan draf audit mentah ke forum publik sebelum verifikasi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus temuan tersebut demi membalas jasa masa lalu"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengubah data pembanding agar laporan tampak wajar"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengurangi tingkat keseriusan temuan tanpa dasar pemeriksaan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap melaporkan temuan sesuai bukti audit secara objektif melalui mekanisme resmi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Keteguhan moral menempatkan kebenaran dan aturan di atas rasa sungkan atau utang budi personal."
+        }
+      ],
+      "key_concept": "Objektivitas di atas rasa sungkan",
+      "tip": "Pisahkan hubungan pribadi dari temuan bukti."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-179",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Konflik kepentingan dan keteguhan moral",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "ASN yang ditawari pekerjaan sampingan sebagai konsultan pada perusahaan yang izinnya justru sedang dia evaluasi sebaiknya ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima hanya untuk jangka waktu satu bulan pertama"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima selama jadwal kerjanya dilakukan pada malam hari"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima dengan menggunakan nama anggota keluarga"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menanyakan besaran honor terlebih dahulu sebelum memutuskan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak tawaran tersebut untuk menghindari benturan kepentingan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hubungan finansial dengan pihak yang diawasi merusak independensi pengawasan dan kepercayaan publik."
+        }
+      ],
+      "key_concept": "Independensi pengawas/regulator",
+      "tip": "Tolak relasi finansial dengan objek pengawasan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-INT-180",
+    "category": "TWK",
+    "competency": "Integritas",
+    "subcompetency": "Konflik kepentingan dan keteguhan moral",
+    "indicator": "Menegakkan kejujuran, akuntabilitas, netralitas, dan anti korupsi ASN",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Upaya membangun budaya integritas berkelanjutan di organisasi publik tidak cukup hanya melalui slogan, melainkan membutuhkan ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghapusan seluruh mekanisme evaluasi agar pegawai merasa nyaman"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keteladanan pimpinan, saluran pelaporan aman (whistleblowing), dan konsistensi penegakan aturan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penambahan spanduk motivasi di setiap lorong kantor"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pembatasan keterbukaan informasi anggaran kepada publik"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pemberian penghargaan berdasarkan kedekatan pribadi dengan pimpinan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Budaya integritas tumbuh dari teladan nyata, perlindungan pelapor, serta sistem penghargaan dan sanksi yang adil."
+        }
+      ],
+      "key_concept": "Ekosistem budaya integritas",
+      "tip": "Teladan + sistem aman (WBS) + penegakan konsisten."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

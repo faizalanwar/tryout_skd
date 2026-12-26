@@ -1,0 +1,3642 @@
+[
+  {
+    "id": "TKP-PR-201",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dua jam sebelum tenggat laporan tahunan, ditemukan ketidaksinkronan data antara tabel ringkasan dan lampiran."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunda penyerahan laporan sampai keesokan hari tanpa konfirmasi awal."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan selisih kepada atasan dan langsung fokus memperbaiki angka utama."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyerahkan laporan sementara dengan catatan bagian lampiran sedang dicek."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera memetakan sumber selisih, memverifikasi ulang bukti asli bersama rekan terkait, mengoreksi keduanya hingga konsisten, dan menyerahkan laporan akurat tepat waktu."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengubah angka lampiran secara asal agar terlihat cocok dengan ringkasan."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 4,
+      "C": 3,
+      "D": 5,
+      "E": 1
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → B(4) → C(3) → A(2) → E(1)**.\n\nProfesionalisme menggabungkan akurasi, verifikasi bukti, dan ketepatan waktu."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-202",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Anda menerima dua penugasan mendesak dari pimpinan pada hari yang sama dengan tenggat berdekatan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengerjakan tugas paling mendesak lebih dulu sambil memberi tahu pimpinan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengerjakan kedua tugas bergantian tanpa jadwal jelas hingga salah satunya terlambat."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun prioritas berdasarkan dampak dan urgensi, mengomunikasikan rencana pengerjaan serta estimasi waktu secara transparan kepada pimpinan, lalu menuntaskan keduanya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengeluh di grup kerja bahwa beban tugas tidak masuk akal."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta bantuan rekan untuk berbagi bagian tugas agar selesai bersama."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → E(3) → B(2) → D(1)**.\n\nManajemen prioritas dan komunikasi proaktif menunjukkan kendali kinerja yang matang."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-203",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Hasil evaluasi kinerja semester menunjukkan nilai ketelitian administrasi Anda berada di bawah target tim."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Merasa evaluasi kurang adil namun tetap melanjutkan cara kerja biasa."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat bagian yang sering keliru agar lebih berhati-hati ke depannya."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima umpan balik dengan lapang dada, menyusun daftar periksa verifikasi mandiri, berlatih rutin, dan meminta evaluasi ulang bulan berikutnya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyalahkan tingginya volume pekerjaan sebagai penyebab tunggal kekeliruan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengikuti saran atasan untuk memeriksa ulang berkas sebelum diserahkan."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 4,
+      "C": 5,
+      "D": 1,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → E(3) → A(2) → D(1)**.\n\nKetangguhan kerja dan perbaikan diri berbasis umpan balik adalah inti profesionalisme."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-204",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Sebuah proyek mendadak kehilangan anggota kunci karena sakit menjelang minggu presentasi akhir."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta presentasi dibatalkan karena tim tidak lengkap."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kondisi kepada atasan dan meminta perpanjangan tenggat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan serah terima catatan singkat yang ada, membagi ulang sisa tugas berdasarkan keahlian tim, dan menjaga mutu presentasi tetap sesuai standar."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengambil alih bagian pekerjaan paling kritis agar tenggat tetap tercapai."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyelesaikan bagian sendiri saja sambil menunggu anggota tersebut sembuh."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 3,
+      "C": 5,
+      "D": 4,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → B(3) → E(2) → A(1)**.\n\nProfesionalisme menjaga kontinuitas hasil kerja tim dalam situasi tak terduga."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-205",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam proses seleksi penerima bantuan, seorang kenalan meminta Anda memberi nilai tambah sedikit agar lolos batas minimal."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyerahkan penilaian berkas kenalan itu kepada rekan tanpa menjelaskan alasannya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menambahkan sedikit nilai karena merasa tidak merugikan pendaftar lain terlalu besar."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap menilai sesuai bukti tanpa menanggapi permintaan kenalan tersebut."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menginformasikan kepada ketua panitia adanya upaya pendekatan tersebut."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak secara tegas namun sopan serta menilai seluruh pendaftar murni berdasarkan rubrik objektif dan bukti terverifikasi."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 1,
+      "C": 4,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → D(3) → A(2) → B(1)**.\n\nKeputusan objektif dan akuntabel menolak segala bentuk intervensi personal."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-206",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Anda ditugaskan menangani bidang kebijakan baru yang belum pernah dikerjakan sebelumnya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membaca regulasi utama dan bertanya saat menemukan istilah teknis baru."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan arahan pimpinan langkah demi langkah sambil belajar."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun rencana belajar terarah, mempelajari regulasi terkait, berdiskusi dengan pegawai berpengalaman, dan segera membuat draf kerja awal untuk ditinjau."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu ada bimbingan resmi penuh sebelum mulai bekerja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta dipindahkan kembali ke tugas lama karena merasa tidak cocok."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → B(3) → D(2) → E(1)**.\n\nKemauan belajar cepat mencerminkan ketangguhan ASN menghadapi perubahan tugas."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-207",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat rapat evaluasi, usulan ide yang pernah Anda siapkan lama ditolak pimpinan karena keterbatasan anggaran."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima keputusan rapat dan menawarkan bantuan pada rencana alternatif."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima keputusan dengan profesional, menanyakan batasan anggaran agar dapat merancang versi bertahap yang realistis, dan mendukung penuh opsi terpilih."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap hadir dalam pelaksanaan namun bekerja sekadarnya tanpa antusiasme."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membicarakan kekecewaan secara terbuka dan enggan mendukung keputusan pimpinan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan ide tersebut untuk diajukan kembali tahun anggaran mendatang."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 5,
+      "C": 2,
+      "D": 1,
+      "E": 3
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → A(4) → E(3) → C(2) → D(1)**.\n\nProfesionalisme memisahkan ego pribadi dari keputusan kolektif organisasi."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-208",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Anda secara tidak sengaja mengirim versi draf surat yang salah kepada satu unit eksternal."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kekeliruan kepada atasan dan meminta arahan perbaikan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung mengirim surat revisi resmi disertai keterangan penarikan draf lama."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera menghubungi penerima untuk menarik draf tersebut, mengirimkan versi final yang benar dengan permohonan maaf profesional, dan mengevaluasi langkah pengecekan ulang."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus riwayat pengiriman di komputer sendiri tanpa memberitahu penerima."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berharap penerima tidak membaca bagian yang keliru tersebut."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → A(3) → E(2) → D(1)**.\n\nTanggung jawab cepat meminimalkan dampak kekeliruan dan menjaga reputasi instansi."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-209",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Waktu istirahat selesai namun beberapa rekan masih asyik berbincang sehingga layanan kembali terlambat 15 menit."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera kembali bekerja tepat waktu melayani warga tanpa menunda."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut berbincang sebentar sambil memantau antrean dari jauh."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kembali ke meja tepat waktu membuka layanan, serta mengajak rekan secara sopan menjaga disiplin jam kerja demi kenyamanan warga menunggu."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu rekan kembali terlebih dahulu baru ikut duduk di loket."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu lima menit lalu ikut mengajak rekan kembali ke meja."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → E(3) → B(2) → D(1)**.\n\nDisiplin diri dan keteladanan sopan menjaga standar waktu pelayanan publik."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-210",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Instansi membuka kesempatan mengikuti kursus singkat peningkatan kompetensi analitik yang diadakan di luar jam kerja rutin."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendaftar dengan sungguh-sungguh, mengatur waktu pribadi secara seimbang, dan berkomitmen menerapkan ilmunya untuk memperbaiki kualitas laporan unit."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempertimbangkan mengikuti kursus bila mendapatkan surat tugas atau insentif."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu rekomendasi langsung dari atasan sebelum mendaftar."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak karena merasa kemampuan saat ini sudah cukup hingga pensiun."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendaftar bila topik kursus relevan langsung dengan tugas saat ini."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → E(4) → B(3) → C(2) → D(1)**.\n\nSemangat belajar berkelanjutan memperkuat mutu kinerja jangka panjang."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-211",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, dua jam sebelum tenggat laporan tahunan, ditemukan ketidaksinkronan data antara tabel ringkasan dan lampiran."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan selisih kepada atasan dan langsung fokus memperbaiki angka utama."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunda penyerahan laporan sampai keesokan hari tanpa konfirmasi awal."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyerahkan laporan sementara dengan catatan bagian lampiran sedang dicek."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera memetakan sumber selisih, memverifikasi ulang bukti asli bersama rekan terkait, mengoreksi keduanya hingga konsisten, dan menyerahkan laporan akurat tepat waktu."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengubah angka lampiran secara asal agar terlihat cocok dengan ringkasan."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 3,
+      "D": 5,
+      "E": 1
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → A(4) → C(3) → B(2) → E(1)**.\n\nProfesionalisme menggabungkan akurasi, verifikasi bukti, dan ketepatan waktu."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-212",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, anda menerima dua penugasan mendesak dari pimpinan pada hari yang sama dengan tenggat berdekatan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengeluh di grup kerja bahwa beban tugas tidak masuk akal."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengerjakan tugas paling mendesak lebih dulu sambil memberi tahu pimpinan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun prioritas berdasarkan dampak dan urgensi, mengomunikasikan rencana pengerjaan serta estimasi waktu secara transparan kepada pimpinan, lalu menuntaskan keduanya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengerjakan kedua tugas bergantian tanpa jadwal jelas hingga salah satunya terlambat."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta bantuan rekan untuk berbagi bagian tugas agar selesai bersama."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 4,
+      "C": 5,
+      "D": 2,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → E(3) → D(2) → A(1)**.\n\nManajemen prioritas dan komunikasi proaktif menunjukkan kendali kinerja yang matang."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-213",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, hasil evaluasi kinerja semester menunjukkan nilai ketelitian administrasi Anda berada di bawah target tim."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengikuti saran atasan untuk memeriksa ulang berkas sebelum diserahkan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat bagian yang sering keliru agar lebih berhati-hati ke depannya."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima umpan balik dengan lapang dada, menyusun daftar periksa verifikasi mandiri, berlatih rutin, dan meminta evaluasi ulang bulan berikutnya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Merasa evaluasi kurang adil namun tetap melanjutkan cara kerja biasa."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyalahkan tingginya volume pekerjaan sebagai penyebab tunggal kekeliruan."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → A(3) → D(2) → E(1)**.\n\nKetangguhan kerja dan perbaikan diri berbasis umpan balik adalah inti profesionalisme."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-214",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, sebuah proyek mendadak kehilangan anggota kunci karena sakit menjelang minggu presentasi akhir."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kondisi kepada atasan dan meminta perpanjangan tenggat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan serah terima catatan singkat yang ada, membagi ulang sisa tugas berdasarkan keahlian tim, dan menjaga mutu presentasi tetap sesuai standar."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyelesaikan bagian sendiri saja sambil menunggu anggota tersebut sembuh."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta presentasi dibatalkan karena tim tidak lengkap."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengambil alih bagian pekerjaan paling kritis agar tenggat tetap tercapai."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → A(3) → C(2) → D(1)**.\n\nProfesionalisme menjaga kontinuitas hasil kerja tim dalam situasi tak terduga."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-215",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, dalam proses seleksi penerima bantuan, seorang kenalan meminta Anda memberi nilai tambah sedikit agar lolos batas minimal."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyerahkan penilaian berkas kenalan itu kepada rekan tanpa menjelaskan alasannya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap menilai sesuai bukti tanpa menanggapi permintaan kenalan tersebut."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menambahkan sedikit nilai karena merasa tidak merugikan pendaftar lain terlalu besar."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak secara tegas namun sopan serta menilai seluruh pendaftar murni berdasarkan rubrik objektif dan bukti terverifikasi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menginformasikan kepada ketua panitia adanya upaya pendekatan tersebut."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 4,
+      "C": 1,
+      "D": 5,
+      "E": 3
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → B(4) → E(3) → A(2) → C(1)**.\n\nKeputusan objektif dan akuntabel menolak segala bentuk intervensi personal."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-216",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, anda ditugaskan menangani bidang kebijakan baru yang belum pernah dikerjakan sebelumnya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun rencana belajar terarah, mempelajari regulasi terkait, berdiskusi dengan pegawai berpengalaman, dan segera membuat draf kerja awal untuk ditinjau."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membaca regulasi utama dan bertanya saat menemukan istilah teknis baru."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta dipindahkan kembali ke tugas lama karena merasa tidak cocok."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan arahan pimpinan langkah demi langkah sambil belajar."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu ada bimbingan resmi penuh sebelum mulai bekerja."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 4,
+      "C": 1,
+      "D": 3,
+      "E": 2
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → B(4) → D(3) → E(2) → C(1)**.\n\nKemauan belajar cepat mencerminkan ketangguhan ASN menghadapi perubahan tugas."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-217",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, saat rapat evaluasi, usulan ide yang pernah Anda siapkan lama ditolak pimpinan karena keterbatasan anggaran."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima keputusan rapat dan menawarkan bantuan pada rencana alternatif."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan ide tersebut untuk diajukan kembali tahun anggaran mendatang."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membicarakan kekecewaan secara terbuka dan enggan mendukung keputusan pimpinan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap hadir dalam pelaksanaan namun bekerja sekadarnya tanpa antusiasme."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima keputusan dengan profesional, menanyakan batasan anggaran agar dapat merancang versi bertahap yang realistis, dan mendukung penuh opsi terpilih."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 3,
+      "C": 1,
+      "D": 2,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → B(3) → D(2) → C(1)**.\n\nProfesionalisme memisahkan ego pribadi dari keputusan kolektif organisasi."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-218",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, anda secara tidak sengaja mengirim versi draf surat yang salah kepada satu unit eksternal."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kekeliruan kepada atasan dan meminta arahan perbaikan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berharap penerima tidak membaca bagian yang keliru tersebut."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus riwayat pengiriman di komputer sendiri tanpa memberitahu penerima."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera menghubungi penerima untuk menarik draf tersebut, mengirimkan versi final yang benar dengan permohonan maaf profesional, dan mengevaluasi langkah pengecekan ulang."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung mengirim surat revisi resmi disertai keterangan penarikan draf lama."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 2,
+      "C": 1,
+      "D": 5,
+      "E": 4
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → E(4) → A(3) → B(2) → C(1)**.\n\nTanggung jawab cepat meminimalkan dampak kekeliruan dan menjaga reputasi instansi."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-219",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, waktu istirahat selesai namun beberapa rekan masih asyik berbincang sehingga layanan kembali terlambat 15 menit."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut berbincang sebentar sambil memantau antrean dari jauh."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kembali ke meja tepat waktu membuka layanan, serta mengajak rekan secara sopan menjaga disiplin jam kerja demi kenyamanan warga menunggu."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera kembali bekerja tepat waktu melayani warga tanpa menunda."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu lima menit lalu ikut mengajak rekan kembali ke meja."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu rekan kembali terlebih dahulu baru ikut duduk di loket."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 5,
+      "C": 4,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → D(3) → A(2) → E(1)**.\n\nDisiplin diri dan keteladanan sopan menjaga standar waktu pelayanan publik."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-220",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, instansi membuka kesempatan mengikuti kursus singkat peningkatan kompetensi analitik yang diadakan di luar jam kerja rutin."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak karena merasa kemampuan saat ini sudah cukup hingga pensiun."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendaftar bila topik kursus relevan langsung dengan tugas saat ini."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempertimbangkan mengikuti kursus bila mendapatkan surat tugas atau insentif."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendaftar dengan sungguh-sungguh, mengatur waktu pribadi secara seimbang, dan berkomitmen menerapkan ilmunya untuk memperbaiki kualitas laporan unit."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu rekomendasi langsung dari atasan sebelum mendaftar."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 4,
+      "C": 3,
+      "D": 5,
+      "E": 2
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → B(4) → C(3) → E(2) → A(1)**.\n\nSemangat belajar berkelanjutan memperkuat mutu kinerja jangka panjang."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-221",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, dua jam sebelum tenggat laporan tahunan, ditemukan ketidaksinkronan data antara tabel ringkasan dan lampiran."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengubah angka lampiran secara asal agar terlihat cocok dengan ringkasan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunda penyerahan laporan sampai keesokan hari tanpa konfirmasi awal."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan selisih kepada atasan dan langsung fokus memperbaiki angka utama."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyerahkan laporan sementara dengan catatan bagian lampiran sedang dicek."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera memetakan sumber selisih, memverifikasi ulang bukti asli bersama rekan terkait, mengoreksi keduanya hingga konsisten, dan menyerahkan laporan akurat tepat waktu."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → D(3) → B(2) → A(1)**.\n\nProfesionalisme menggabungkan akurasi, verifikasi bukti, dan ketepatan waktu."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-222",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, anda menerima dua penugasan mendesak dari pimpinan pada hari yang sama dengan tenggat berdekatan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta bantuan rekan untuk berbagi bagian tugas agar selesai bersama."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengerjakan tugas paling mendesak lebih dulu sambil memberi tahu pimpinan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun prioritas berdasarkan dampak dan urgensi, mengomunikasikan rencana pengerjaan serta estimasi waktu secara transparan kepada pimpinan, lalu menuntaskan keduanya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengeluh di grup kerja bahwa beban tugas tidak masuk akal."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengerjakan kedua tugas bergantian tanpa jadwal jelas hingga salah satunya terlambat."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → A(3) → E(2) → D(1)**.\n\nManajemen prioritas dan komunikasi proaktif menunjukkan kendali kinerja yang matang."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-223",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, hasil evaluasi kinerja semester menunjukkan nilai ketelitian administrasi Anda berada di bawah target tim."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat bagian yang sering keliru agar lebih berhati-hati ke depannya."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyalahkan tingginya volume pekerjaan sebagai penyebab tunggal kekeliruan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Merasa evaluasi kurang adil namun tetap melanjutkan cara kerja biasa."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengikuti saran atasan untuk memeriksa ulang berkas sebelum diserahkan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima umpan balik dengan lapang dada, menyusun daftar periksa verifikasi mandiri, berlatih rutin, dan meminta evaluasi ulang bulan berikutnya."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 2,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → D(3) → C(2) → B(1)**.\n\nKetangguhan kerja dan perbaikan diri berbasis umpan balik adalah inti profesionalisme."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-224",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, sebuah proyek mendadak kehilangan anggota kunci karena sakit menjelang minggu presentasi akhir."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta presentasi dibatalkan karena tim tidak lengkap."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyelesaikan bagian sendiri saja sambil menunggu anggota tersebut sembuh."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan serah terima catatan singkat yang ada, membagi ulang sisa tugas berdasarkan keahlian tim, dan menjaga mutu presentasi tetap sesuai standar."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengambil alih bagian pekerjaan paling kritis agar tenggat tetap tercapai."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kondisi kepada atasan dan meminta perpanjangan tenggat."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 5,
+      "D": 4,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → E(3) → B(2) → A(1)**.\n\nProfesionalisme menjaga kontinuitas hasil kerja tim dalam situasi tak terduga."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-225",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, dalam proses seleksi penerima bantuan, seorang kenalan meminta Anda memberi nilai tambah sedikit agar lolos batas minimal."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak secara tegas namun sopan serta menilai seluruh pendaftar murni berdasarkan rubrik objektif dan bukti terverifikasi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menambahkan sedikit nilai karena merasa tidak merugikan pendaftar lain terlalu besar."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menginformasikan kepada ketua panitia adanya upaya pendekatan tersebut."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyerahkan penilaian berkas kenalan itu kepada rekan tanpa menjelaskan alasannya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap menilai sesuai bukti tanpa menanggapi permintaan kenalan tersebut."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 1,
+      "C": 3,
+      "D": 2,
+      "E": 4
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → E(4) → C(3) → D(2) → B(1)**.\n\nKeputusan objektif dan akuntabel menolak segala bentuk intervensi personal."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-226",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, anda ditugaskan menangani bidang kebijakan baru yang belum pernah dikerjakan sebelumnya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan arahan pimpinan langkah demi langkah sambil belajar."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu ada bimbingan resmi penuh sebelum mulai bekerja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun rencana belajar terarah, mempelajari regulasi terkait, berdiskusi dengan pegawai berpengalaman, dan segera membuat draf kerja awal untuk ditinjau."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membaca regulasi utama dan bertanya saat menemukan istilah teknis baru."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta dipindahkan kembali ke tugas lama karena merasa tidak cocok."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → A(3) → B(2) → E(1)**.\n\nKemauan belajar cepat mencerminkan ketangguhan ASN menghadapi perubahan tugas."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-227",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, saat rapat evaluasi, usulan ide yang pernah Anda siapkan lama ditolak pimpinan karena keterbatasan anggaran."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan ide tersebut untuk diajukan kembali tahun anggaran mendatang."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membicarakan kekecewaan secara terbuka dan enggan mendukung keputusan pimpinan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima keputusan rapat dan menawarkan bantuan pada rencana alternatif."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap hadir dalam pelaksanaan namun bekerja sekadarnya tanpa antusiasme."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima keputusan dengan profesional, menanyakan batasan anggaran agar dapat merancang versi bertahap yang realistis, dan mendukung penuh opsi terpilih."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 1,
+      "C": 4,
+      "D": 2,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → A(3) → D(2) → B(1)**.\n\nProfesionalisme memisahkan ego pribadi dari keputusan kolektif organisasi."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-228",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, anda secara tidak sengaja mengirim versi draf surat yang salah kepada satu unit eksternal."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera menghubungi penerima untuk menarik draf tersebut, mengirimkan versi final yang benar dengan permohonan maaf profesional, dan mengevaluasi langkah pengecekan ulang."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kekeliruan kepada atasan dan meminta arahan perbaikan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berharap penerima tidak membaca bagian yang keliru tersebut."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus riwayat pengiriman di komputer sendiri tanpa memberitahu penerima."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung mengirim surat revisi resmi disertai keterangan penarikan draf lama."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → E(4) → B(3) → C(2) → D(1)**.\n\nTanggung jawab cepat meminimalkan dampak kekeliruan dan menjaga reputasi instansi."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-229",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, waktu istirahat selesai namun beberapa rekan masih asyik berbincang sehingga layanan kembali terlambat 15 menit."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu lima menit lalu ikut mengajak rekan kembali ke meja."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kembali ke meja tepat waktu membuka layanan, serta mengajak rekan secara sopan menjaga disiplin jam kerja demi kenyamanan warga menunggu."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu rekan kembali terlebih dahulu baru ikut duduk di loket."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut berbincang sebentar sambil memantau antrean dari jauh."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera kembali bekerja tepat waktu melayani warga tanpa menunda."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 1,
+      "D": 2,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → A(3) → D(2) → C(1)**.\n\nDisiplin diri dan keteladanan sopan menjaga standar waktu pelayanan publik."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-230",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, instansi membuka kesempatan mengikuti kursus singkat peningkatan kompetensi analitik yang diadakan di luar jam kerja rutin."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempertimbangkan mengikuti kursus bila mendapatkan surat tugas atau insentif."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu rekomendasi langsung dari atasan sebelum mendaftar."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendaftar bila topik kursus relevan langsung dengan tugas saat ini."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendaftar dengan sungguh-sungguh, mengatur waktu pribadi secara seimbang, dan berkomitmen menerapkan ilmunya untuk memperbaiki kualitas laporan unit."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak karena merasa kemampuan saat ini sudah cukup hingga pensiun."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 2,
+      "C": 4,
+      "D": 5,
+      "E": 1
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → C(4) → A(3) → B(2) → E(1)**.\n\nSemangat belajar berkelanjutan memperkuat mutu kinerja jangka panjang."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-231",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, dua jam sebelum tenggat laporan tahunan, ditemukan ketidaksinkronan data antara tabel ringkasan dan lampiran."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyerahkan laporan sementara dengan catatan bagian lampiran sedang dicek."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengubah angka lampiran secara asal agar terlihat cocok dengan ringkasan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunda penyerahan laporan sampai keesokan hari tanpa konfirmasi awal."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan selisih kepada atasan dan langsung fokus memperbaiki angka utama."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera memetakan sumber selisih, memverifikasi ulang bukti asli bersama rekan terkait, mengoreksi keduanya hingga konsisten, dan menyerahkan laporan akurat tepat waktu."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 1,
+      "C": 2,
+      "D": 4,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → D(4) → A(3) → C(2) → B(1)**.\n\nProfesionalisme menggabungkan akurasi, verifikasi bukti, dan ketepatan waktu."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-232",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, anda menerima dua penugasan mendesak dari pimpinan pada hari yang sama dengan tenggat berdekatan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta bantuan rekan untuk berbagi bagian tugas agar selesai bersama."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun prioritas berdasarkan dampak dan urgensi, mengomunikasikan rencana pengerjaan serta estimasi waktu secara transparan kepada pimpinan, lalu menuntaskan keduanya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengerjakan kedua tugas bergantian tanpa jadwal jelas hingga salah satunya terlambat."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengerjakan tugas paling mendesak lebih dulu sambil memberi tahu pimpinan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengeluh di grup kerja bahwa beban tugas tidak masuk akal."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → D(4) → A(3) → C(2) → E(1)**.\n\nManajemen prioritas dan komunikasi proaktif menunjukkan kendali kinerja yang matang."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-233",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, hasil evaluasi kinerja semester menunjukkan nilai ketelitian administrasi Anda berada di bawah target tim."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyalahkan tingginya volume pekerjaan sebagai penyebab tunggal kekeliruan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengikuti saran atasan untuk memeriksa ulang berkas sebelum diserahkan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat bagian yang sering keliru agar lebih berhati-hati ke depannya."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Merasa evaluasi kurang adil namun tetap melanjutkan cara kerja biasa."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima umpan balik dengan lapang dada, menyusun daftar periksa verifikasi mandiri, berlatih rutin, dan meminta evaluasi ulang bulan berikutnya."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 3,
+      "C": 4,
+      "D": 2,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → B(3) → D(2) → A(1)**.\n\nKetangguhan kerja dan perbaikan diri berbasis umpan balik adalah inti profesionalisme."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-234",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, sebuah proyek mendadak kehilangan anggota kunci karena sakit menjelang minggu presentasi akhir."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengambil alih bagian pekerjaan paling kritis agar tenggat tetap tercapai."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyelesaikan bagian sendiri saja sambil menunggu anggota tersebut sembuh."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan serah terima catatan singkat yang ada, membagi ulang sisa tugas berdasarkan keahlian tim, dan menjaga mutu presentasi tetap sesuai standar."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kondisi kepada atasan dan meminta perpanjangan tenggat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta presentasi dibatalkan karena tim tidak lengkap."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 5,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → D(3) → B(2) → E(1)**.\n\nProfesionalisme menjaga kontinuitas hasil kerja tim dalam situasi tak terduga."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-235",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, dalam proses seleksi penerima bantuan, seorang kenalan meminta Anda memberi nilai tambah sedikit agar lolos batas minimal."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menambahkan sedikit nilai karena merasa tidak merugikan pendaftar lain terlalu besar."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak secara tegas namun sopan serta menilai seluruh pendaftar murni berdasarkan rubrik objektif dan bukti terverifikasi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap menilai sesuai bukti tanpa menanggapi permintaan kenalan tersebut."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyerahkan penilaian berkas kenalan itu kepada rekan tanpa menjelaskan alasannya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menginformasikan kepada ketua panitia adanya upaya pendekatan tersebut."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 5,
+      "C": 4,
+      "D": 2,
+      "E": 3
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → E(3) → D(2) → A(1)**.\n\nKeputusan objektif dan akuntabel menolak segala bentuk intervensi personal."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-236",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, anda ditugaskan menangani bidang kebijakan baru yang belum pernah dikerjakan sebelumnya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membaca regulasi utama dan bertanya saat menemukan istilah teknis baru."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan arahan pimpinan langkah demi langkah sambil belajar."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun rencana belajar terarah, mempelajari regulasi terkait, berdiskusi dengan pegawai berpengalaman, dan segera membuat draf kerja awal untuk ditinjau."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu ada bimbingan resmi penuh sebelum mulai bekerja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta dipindahkan kembali ke tugas lama karena merasa tidak cocok."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → B(3) → D(2) → E(1)**.\n\nKemauan belajar cepat mencerminkan ketangguhan ASN menghadapi perubahan tugas."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-237",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, saat rapat evaluasi, usulan ide yang pernah Anda siapkan lama ditolak pimpinan karena keterbatasan anggaran."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membicarakan kekecewaan secara terbuka dan enggan mendukung keputusan pimpinan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan ide tersebut untuk diajukan kembali tahun anggaran mendatang."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima keputusan rapat dan menawarkan bantuan pada rencana alternatif."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap hadir dalam pelaksanaan namun bekerja sekadarnya tanpa antusiasme."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima keputusan dengan profesional, menanyakan batasan anggaran agar dapat merancang versi bertahap yang realistis, dan mendukung penuh opsi terpilih."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 3,
+      "C": 4,
+      "D": 2,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → B(3) → D(2) → A(1)**.\n\nProfesionalisme memisahkan ego pribadi dari keputusan kolektif organisasi."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-238",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengambilan keputusan objektif dan akuntabel",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, anda secara tidak sengaja mengirim versi draf surat yang salah kepada satu unit eksternal."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera menghubungi penerima untuk menarik draf tersebut, mengirimkan versi final yang benar dengan permohonan maaf profesional, dan mengevaluasi langkah pengecekan ulang."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Berharap penerima tidak membaca bagian yang keliru tersebut."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kekeliruan kepada atasan dan meminta arahan perbaikan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus riwayat pengiriman di komputer sendiri tanpa memberitahu penerima."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung mengirim surat revisi resmi disertai keterangan penarikan draf lama."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 2,
+      "C": 3,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → E(4) → C(3) → B(2) → D(1)**.\n\nTanggung jawab cepat meminimalkan dampak kekeliruan dan menjaga reputasi instansi."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-239",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Pengembangan kompetensi dan ketangguhan kerja",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, waktu istirahat selesai namun beberapa rekan masih asyik berbincang sehingga layanan kembali terlambat 15 menit."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu lima menit lalu ikut mengajak rekan kembali ke meja."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kembali ke meja tepat waktu membuka layanan, serta mengajak rekan secara sopan menjaga disiplin jam kerja demi kenyamanan warga menunggu."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut berbincang sebentar sambil memantau antrean dari jauh."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera kembali bekerja tepat waktu melayani warga tanpa menunda."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu rekan kembali terlebih dahulu baru ikut duduk di loket."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → D(4) → A(3) → C(2) → E(1)**.\n\nDisiplin diri dan keteladanan sopan menjaga standar waktu pelayanan publik."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-PR-240",
+    "category": "TKP",
+    "competency": "Profesionalisme",
+    "subcompetency": "Disiplin, target kinerja, dan prioritas tugas",
+    "indicator": "Menunjukkan disiplin, objektivitas, tanggung jawab, dan ketangguhan kerja",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, instansi membuka kesempatan mengikuti kursus singkat peningkatan kompetensi analitik yang diadakan di luar jam kerja rutin."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu rekomendasi langsung dari atasan sebelum mendaftar."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempertimbangkan mengikuti kursus bila mendapatkan surat tugas atau insentif."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak karena merasa kemampuan saat ini sudah cukup hingga pensiun."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendaftar dengan sungguh-sungguh, mengatur waktu pribadi secara seimbang, dan berkomitmen menerapkan ilmunya untuk memperbaiki kualitas laporan unit."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendaftar bila topik kursus relevan langsung dengan tugas saat ini."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 3,
+      "C": 1,
+      "D": 5,
+      "E": 4
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → E(4) → B(3) → A(2) → C(1)**.\n\nSemangat belajar berkelanjutan memperkuat mutu kinerja jangka panjang."
+        }
+      ],
+      "key_concept": "Profesionalisme ASN",
+      "tip": "Pilih opsi yang tuntas, objektif, terukur, dan bertanggung jawab."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

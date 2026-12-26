@@ -1,0 +1,3187 @@
+[
+  {
+    "id": "TKP-AR-176",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Deteksi dini dan penolakan paham ekstremisme",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Sebuah grup percakapan kerja mulai menerima kiriman tautan dari rekan yang mengajak menolak Pancasila dan mengganti dasar negara."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan grup agar tidak menyebarkan paham yang bertentangan dengan dasar negara dan melapor ke atasan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keluar dari grup percakapan tersebut tanpa mengambil langkah lain."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak menanggapi tautan tersebut lalu melaporkan secara pribadi kepada atasan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut membuka dan menyebarkan tautan itu agar rekan lain bisa menilainya sendiri."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak ajakan tersebut secara tegas dan santun, mengingatkan komitmen sumpah ASN pada Pancasila, menyimpan bukti, dan melaporkannya melalui saluran resmi pimpinan/pengawas."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 3,
+      "D": 1,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → C(3) → B(2) → D(1)**.\n\nDeteksi dini, ketegasan menolak paham anti-Pancasila, dan pelaporan resmi mencegah penyebaran radikalisme."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-177",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Menjaga netralitas dan moderasi di lingkungan kerja",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang pegawai baru terlihat mulai mengisolasi diri dan melabeli rekan berbeda keyakinan sebagai 'musuh' yang tidak layak diajak bekerja sama."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut membalas dengan menjauhi dan menyebarkan cap negatif terhadap pegawai baru itu."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap bekerja profesional dengannya namun tidak ikut membahas sikap tersebut."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan pola sikap eksklusif tersebut kepada pimpinan agar ditindaklanjuti secara bijak."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan pendekatan tenang untuk mengonfirmasi situasi, menegaskan nilai kebangsaan serta profesionalisme kerja tanpa diskriminasi, dan mengomunikasikan ke atasan untuk pembinaan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan secara sopan bahwa seluruh ASN wajib bekerja sama tanpa memandang keyakinan."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "D": 5,
+      "E": 4
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → E(4) → C(3) → B(2) → A(1)**.\n\nPencegahan dini bersifat tegas pada nilai kebangsaan sekaligus bijaksana melalui mekanisme pembinaan."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-178",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Pelaporan dan pencegahan penyebaran ujaran kebencian",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di media sosial, seseorang memakai seragam instansi sambil mengunggah ujaran kebencian yang memprovokasi permusuhan antarsuku."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan unggahan tersebut karena merasa dilakukan di luar jam kerja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan pemilik akun secara pribadi agar segera menghapus ujaran kebencian itu."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendokumentasikan bukti unggahan secara objektif, tidak memperkeruh kolom komentar, dan segera melaporkannya kepada pejabat pembina kepegawaian/pengawas internal."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membagikan ulang unggahan itu ke berbagai grup dengan komentar memanas-manasi."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan unggahan melalui mekanisme pengaduan resmi instansi dan fitur pelaporan platform."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 3,
+      "C": 5,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → E(4) → B(3) → A(2) → D(1)**.\n\nPenanganan cepat berbasis bukti menjaga netralitas instansi dan meredam eskalasi kebencian."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-179",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Deteksi dini dan penolakan paham ekstremisme",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang narasumber luar pada diskusi terbuka kantor menyelipkan narasi yang membenarkan kekerasan sebagai cara mengubah kebijakan negara."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyela secara sopan sesuai etika forum untuk meluruskan bahwa perubahan kebijakan wajib melalui koridor hukum dan demokrasi, serta melaporkan materi kepada penyelenggara/pimpinan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan tanggapan kritis berbasis konstitusi dalam sesi tanya jawab."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan muatan diskusi tersebut kepada panitia setelah acara selesai."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut membenarkan narasi kekerasan karena merasa kecewa dengan birokrasi."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak menyimak bagian itu karena tidak setuju dengan pandangannya."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → B(4) → C(3) → E(2) → D(1)**.\n\nKeberanian meluruskan narasi kekerasan secara tenang dan konstitusional menjaga moderasi publik."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-180",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Menjaga netralitas dan moderasi di lingkungan kerja",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Anda diajak menghadiri pertemuan tertutup berdalih kajian rutin yang ternyata meminta peserta berjanji setia kepada kelompok penolak kedaulatan NKRI."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak ajakan tersebut dengan tegas dan menjauh dari kelompok itu."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak bergabung, segera meninggalkan pertemuan secara aman, dan melaporkan indikasi perekrutan terlarang tersebut kepada pihak berwenang/atasan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meninggalkan ruangan sambil berdalih memiliki agenda lain."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap duduk mendengarkan hingga selesai namun tidak menandatangani apa pun."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut menandatangani janji setia karena merasa segan terhadap pengundang."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 5,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → A(4) → C(3) → D(2) → E(1)**.\n\nPenolakan tegas dan pelaporan dini memutus rantai perekrutan paham anti-NKRI."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-181",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Pelaporan dan pencegahan penyebaran ujaran kebencian",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kolom komentar akun resmi layanan publik, beredar provokasi yang mengajak warga memboikot petugas dari latar belakang agama tertentu."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyembunyikan/memoderasi komentar melanggar aturan sesuai SOP, merilis pesan netral bahwa layanan terbuka bagi semua warga, dan mendokumentasikan insiden bila berlanjut."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menegaskan di balasan resmi bahwa seluruh layanan berprinsip adil dan tanpa diskriminasi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan komentar provokatif tersebut kepada koordinator humas dan keamanan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas provokasi dengan komentar menyerang balik bernada serupa."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan komentar tersebut agar dianggap menjamin kebebasan berekspresi."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → B(4) → C(3) → E(2) → D(1)**.\n\nModerasi objektif menjaga ruang layanan digital tetap aman, adil, dan sejuk."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-182",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Deteksi dini dan penolakan paham ekstremisme",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang rekan meminta sumbangan dana mengatasnamakan aksi sosial, namun menolak menjelaskan lembaga resmi, laporan penggunaan, maupun tujuan penyalurannya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memilih menyalurkan bantuan langsung melalui lembaga resmi yang terdaftar dan diaudit."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberi nominal kecil sekadar menjaga perasaan rekan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung menyumbang dalam jumlah besar tanpa memeriksa legalitasnya."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak menyumbang secara sopan, mengingatkan pentingnya transparansi lembaga resmi, dan waspada bila terdapat indikasi pendanaan kegiatan ilegal."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak sementara sampai rekan tersebut membawa bukti resmi lembaga."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 1,
+      "D": 5,
+      "E": 3
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → A(4) → E(3) → B(2) → C(1)**.\n\nKewaspadaan terhadap penggalangan dana tak jelas mencegah risiko penyalahgunaan dana ilegal."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-183",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Menjaga netralitas dan moderasi di lingkungan kerja",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam rapat lingkungan, muncul usulan melarang warga dari golongan minoritas mengikuti musyawarah kampung karena dianggap tidak sepaham."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan pandangan agar musyawarah tetap terbuka bagi seluruh perwakilan warga."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyetujui larangan tersebut agar rapat berjalan cepat dan satu suara."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memilih tidak memberikan suara karena tidak ingin berselisih."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta pimpinan rapat meninjau ulang usulan berdasarkan aturan resmi."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak tegas usulan diskriminatif tersebut dan mengingatkan bahwa seluruh warga memiliki hak setara sesuai konstitusi dan prinsip Bhinneka Tunggal Ika."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 2,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → D(3) → C(2) → B(1)**.\n\nMenjaga moderasi dan hak konstitusional warga adalah benteng terhadap intoleransi."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-184",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Pelaporan dan pencegahan penyebaran ujaran kebencian",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Anda menerima selebaran digital yang mengklaim suatu golongan selalu merugikan negara dan mengajak pembaca memusuhi mereka."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membagikannya ke grup besar disertai kalimat bernada curiga."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus selebaran dan melaporkan akun penyebar melalui kanal resmi platform."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak menyebarkan, memverifikasi fakta, mengedukasi pengirim secara tenang agar tidak termakan provokasi, serta melaporkan konten kebencian tersebut."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meneruskan selebaran ke teman dekat untuk menanyakan pendapatnya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpannya sendiri dan tidak meneruskannya ke siapa pun."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 4,
+      "C": 5,
+      "D": 2,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → E(3) → D(2) → A(1)**.\n\nMemutus rantai ujaran kebencian dimulai dari menolak menyebarluaskan dan melapor."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-185",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Deteksi dini dan penolakan paham ekstremisme",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pimpinan meminta masukan upaya preventif mencegah penyebaran intoleransi dan radikalisme di kalangan pegawai baru."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap pencegahan tidak perlu karena belum pernah ada insiden besar."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan penguatan moderasi beragama, wawasan kebangsaan kontekstual, ruang dialog inklusif, serta kanal pelaporan dini yang aman dan rahasia."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan penandatanganan ulang pakta integritas kebangsaan setiap tahun."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan pengawasan ketat semata tanpa program pembinaan dan dialog."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan seminar rutin wawasan kebangsaan dan etika bermedia sosial bagi ASN."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 5,
+      "C": 3,
+      "D": 2,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → C(3) → D(2) → A(1)**.\n\nPencegahan efektif memadukan literasi nilai kebangsaan, ruang dialog, dan deteksi dini aman."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-186",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Menjaga netralitas dan moderasi di lingkungan kerja",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, sebuah grup percakapan kerja mulai menerima kiriman tautan dari rekan yang mengajak menolak Pancasila dan mengganti dasar negara."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak menanggapi tautan tersebut lalu melaporkan secara pribadi kepada atasan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut membuka dan menyebarkan tautan itu agar rekan lain bisa menilainya sendiri."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak ajakan tersebut secara tegas dan santun, mengingatkan komitmen sumpah ASN pada Pancasila, menyimpan bukti, dan melaporkannya melalui saluran resmi pimpinan/pengawas."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keluar dari grup percakapan tersebut tanpa mengambil langkah lain."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan grup agar tidak menyebarkan paham yang bertentangan dengan dasar negara dan melapor ke atasan."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 1,
+      "C": 5,
+      "D": 2,
+      "E": 4
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → E(4) → A(3) → D(2) → B(1)**.\n\nDeteksi dini, ketegasan menolak paham anti-Pancasila, dan pelaporan resmi mencegah penyebaran radikalisme."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-187",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Pelaporan dan pencegahan penyebaran ujaran kebencian",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, seorang pegawai baru terlihat mulai mengisolasi diri dan melabeli rekan berbeda keyakinan sebagai 'musuh' yang tidak layak diajak bekerja sama."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan pola sikap eksklusif tersebut kepada pimpinan agar ditindaklanjuti secara bijak."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan secara sopan bahwa seluruh ASN wajib bekerja sama tanpa memandang keyakinan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap bekerja profesional dengannya namun tidak ikut membahas sikap tersebut."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut membalas dengan menjauhi dan menyebarkan cap negatif terhadap pegawai baru itu."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan pendekatan tenang untuk mengonfirmasi situasi, menegaskan nilai kebangsaan serta profesionalisme kerja tanpa diskriminasi, dan mengomunikasikan ke atasan untuk pembinaan."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 4,
+      "C": 2,
+      "D": 1,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → B(4) → A(3) → C(2) → D(1)**.\n\nPencegahan dini bersifat tegas pada nilai kebangsaan sekaligus bijaksana melalui mekanisme pembinaan."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-188",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Deteksi dini dan penolakan paham ekstremisme",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, di media sosial, seseorang memakai seragam instansi sambil mengunggah ujaran kebencian yang memprovokasi permusuhan antarsuku."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan pemilik akun secara pribadi agar segera menghapus ujaran kebencian itu."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan unggahan melalui mekanisme pengaduan resmi instansi dan fitur pelaporan platform."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan unggahan tersebut karena merasa dilakukan di luar jam kerja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendokumentasikan bukti unggahan secara objektif, tidak memperkeruh kolom komentar, dan segera melaporkannya kepada pejabat pembina kepegawaian/pengawas internal."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membagikan ulang unggahan itu ke berbagai grup dengan komentar memanas-manasi."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 4,
+      "C": 2,
+      "D": 5,
+      "E": 1
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → B(4) → A(3) → C(2) → E(1)**.\n\nPenanganan cepat berbasis bukti menjaga netralitas instansi dan meredam eskalasi kebencian."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-189",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Menjaga netralitas dan moderasi di lingkungan kerja",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, seorang narasumber luar pada diskusi terbuka kantor menyelipkan narasi yang membenarkan kekerasan sebagai cara mengubah kebijakan negara."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak menyimak bagian itu karena tidak setuju dengan pandangannya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut membenarkan narasi kekerasan karena merasa kecewa dengan birokrasi."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyela secara sopan sesuai etika forum untuk meluruskan bahwa perubahan kebijakan wajib melalui koridor hukum dan demokrasi, serta melaporkan materi kepada penyelenggara/pimpinan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan muatan diskusi tersebut kepada panitia setelah acara selesai."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan tanggapan kritis berbasis konstitusi dalam sesi tanya jawab."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 1,
+      "C": 5,
+      "D": 3,
+      "E": 4
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → E(4) → D(3) → A(2) → B(1)**.\n\nKeberanian meluruskan narasi kekerasan secara tenang dan konstitusional menjaga moderasi publik."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-190",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Pelaporan dan pencegahan penyebaran ujaran kebencian",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, anda diajak menghadiri pertemuan tertutup berdalih kajian rutin yang ternyata meminta peserta berjanji setia kepada kelompok penolak kedaulatan NKRI."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak bergabung, segera meninggalkan pertemuan secara aman, dan melaporkan indikasi perekrutan terlarang tersebut kepada pihak berwenang/atasan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak ajakan tersebut dengan tegas dan menjauh dari kelompok itu."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut menandatangani janji setia karena merasa segan terhadap pengundang."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap duduk mendengarkan hingga selesai namun tidak menandatangani apa pun."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meninggalkan ruangan sambil berdalih memiliki agenda lain."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 4,
+      "C": 1,
+      "D": 2,
+      "E": 3
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → B(4) → E(3) → D(2) → C(1)**.\n\nPenolakan tegas dan pelaporan dini memutus rantai perekrutan paham anti-NKRI."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-191",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Deteksi dini dan penolakan paham ekstremisme",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, pada kolom komentar akun resmi layanan publik, beredar provokasi yang mengajak warga memboikot petugas dari latar belakang agama tertentu."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menegaskan di balasan resmi bahwa seluruh layanan berprinsip adil dan tanpa diskriminasi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas provokasi dengan komentar menyerang balik bernada serupa."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan komentar tersebut agar dianggap menjamin kebebasan berekspresi."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan komentar provokatif tersebut kepada koordinator humas dan keamanan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyembunyikan/memoderasi komentar melanggar aturan sesuai SOP, merilis pesan netral bahwa layanan terbuka bagi semua warga, dan mendokumentasikan insiden bila berlanjut."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 2,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → D(3) → C(2) → B(1)**.\n\nModerasi objektif menjaga ruang layanan digital tetap aman, adil, dan sejuk."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-192",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Menjaga netralitas dan moderasi di lingkungan kerja",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, seorang rekan meminta sumbangan dana mengatasnamakan aksi sosial, namun menolak menjelaskan lembaga resmi, laporan penggunaan, maupun tujuan penyalurannya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memilih menyalurkan bantuan langsung melalui lembaga resmi yang terdaftar dan diaudit."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung menyumbang dalam jumlah besar tanpa memeriksa legalitasnya."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak menyumbang secara sopan, mengingatkan pentingnya transparansi lembaga resmi, dan waspada bila terdapat indikasi pendanaan kegiatan ilegal."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak sementara sampai rekan tersebut membawa bukti resmi lembaga."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberi nominal kecil sekadar menjaga perasaan rekan."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 5,
+      "D": 3,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → D(3) → E(2) → B(1)**.\n\nKewaspadaan terhadap penggalangan dana tak jelas mencegah risiko penyalahgunaan dana ilegal."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-193",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Pelaporan dan pencegahan penyebaran ujaran kebencian",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, dalam rapat lingkungan, muncul usulan melarang warga dari golongan minoritas mengikuti musyawarah kampung karena dianggap tidak sepaham."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak tegas usulan diskriminatif tersebut dan mengingatkan bahwa seluruh warga memiliki hak setara sesuai konstitusi dan prinsip Bhinneka Tunggal Ika."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memilih tidak memberikan suara karena tidak ingin berselisih."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyetujui larangan tersebut agar rapat berjalan cepat dan satu suara."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan pandangan agar musyawarah tetap terbuka bagi seluruh perwakilan warga."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta pimpinan rapat meninjau ulang usulan berdasarkan aturan resmi."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 2,
+      "C": 1,
+      "D": 4,
+      "E": 3
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → D(4) → E(3) → B(2) → C(1)**.\n\nMenjaga moderasi dan hak konstitusional warga adalah benteng terhadap intoleransi."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-194",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Deteksi dini dan penolakan paham ekstremisme",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, anda menerima selebaran digital yang mengklaim suatu golongan selalu merugikan negara dan mengajak pembaca memusuhi mereka."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak menyebarkan, memverifikasi fakta, mengedukasi pengirim secara tenang agar tidak termakan provokasi, serta melaporkan konten kebencian tersebut."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpannya sendiri dan tidak meneruskannya ke siapa pun."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus selebaran dan melaporkan akun penyebar melalui kanal resmi platform."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membagikannya ke grup besar disertai kalimat bernada curiga."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meneruskan selebaran ke teman dekat untuk menanyakan pendapatnya."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 3,
+      "C": 4,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → C(4) → B(3) → E(2) → D(1)**.\n\nMemutus rantai ujaran kebencian dimulai dari menolak menyebarluaskan dan melapor."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-195",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Menjaga netralitas dan moderasi di lingkungan kerja",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di lingkungan kantor pelayanan terpadu, pimpinan meminta masukan upaya preventif mencegah penyebaran intoleransi dan radikalisme di kalangan pegawai baru."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan penandatanganan ulang pakta integritas kebangsaan setiap tahun."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan penguatan moderasi beragama, wawasan kebangsaan kontekstual, ruang dialog inklusif, serta kanal pelaporan dini yang aman dan rahasia."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan pengawasan ketat semata tanpa program pembinaan dan dialog."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan seminar rutin wawasan kebangsaan dan etika bermedia sosial bagi ASN."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap pencegahan tidak perlu karena belum pernah ada insiden besar."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → D(4) → A(3) → C(2) → E(1)**.\n\nPencegahan efektif memadukan literasi nilai kebangsaan, ruang dialog, dan deteksi dini aman."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-196",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Pelaporan dan pencegahan penyebaran ujaran kebencian",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, sebuah grup percakapan kerja mulai menerima kiriman tautan dari rekan yang mengajak menolak Pancasila dan mengganti dasar negara."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan grup agar tidak menyebarkan paham yang bertentangan dengan dasar negara dan melapor ke atasan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak ajakan tersebut secara tegas dan santun, mengingatkan komitmen sumpah ASN pada Pancasila, menyimpan bukti, dan melaporkannya melalui saluran resmi pimpinan/pengawas."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keluar dari grup percakapan tersebut tanpa mengambil langkah lain."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak menanggapi tautan tersebut lalu melaporkan secara pribadi kepada atasan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut membuka dan menyebarkan tautan itu agar rekan lain bisa menilainya sendiri."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 5,
+      "C": 2,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → A(4) → D(3) → C(2) → E(1)**.\n\nDeteksi dini, ketegasan menolak paham anti-Pancasila, dan pelaporan resmi mencegah penyebaran radikalisme."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-197",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Deteksi dini dan penolakan paham ekstremisme",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, seorang pegawai baru terlihat mulai mengisolasi diri dan melabeli rekan berbeda keyakinan sebagai 'musuh' yang tidak layak diajak bekerja sama."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut membalas dengan menjauhi dan menyebarkan cap negatif terhadap pegawai baru itu."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan pendekatan tenang untuk mengonfirmasi situasi, menegaskan nilai kebangsaan serta profesionalisme kerja tanpa diskriminasi, dan mengomunikasikan ke atasan untuk pembinaan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap bekerja profesional dengannya namun tidak ikut membahas sikap tersebut."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan pola sikap eksklusif tersebut kepada pimpinan agar ditindaklanjuti secara bijak."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan secara sopan bahwa seluruh ASN wajib bekerja sama tanpa memandang keyakinan."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 5,
+      "C": 2,
+      "D": 3,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → D(3) → C(2) → A(1)**.\n\nPencegahan dini bersifat tegas pada nilai kebangsaan sekaligus bijaksana melalui mekanisme pembinaan."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-198",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Menjaga netralitas dan moderasi di lingkungan kerja",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, di media sosial, seseorang memakai seragam instansi sambil mengunggah ujaran kebencian yang memprovokasi permusuhan antarsuku."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan unggahan tersebut karena merasa dilakukan di luar jam kerja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan unggahan melalui mekanisme pengaduan resmi instansi dan fitur pelaporan platform."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendokumentasikan bukti unggahan secara objektif, tidak memperkeruh kolom komentar, dan segera melaporkannya kepada pejabat pembina kepegawaian/pengawas internal."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membagikan ulang unggahan itu ke berbagai grup dengan komentar memanas-manasi."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan pemilik akun secara pribadi agar segera menghapus ujaran kebencian itu."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 4,
+      "C": 5,
+      "D": 1,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → E(3) → A(2) → D(1)**.\n\nPenanganan cepat berbasis bukti menjaga netralitas instansi dan meredam eskalasi kebencian."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-199",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Pelaporan dan pencegahan penyebaran ujaran kebencian",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, seorang narasumber luar pada diskusi terbuka kantor menyelipkan narasi yang membenarkan kekerasan sebagai cara mengubah kebijakan negara."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyela secara sopan sesuai etika forum untuk meluruskan bahwa perubahan kebijakan wajib melalui koridor hukum dan demokrasi, serta melaporkan materi kepada penyelenggara/pimpinan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut membenarkan narasi kekerasan karena merasa kecewa dengan birokrasi."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak menyimak bagian itu karena tidak setuju dengan pandangannya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan tanggapan kritis berbasis konstitusi dalam sesi tanya jawab."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan muatan diskusi tersebut kepada panitia setelah acara selesai."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 1,
+      "C": 2,
+      "D": 4,
+      "E": 3
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → D(4) → E(3) → C(2) → B(1)**.\n\nKeberanian meluruskan narasi kekerasan secara tenang dan konstitusional menjaga moderasi publik."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-200",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Deteksi dini dan penolakan paham ekstremisme",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, anda diajak menghadiri pertemuan tertutup berdalih kajian rutin yang ternyata meminta peserta berjanji setia kepada kelompok penolak kedaulatan NKRI."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak ajakan tersebut dengan tegas dan menjauh dari kelompok itu."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut menandatangani janji setia karena merasa segan terhadap pengundang."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meninggalkan ruangan sambil berdalih memiliki agenda lain."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak bergabung, segera meninggalkan pertemuan secara aman, dan melaporkan indikasi perekrutan terlarang tersebut kepada pihak berwenang/atasan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap duduk mendengarkan hingga selesai namun tidak menandatangani apa pun."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 3,
+      "D": 5,
+      "E": 2
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → A(4) → C(3) → E(2) → B(1)**.\n\nPenolakan tegas dan pelaporan dini memutus rantai perekrutan paham anti-NKRI."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-201",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Menjaga netralitas dan moderasi di lingkungan kerja",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, pada kolom komentar akun resmi layanan publik, beredar provokasi yang mengajak warga memboikot petugas dari latar belakang agama tertentu."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan komentar tersebut agar dianggap menjamin kebebasan berekspresi."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyembunyikan/memoderasi komentar melanggar aturan sesuai SOP, merilis pesan netral bahwa layanan terbuka bagi semua warga, dan mendokumentasikan insiden bila berlanjut."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menegaskan di balasan resmi bahwa seluruh layanan berprinsip adil dan tanpa diskriminasi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan komentar provokatif tersebut kepada koordinator humas dan keamanan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas provokasi dengan komentar menyerang balik bernada serupa."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 5,
+      "C": 4,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → D(3) → A(2) → E(1)**.\n\nModerasi objektif menjaga ruang layanan digital tetap aman, adil, dan sejuk."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-202",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Pelaporan dan pencegahan penyebaran ujaran kebencian",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, seorang rekan meminta sumbangan dana mengatasnamakan aksi sosial, namun menolak menjelaskan lembaga resmi, laporan penggunaan, maupun tujuan penyalurannya."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberi nominal kecil sekadar menjaga perasaan rekan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memilih menyalurkan bantuan langsung melalui lembaga resmi yang terdaftar dan diaudit."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak sementara sampai rekan tersebut membawa bukti resmi lembaga."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung menyumbang dalam jumlah besar tanpa memeriksa legalitasnya."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak menyumbang secara sopan, mengingatkan pentingnya transparansi lembaga resmi, dan waspada bila terdapat indikasi pendanaan kegiatan ilegal."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 4,
+      "C": 3,
+      "D": 1,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → B(4) → C(3) → A(2) → D(1)**.\n\nKewaspadaan terhadap penggalangan dana tak jelas mencegah risiko penyalahgunaan dana ilegal."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-203",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Deteksi dini dan penolakan paham ekstremisme",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, dalam rapat lingkungan, muncul usulan melarang warga dari golongan minoritas mengikuti musyawarah kampung karena dianggap tidak sepaham."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan pandangan agar musyawarah tetap terbuka bagi seluruh perwakilan warga."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memilih tidak memberikan suara karena tidak ingin berselisih."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyetujui larangan tersebut agar rapat berjalan cepat dan satu suara."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta pimpinan rapat meninjau ulang usulan berdasarkan aturan resmi."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak tegas usulan diskriminatif tersebut dan mengingatkan bahwa seluruh warga memiliki hak setara sesuai konstitusi dan prinsip Bhinneka Tunggal Ika."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 1,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → D(3) → B(2) → C(1)**.\n\nMenjaga moderasi dan hak konstitusional warga adalah benteng terhadap intoleransi."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-204",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Menjaga netralitas dan moderasi di lingkungan kerja",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, anda menerima selebaran digital yang mengklaim suatu golongan selalu merugikan negara dan mengajak pembaca memusuhi mereka."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meneruskan selebaran ke teman dekat untuk menanyakan pendapatnya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membagikannya ke grup besar disertai kalimat bernada curiga."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak menyebarkan, memverifikasi fakta, mengedukasi pengirim secara tenang agar tidak termakan provokasi, serta melaporkan konten kebencian tersebut."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus selebaran dan melaporkan akun penyebar melalui kanal resmi platform."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpannya sendiri dan tidak meneruskannya ke siapa pun."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 1,
+      "C": 5,
+      "D": 4,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → E(3) → A(2) → B(1)**.\n\nMemutus rantai ujaran kebencian dimulai dari menolak menyebarluaskan dan melapor."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-205",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Pelaporan dan pencegahan penyebaran ujaran kebencian",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama masa transformasi digital instansi, pimpinan meminta masukan upaya preventif mencegah penyebaran intoleransi dan radikalisme di kalangan pegawai baru."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap pencegahan tidak perlu karena belum pernah ada insiden besar."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan pengawasan ketat semata tanpa program pembinaan dan dialog."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan seminar rutin wawasan kebangsaan dan etika bermedia sosial bagi ASN."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan penandatanganan ulang pakta integritas kebangsaan setiap tahun."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan penguatan moderasi beragama, wawasan kebangsaan kontekstual, ruang dialog inklusif, serta kanal pelaporan dini yang aman dan rahasia."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → D(3) → B(2) → A(1)**.\n\nPencegahan efektif memadukan literasi nilai kebangsaan, ruang dialog, dan deteksi dini aman."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-206",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Deteksi dini dan penolakan paham ekstremisme",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, sebuah grup percakapan kerja mulai menerima kiriman tautan dari rekan yang mengajak menolak Pancasila dan mengganti dasar negara."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak menanggapi tautan tersebut lalu melaporkan secara pribadi kepada atasan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak ajakan tersebut secara tegas dan santun, mengingatkan komitmen sumpah ASN pada Pancasila, menyimpan bukti, dan melaporkannya melalui saluran resmi pimpinan/pengawas."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Keluar dari grup percakapan tersebut tanpa mengambil langkah lain."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut membuka dan menyebarkan tautan itu agar rekan lain bisa menilainya sendiri."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan grup agar tidak menyebarkan paham yang bertentangan dengan dasar negara dan melapor ke atasan."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → A(3) → C(2) → D(1)**.\n\nDeteksi dini, ketegasan menolak paham anti-Pancasila, dan pelaporan resmi mencegah penyebaran radikalisme."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-207",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Menjaga netralitas dan moderasi di lingkungan kerja",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, seorang pegawai baru terlihat mulai mengisolasi diri dan melabeli rekan berbeda keyakinan sebagai 'musuh' yang tidak layak diajak bekerja sama."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan secara sopan bahwa seluruh ASN wajib bekerja sama tanpa memandang keyakinan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap bekerja profesional dengannya namun tidak ikut membahas sikap tersebut."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan pola sikap eksklusif tersebut kepada pimpinan agar ditindaklanjuti secara bijak."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melakukan pendekatan tenang untuk mengonfirmasi situasi, menegaskan nilai kebangsaan serta profesionalisme kerja tanpa diskriminasi, dan mengomunikasikan ke atasan untuk pembinaan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut membalas dengan menjauhi dan menyebarkan cap negatif terhadap pegawai baru itu."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 3,
+      "D": 5,
+      "E": 1
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → A(4) → C(3) → B(2) → E(1)**.\n\nPencegahan dini bersifat tegas pada nilai kebangsaan sekaligus bijaksana melalui mekanisme pembinaan."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-208",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Pelaporan dan pencegahan penyebaran ujaran kebencian",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, di media sosial, seseorang memakai seragam instansi sambil mengunggah ujaran kebencian yang memprovokasi permusuhan antarsuku."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan unggahan tersebut karena merasa dilakukan di luar jam kerja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengingatkan pemilik akun secara pribadi agar segera menghapus ujaran kebencian itu."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan unggahan melalui mekanisme pengaduan resmi instansi dan fitur pelaporan platform."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membagikan ulang unggahan itu ke berbagai grup dengan komentar memanas-manasi."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendokumentasikan bukti unggahan secara objektif, tidak memperkeruh kolom komentar, dan segera melaporkannya kepada pejabat pembina kepegawaian/pengawas internal."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 3,
+      "C": 4,
+      "D": 1,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → B(3) → A(2) → D(1)**.\n\nPenanganan cepat berbasis bukti menjaga netralitas instansi dan meredam eskalasi kebencian."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-209",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Deteksi dini dan penolakan paham ekstremisme",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, seorang narasumber luar pada diskusi terbuka kantor menyelipkan narasi yang membenarkan kekerasan sebagai cara mengubah kebijakan negara."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyela secara sopan sesuai etika forum untuk meluruskan bahwa perubahan kebijakan wajib melalui koridor hukum dan demokrasi, serta melaporkan materi kepada penyelenggara/pimpinan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut membenarkan narasi kekerasan karena merasa kecewa dengan birokrasi."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak menyimak bagian itu karena tidak setuju dengan pandangannya."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan muatan diskusi tersebut kepada panitia setelah acara selesai."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan tanggapan kritis berbasis konstitusi dalam sesi tanya jawab."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 1,
+      "C": 2,
+      "D": 3,
+      "E": 4
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → E(4) → D(3) → C(2) → B(1)**.\n\nKeberanian meluruskan narasi kekerasan secara tenang dan konstitusional menjaga moderasi publik."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-AR-210",
+    "category": "TKP",
+    "competency": "Anti Radikalisme",
+    "subcompetency": "Menjaga netralitas dan moderasi di lingkungan kerja",
+    "indicator": "Menolak ekstremisme/intoleransi dan menjaga keutuhan Pancasila & NKRI",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat koordinasi tugas lintas bagian berlangsung, anda diajak menghadiri pertemuan tertutup berdalih kajian rutin yang ternyata meminta peserta berjanji setia kepada kelompok penolak kedaulatan NKRI."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap duduk mendengarkan hingga selesai namun tidak menandatangani apa pun."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak bergabung, segera meninggalkan pertemuan secara aman, dan melaporkan indikasi perekrutan terlarang tersebut kepada pihak berwenang/atasan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meninggalkan ruangan sambil berdalih memiliki agenda lain."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut menandatangani janji setia karena merasa segan terhadap pengundang."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak ajakan tersebut dengan tegas dan menjauh dari kelompok itu."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 5,
+      "C": 3,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → C(3) → A(2) → D(1)**.\n\nPenolakan tegas dan pelaporan dini memutus rantai perekrutan paham anti-NKRI."
+        }
+      ],
+      "key_concept": "Anti Radikalisme & Moderasi",
+      "tip": "Tolak tegas, tetap tenang, dan laporkan lewat jalur resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

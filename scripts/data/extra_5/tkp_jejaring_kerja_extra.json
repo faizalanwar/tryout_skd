@@ -1,0 +1,3187 @@
+[
+  {
+    "id": "TKP-JK-176",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Kolaborasi lintas unit dan instansi",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Proyek integrasi data antara dinas Anda dan dua instansi lain macet karena perbedaan format tabel laporan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyalahkan instansi mitra sebagai penyebab utama keterlambatan proyek."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan usulan format standar ke kedua instansi dan meminta masukan tertulis."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kendala kepada atasan tanpa menghubungi pihak instansi terkait."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menginisiasi rapat teknis singkat lintas instansi untuk menyepakati satu templat data baku dan membagi jadwal uji coba bersama."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyesuaikan data internal saja sambil menunggu format final dari instansi pusat."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 4,
+      "C": 2,
+      "D": 5,
+      "E": 3
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → B(4) → E(3) → C(2) → A(1)**.\n\nKolaborasi proaktif menyamakan standar teknis bersama jauh lebih cepat daripada saling menunggu."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-177",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Membangun kepercayaan dan komunikasi efektif",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Rekan dari bidang lain meminta data dukung yang mendesak untuk rapat pimpinan besok pagi, sementara Anda sedang sibuk menutup laporan mingguan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyuruh rekan menunggu hingga seluruh laporan mingguan Anda benar-benar selesai."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan estimasi waktu yang realistis, memprioritaskan data inti yang paling mendesak bersama rekan, lalu menuntaskan laporan mingguan tepat waktu."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan data yang sudah tersedia lebih dulu dan menyusulkan sisanya malam hari."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta rekan tersebut mengirim surat permohonan resmi sesuai prosedur sebelum dibantu."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak membantu karena bukan tugas langsung bidang Anda."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 5,
+      "C": 4,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → D(3) → A(2) → E(1)**.\n\nJejaring kerja sehat menjaga kecepatan layanan lintas unit sekaligus disiplin jadwal sendiri."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-178",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Sinergi menyelesaikan hambatan bersama",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang anggota baru dalam tim lintas fungsi tampak canggung menyampaikan pendapat saat rapat koordinasi pertama."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyapa dengan hangat, secara aktif meminta sudut pandangnya saat agenda relevan, dan menanggapi masukannya secara konstruktif."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkannya beradaptasi sendiri selama beberapa minggu pertama."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan keberadaannya karena dianggap belum berpengalaman."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menugaskannya membuat catatan rapat supaya tetap terlibat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajak berdiskusi santai seusai rapat agar ia lebih nyaman berbagi ide."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 2,
+      "C": 1,
+      "D": 3,
+      "E": 4
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → E(4) → D(3) → B(2) → C(1)**.\n\nInklusivitas dalam rapat membangun kepercayaan tim dan membuka gagasan segar."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-179",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Kolaborasi lintas unit dan instansi",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Terjadi salah paham antara tim humas dan tim teknis mengenai jadwal peluncuran fitur baru sehingga pesan ke publik berbeda."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengadakan klarifikasi internal cepat agar jadwal ke depan lebih sinkron."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membela tim sendiri di grup besar sambil menyalahkan tim lain."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu atasan menegur kedua tim dalam rapat mingguan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan pesan klarifikasi ke salah satu tim yang paling dekat dengan Anda."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghubungi kedua pihak secara langsung untuk menyelaraskan informasi, menetapkan satu narahubung resmi, dan membuat rilis koreksi seragam."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 2,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → D(3) → C(2) → B(1)**.\n\nPenyelesaian cepat berbasis komunikasi terbuka menjaga kredibilitas organisasi."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-180",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Membangun kepercayaan dan komunikasi efektif",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Instansi Anda ingin menggandeng komunitas pemuda lokal untuk menyosialisasikan program literasi digital."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan materi jadi agar komunitas tinggal membagikannya."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan sosialisasi sendiri tanpa melibatkan komunitas lokal."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendengarkan kebutuhan komunitas lebih dulu, merancang kegiatan bersama sebagai mitra setara, dan menyepakati peran serta ukuran keberhasilan yang jelas."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta komunitas hadir sebagai peserta dokumentasi acara resmi saja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengundang perwakilan komunitas untuk membahas rencana jadwal sosialisasi."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 1,
+      "C": 5,
+      "D": 2,
+      "E": 4
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → E(4) → A(3) → D(2) → B(1)**.\n\nKemitraan setara dan saling menguntungkan melahirkan partisipasi masyarakat yang berkelanjutan."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-181",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Sinergi menyelesaikan hambatan bersama",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang mitra kerja dari luar kota menyampaikan terima kasih atas bantuan cepat tim Anda dan menawarkan kerja sama lanjutan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan apresiasi balik, mendokumentasikan capaian kerja bersama, dan menjadwalkan diskusi formal peluang kolaborasi sesuai kewenangan instansi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjawab seperlunya tanpa mencatat rencana tindak lanjut."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan kontak mitra untuk kebutuhan kegiatan mendatang."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjaga komunikasi baik dengan mitra serta melaporkan tawaran kerja sama ke atasan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung menyepakati kerja sama penuh tanpa koordinasi pimpinan."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 2,
+      "C": 3,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → D(4) → C(3) → B(2) → E(1)**.\n\nMerawat jejaring profesional dilakukan secara ramah, terdokumentasi, dan patuh kewenangan."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-182",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Kolaborasi lintas unit dan instansi",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam rapat gabungan, usulan teknis Anda dikritik tajam oleh kepala unit mitra di hadapan peserta lain."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memilih diam agar tidak memperpanjang perdebatan di ruang rapat."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat masukan tersebut untuk dievaluasi kembali bersama tim internal."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendengarkan kritik sampai selesai lalu menjelaskan alasan teknis usulan secara sopan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima kritik dengan tenang, berterima kasih atas masukannya, mengulas argumen berbasis data, dan mencari titik temu terbaik bagi tujuan bersama."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas dengan emosi karena merasa dipermalukan di depan umum."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 3,
+      "C": 4,
+      "D": 5,
+      "E": 1
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → C(4) → B(3) → A(2) → E(1)**.\n\nKematangan emosi dan fokus pada data menjaga hubungan kerja lintas unit tetap produktif."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-183",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Membangun kepercayaan dan komunikasi efektif",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dua rekan senior di tim Anda enggan berbagi informasi pekerjaan karena khawatir posisinya tersaingi."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membangun forum berbagi pengetahuan singkat dengan mengakui kontribusi masing-masing dan menekankan bahwa transparansi memperkuat kinerja bersama."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap bekerja hanya menggunakan informasi yang tersedia bagi Anda."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajak berdiskusi empat mata untuk memahami kekhawatiran mereka."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut menyembunyikan informasi agar tidak dianggap merugi sendiri."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan pencatatan dokumen kerja bersama agar informasi lebih mudah diakses."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 2,
+      "C": 3,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → E(4) → C(3) → B(2) → D(1)**.\n\nBudaya saling percaya tumbuh ketika kontribusi dihargai dan informasi dibagi secara aman."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-184",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Sinergi menyelesaikan hambatan bersama",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Anda diminta menjadi narasumber pendamping bagi unit lain yang baru menerapkan sistem pengarsipan elektronik."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajarkan alur utama aplikasi secara langsung pada saat pendampingan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya menjawab jika ada pertanyaan masuk melalui pesan pribadi."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan unit tersebut belajar sendiri seperti yang dulu Anda lakukan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan berkas manual aplikasi beserta tautan video pelatihan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun panduan ringkas, memberi sesi praktik langsung, dan membuka kanal tanya jawab singkat pada minggu pertama penerapan."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 1,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → D(3) → B(2) → C(1)**.\n\nBerbagi kompetensi secara tulus mempercepat kinerja organisasi secara menyeluruh."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-185",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Kolaborasi lintas unit dan instansi",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Sebuah proyek kolaborasi selesai lebih cepat dari jadwal dengan hasil memuaskan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menonjolkan peran pribadi sendiri dalam laporan kepada pimpinan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun laporan akhir proyek yang mencatat kontribusi semua pihak."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan arsip proyek tanpa menghubungi mitra kembali."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan apresiasi kepada seluruh mitra secara terbuka, membagikan dokumentasi pembelajaran bersama, dan memetakan potensi kolaborasi berikutnya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan ucapan terima kasih resmi kepada tiap anggota dan mitra tim."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 3,
+      "C": 2,
+      "D": 5,
+      "E": 4
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → E(4) → B(3) → C(2) → A(1)**.\n\nJejaring kerja kuat dirawat dengan pengakuan kolektif, bukan klaim keberhasilan sepihak."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-186",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Membangun kepercayaan dan komunikasi efektif",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, proyek integrasi data antara dinas Anda dan dua instansi lain macet karena perbedaan format tabel laporan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan usulan format standar ke kedua instansi dan meminta masukan tertulis."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyesuaikan data internal saja sambil menunggu format final dari instansi pusat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyalahkan instansi mitra sebagai penyebab utama keterlambatan proyek."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kendala kepada atasan tanpa menghubungi pihak instansi terkait."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menginisiasi rapat teknis singkat lintas instansi untuk menyepakati satu templat data baku dan membagi jadwal uji coba bersama."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 3,
+      "C": 1,
+      "D": 2,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → B(3) → D(2) → C(1)**.\n\nKolaborasi proaktif menyamakan standar teknis bersama jauh lebih cepat daripada saling menunggu."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-187",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Sinergi menyelesaikan hambatan bersama",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, rekan dari bidang lain meminta data dukung yang mendesak untuk rapat pimpinan besok pagi, sementara Anda sedang sibuk menutup laporan mingguan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak membantu karena bukan tugas langsung bidang Anda."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta rekan tersebut mengirim surat permohonan resmi sesuai prosedur sebelum dibantu."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyuruh rekan menunggu hingga seluruh laporan mingguan Anda benar-benar selesai."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan data yang sudah tersedia lebih dulu dan menyusulkan sisanya malam hari."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan estimasi waktu yang realistis, memprioritaskan data inti yang paling mendesak bersama rekan, lalu menuntaskan laporan mingguan tepat waktu."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 3,
+      "C": 2,
+      "D": 4,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → D(4) → B(3) → C(2) → A(1)**.\n\nJejaring kerja sehat menjaga kecepatan layanan lintas unit sekaligus disiplin jadwal sendiri."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-188",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Kolaborasi lintas unit dan instansi",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, seorang anggota baru dalam tim lintas fungsi tampak canggung menyampaikan pendapat saat rapat koordinasi pertama."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan keberadaannya karena dianggap belum berpengalaman."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menugaskannya membuat catatan rapat supaya tetap terlibat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkannya beradaptasi sendiri selama beberapa minggu pertama."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajak berdiskusi santai seusai rapat agar ia lebih nyaman berbagi ide."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyapa dengan hangat, secara aktif meminta sudut pandangnya saat agenda relevan, dan menanggapi masukannya secara konstruktif."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 3,
+      "C": 2,
+      "D": 4,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → D(4) → B(3) → C(2) → A(1)**.\n\nInklusivitas dalam rapat membangun kepercayaan tim dan membuka gagasan segar."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-189",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Membangun kepercayaan dan komunikasi efektif",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, terjadi salah paham antara tim humas dan tim teknis mengenai jadwal peluncuran fitur baru sehingga pesan ke publik berbeda."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu atasan menegur kedua tim dalam rapat mingguan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghubungi kedua pihak secara langsung untuk menyelaraskan informasi, menetapkan satu narahubung resmi, dan membuat rilis koreksi seragam."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membela tim sendiri di grup besar sambil menyalahkan tim lain."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengadakan klarifikasi internal cepat agar jadwal ke depan lebih sinkron."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan pesan klarifikasi ke salah satu tim yang paling dekat dengan Anda."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 5,
+      "C": 1,
+      "D": 4,
+      "E": 3
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → D(4) → E(3) → A(2) → C(1)**.\n\nPenyelesaian cepat berbasis komunikasi terbuka menjaga kredibilitas organisasi."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-190",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Sinergi menyelesaikan hambatan bersama",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, instansi Anda ingin menggandeng komunitas pemuda lokal untuk menyosialisasikan program literasi digital."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta komunitas hadir sebagai peserta dokumentasi acara resmi saja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengundang perwakilan komunitas untuk membahas rencana jadwal sosialisasi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan sosialisasi sendiri tanpa melibatkan komunitas lokal."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan materi jadi agar komunitas tinggal membagikannya."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendengarkan kebutuhan komunitas lebih dulu, merancang kegiatan bersama sebagai mitra setara, dan menyepakati peran serta ukuran keberhasilan yang jelas."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 4,
+      "C": 1,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → B(4) → D(3) → A(2) → C(1)**.\n\nKemitraan setara dan saling menguntungkan melahirkan partisipasi masyarakat yang berkelanjutan."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-191",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Kolaborasi lintas unit dan instansi",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, seorang mitra kerja dari luar kota menyampaikan terima kasih atas bantuan cepat tim Anda dan menawarkan kerja sama lanjutan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung menyepakati kerja sama penuh tanpa koordinasi pimpinan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjaga komunikasi baik dengan mitra serta melaporkan tawaran kerja sama ke atasan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan apresiasi balik, mendokumentasikan capaian kerja bersama, dan menjadwalkan diskusi formal peluang kolaborasi sesuai kewenangan instansi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan kontak mitra untuk kebutuhan kegiatan mendatang."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjawab seperlunya tanpa mencatat rencana tindak lanjut."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 4,
+      "C": 5,
+      "D": 3,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → D(3) → E(2) → A(1)**.\n\nMerawat jejaring profesional dilakukan secara ramah, terdokumentasi, dan patuh kewenangan."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-192",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Membangun kepercayaan dan komunikasi efektif",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, dalam rapat gabungan, usulan teknis Anda dikritik tajam oleh kepala unit mitra di hadapan peserta lain."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendengarkan kritik sampai selesai lalu menjelaskan alasan teknis usulan secara sopan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memilih diam agar tidak memperpanjang perdebatan di ruang rapat."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas dengan emosi karena merasa dipermalukan di depan umum."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat masukan tersebut untuk dievaluasi kembali bersama tim internal."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima kritik dengan tenang, berterima kasih atas masukannya, mengulas argumen berbasis data, dan mencari titik temu terbaik bagi tujuan bersama."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 1,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → D(3) → B(2) → C(1)**.\n\nKematangan emosi dan fokus pada data menjaga hubungan kerja lintas unit tetap produktif."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-193",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Sinergi menyelesaikan hambatan bersama",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, dua rekan senior di tim Anda enggan berbagi informasi pekerjaan karena khawatir posisinya tersaingi."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut menyembunyikan informasi agar tidak dianggap merugi sendiri."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membangun forum berbagi pengetahuan singkat dengan mengakui kontribusi masing-masing dan menekankan bahwa transparansi memperkuat kinerja bersama."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajak berdiskusi empat mata untuk memahami kekhawatiran mereka."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan pencatatan dokumen kerja bersama agar informasi lebih mudah diakses."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap bekerja hanya menggunakan informasi yang tersedia bagi Anda."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 5,
+      "C": 3,
+      "D": 4,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → D(4) → C(3) → E(2) → A(1)**.\n\nBudaya saling percaya tumbuh ketika kontribusi dihargai dan informasi dibagi secara aman."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-194",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Kolaborasi lintas unit dan instansi",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, anda diminta menjadi narasumber pendamping bagi unit lain yang baru menerapkan sistem pengarsipan elektronik."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan unit tersebut belajar sendiri seperti yang dulu Anda lakukan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya menjawab jika ada pertanyaan masuk melalui pesan pribadi."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajarkan alur utama aplikasi secara langsung pada saat pendampingan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun panduan ringkas, memberi sesi praktik langsung, dan membuka kanal tanya jawab singkat pada minggu pertama penerapan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan berkas manual aplikasi beserta tautan video pelatihan."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 5,
+      "E": 3
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → C(4) → E(3) → B(2) → A(1)**.\n\nBerbagi kompetensi secara tulus mempercepat kinerja organisasi secara menyeluruh."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-195",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Membangun kepercayaan dan komunikasi efektif",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, sebuah proyek kolaborasi selesai lebih cepat dari jadwal dengan hasil memuaskan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan apresiasi kepada seluruh mitra secara terbuka, membagikan dokumentasi pembelajaran bersama, dan memetakan potensi kolaborasi berikutnya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menonjolkan peran pribadi sendiri dalam laporan kepada pimpinan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan ucapan terima kasih resmi kepada tiap anggota dan mitra tim."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan arsip proyek tanpa menghubungi mitra kembali."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun laporan akhir proyek yang mencatat kontribusi semua pihak."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 1,
+      "C": 4,
+      "D": 2,
+      "E": 3
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → C(4) → E(3) → D(2) → B(1)**.\n\nJejaring kerja kuat dirawat dengan pengakuan kolektif, bukan klaim keberhasilan sepihak."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-196",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Sinergi menyelesaikan hambatan bersama",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, proyek integrasi data antara dinas Anda dan dua instansi lain macet karena perbedaan format tabel laporan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan usulan format standar ke kedua instansi dan meminta masukan tertulis."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menginisiasi rapat teknis singkat lintas instansi untuk menyepakati satu templat data baku dan membagi jadwal uji coba bersama."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kendala kepada atasan tanpa menghubungi pihak instansi terkait."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyesuaikan data internal saja sambil menunggu format final dari instansi pusat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyalahkan instansi mitra sebagai penyebab utama keterlambatan proyek."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 5,
+      "C": 2,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → A(4) → D(3) → C(2) → E(1)**.\n\nKolaborasi proaktif menyamakan standar teknis bersama jauh lebih cepat daripada saling menunggu."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-197",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Kolaborasi lintas unit dan instansi",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, rekan dari bidang lain meminta data dukung yang mendesak untuk rapat pimpinan besok pagi, sementara Anda sedang sibuk menutup laporan mingguan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta rekan tersebut mengirim surat permohonan resmi sesuai prosedur sebelum dibantu."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan estimasi waktu yang realistis, memprioritaskan data inti yang paling mendesak bersama rekan, lalu menuntaskan laporan mingguan tepat waktu."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyuruh rekan menunggu hingga seluruh laporan mingguan Anda benar-benar selesai."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan data yang sudah tersedia lebih dulu dan menyusulkan sisanya malam hari."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak membantu karena bukan tugas langsung bidang Anda."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → D(4) → A(3) → C(2) → E(1)**.\n\nJejaring kerja sehat menjaga kecepatan layanan lintas unit sekaligus disiplin jadwal sendiri."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-198",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Membangun kepercayaan dan komunikasi efektif",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, seorang anggota baru dalam tim lintas fungsi tampak canggung menyampaikan pendapat saat rapat koordinasi pertama."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan keberadaannya karena dianggap belum berpengalaman."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkannya beradaptasi sendiri selama beberapa minggu pertama."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajak berdiskusi santai seusai rapat agar ia lebih nyaman berbagi ide."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyapa dengan hangat, secara aktif meminta sudut pandangnya saat agenda relevan, dan menanggapi masukannya secara konstruktif."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menugaskannya membuat catatan rapat supaya tetap terlibat."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 5,
+      "E": 3
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → C(4) → E(3) → B(2) → A(1)**.\n\nInklusivitas dalam rapat membangun kepercayaan tim dan membuka gagasan segar."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-199",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Sinergi menyelesaikan hambatan bersama",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, terjadi salah paham antara tim humas dan tim teknis mengenai jadwal peluncuran fitur baru sehingga pesan ke publik berbeda."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengadakan klarifikasi internal cepat agar jadwal ke depan lebih sinkron."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghubungi kedua pihak secara langsung untuk menyelaraskan informasi, menetapkan satu narahubung resmi, dan membuat rilis koreksi seragam."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan pesan klarifikasi ke salah satu tim yang paling dekat dengan Anda."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membela tim sendiri di grup besar sambil menyalahkan tim lain."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu atasan menegur kedua tim dalam rapat mingguan."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 5,
+      "C": 3,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → A(4) → C(3) → E(2) → D(1)**.\n\nPenyelesaian cepat berbasis komunikasi terbuka menjaga kredibilitas organisasi."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-200",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Kolaborasi lintas unit dan instansi",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, instansi Anda ingin menggandeng komunitas pemuda lokal untuk menyosialisasikan program literasi digital."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendengarkan kebutuhan komunitas lebih dulu, merancang kegiatan bersama sebagai mitra setara, dan menyepakati peran serta ukuran keberhasilan yang jelas."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan materi jadi agar komunitas tinggal membagikannya."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengundang perwakilan komunitas untuk membahas rencana jadwal sosialisasi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta komunitas hadir sebagai peserta dokumentasi acara resmi saja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan sosialisasi sendiri tanpa melibatkan komunitas lokal."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 3,
+      "C": 4,
+      "D": 2,
+      "E": 1
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → C(4) → B(3) → D(2) → E(1)**.\n\nKemitraan setara dan saling menguntungkan melahirkan partisipasi masyarakat yang berkelanjutan."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-201",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Membangun kepercayaan dan komunikasi efektif",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, seorang mitra kerja dari luar kota menyampaikan terima kasih atas bantuan cepat tim Anda dan menawarkan kerja sama lanjutan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjaga komunikasi baik dengan mitra serta melaporkan tawaran kerja sama ke atasan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan apresiasi balik, mendokumentasikan capaian kerja bersama, dan menjadwalkan diskusi formal peluang kolaborasi sesuai kewenangan instansi."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjawab seperlunya tanpa mencatat rencana tindak lanjut."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan kontak mitra untuk kebutuhan kegiatan mendatang."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung menyepakati kerja sama penuh tanpa koordinasi pimpinan."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 5,
+      "C": 2,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → A(4) → D(3) → C(2) → E(1)**.\n\nMerawat jejaring profesional dilakukan secara ramah, terdokumentasi, dan patuh kewenangan."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-202",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Sinergi menyelesaikan hambatan bersama",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, dalam rapat gabungan, usulan teknis Anda dikritik tajam oleh kepala unit mitra di hadapan peserta lain."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mencatat masukan tersebut untuk dievaluasi kembali bersama tim internal."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memilih diam agar tidak memperpanjang perdebatan di ruang rapat."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima kritik dengan tenang, berterima kasih atas masukannya, mengulas argumen berbasis data, dan mencari titik temu terbaik bagi tujuan bersama."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendengarkan kritik sampai selesai lalu menjelaskan alasan teknis usulan secara sopan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas dengan emosi karena merasa dipermalukan di depan umum."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → A(3) → B(2) → E(1)**.\n\nKematangan emosi dan fokus pada data menjaga hubungan kerja lintas unit tetap produktif."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-203",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Kolaborasi lintas unit dan instansi",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, dua rekan senior di tim Anda enggan berbagi informasi pekerjaan karena khawatir posisinya tersaingi."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap bekerja hanya menggunakan informasi yang tersedia bagi Anda."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut menyembunyikan informasi agar tidak dianggap merugi sendiri."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajak berdiskusi empat mata untuk memahami kekhawatiran mereka."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membangun forum berbagi pengetahuan singkat dengan mengakui kontribusi masing-masing dan menekankan bahwa transparansi memperkuat kinerja bersama."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan pencatatan dokumen kerja bersama agar informasi lebih mudah diakses."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 1,
+      "C": 3,
+      "D": 5,
+      "E": 4
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → E(4) → C(3) → A(2) → B(1)**.\n\nBudaya saling percaya tumbuh ketika kontribusi dihargai dan informasi dibagi secara aman."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-204",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Membangun kepercayaan dan komunikasi efektif",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, anda diminta menjadi narasumber pendamping bagi unit lain yang baru menerapkan sistem pengarsipan elektronik."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun panduan ringkas, memberi sesi praktik langsung, dan membuka kanal tanya jawab singkat pada minggu pertama penerapan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan berkas manual aplikasi beserta tautan video pelatihan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajarkan alur utama aplikasi secara langsung pada saat pendampingan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan unit tersebut belajar sendiri seperti yang dulu Anda lakukan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya menjawab jika ada pertanyaan masuk melalui pesan pribadi."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 3,
+      "C": 4,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → C(4) → B(3) → E(2) → D(1)**.\n\nBerbagi kompetensi secara tulus mempercepat kinerja organisasi secara menyeluruh."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-205",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Sinergi menyelesaikan hambatan bersama",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, sebuah proyek kolaborasi selesai lebih cepat dari jadwal dengan hasil memuaskan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun laporan akhir proyek yang mencatat kontribusi semua pihak."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menonjolkan peran pribadi sendiri dalam laporan kepada pimpinan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan apresiasi kepada seluruh mitra secara terbuka, membagikan dokumentasi pembelajaran bersama, dan memetakan potensi kolaborasi berikutnya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan arsip proyek tanpa menghubungi mitra kembali."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan ucapan terima kasih resmi kepada tiap anggota dan mitra tim."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 1,
+      "C": 5,
+      "D": 2,
+      "E": 4
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → E(4) → A(3) → D(2) → B(1)**.\n\nJejaring kerja kuat dirawat dengan pengakuan kolektif, bukan klaim keberhasilan sepihak."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-206",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Kolaborasi lintas unit dan instansi",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, proyek integrasi data antara dinas Anda dan dua instansi lain macet karena perbedaan format tabel laporan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyalahkan instansi mitra sebagai penyebab utama keterlambatan proyek."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menginisiasi rapat teknis singkat lintas instansi untuk menyepakati satu templat data baku dan membagi jadwal uji coba bersama."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan usulan format standar ke kedua instansi dan meminta masukan tertulis."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyesuaikan data internal saja sambil menunggu format final dari instansi pusat."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melaporkan kendala kepada atasan tanpa menghubungi pihak instansi terkait."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 5,
+      "C": 4,
+      "D": 3,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → D(3) → E(2) → A(1)**.\n\nKolaborasi proaktif menyamakan standar teknis bersama jauh lebih cepat daripada saling menunggu."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-207",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Membangun kepercayaan dan komunikasi efektif",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, rekan dari bidang lain meminta data dukung yang mendesak untuk rapat pimpinan besok pagi, sementara Anda sedang sibuk menutup laporan mingguan."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta rekan tersebut mengirim surat permohonan resmi sesuai prosedur sebelum dibantu."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyuruh rekan menunggu hingga seluruh laporan mingguan Anda benar-benar selesai."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyampaikan estimasi waktu yang realistis, memprioritaskan data inti yang paling mendesak bersama rekan, lalu menuntaskan laporan mingguan tepat waktu."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan data yang sudah tersedia lebih dulu dan menyusulkan sisanya malam hari."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak membantu karena bukan tugas langsung bidang Anda."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → A(3) → B(2) → E(1)**.\n\nJejaring kerja sehat menjaga kecepatan layanan lintas unit sekaligus disiplin jadwal sendiri."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-208",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Sinergi menyelesaikan hambatan bersama",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, seorang anggota baru dalam tim lintas fungsi tampak canggung menyampaikan pendapat saat rapat koordinasi pertama."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkannya beradaptasi sendiri selama beberapa minggu pertama."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan keberadaannya karena dianggap belum berpengalaman."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyapa dengan hangat, secara aktif meminta sudut pandangnya saat agenda relevan, dan menanggapi masukannya secara konstruktif."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajak berdiskusi santai seusai rapat agar ia lebih nyaman berbagi ide."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menugaskannya membuat catatan rapat supaya tetap terlibat."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 1,
+      "C": 5,
+      "D": 4,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → D(4) → E(3) → A(2) → B(1)**.\n\nInklusivitas dalam rapat membangun kepercayaan tim dan membuka gagasan segar."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-209",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Kolaborasi lintas unit dan instansi",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, terjadi salah paham antara tim humas dan tim teknis mengenai jadwal peluncuran fitur baru sehingga pesan ke publik berbeda."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membela tim sendiri di grup besar sambil menyalahkan tim lain."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu atasan menegur kedua tim dalam rapat mingguan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengadakan klarifikasi internal cepat agar jadwal ke depan lebih sinkron."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan pesan klarifikasi ke salah satu tim yang paling dekat dengan Anda."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghubungi kedua pihak secara langsung untuk menyelaraskan informasi, menetapkan satu narahubung resmi, dan membuat rilis koreksi seragam."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 4,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → D(3) → B(2) → A(1)**.\n\nPenyelesaian cepat berbasis komunikasi terbuka menjaga kredibilitas organisasi."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-JK-210",
+    "category": "TKP",
+    "competency": "Jejaring Kerja",
+    "subcompetency": "Membangun kepercayaan dan komunikasi efektif",
+    "indicator": "Membangun kolaborasi lintas unit dan komunikasi efektif demi tujuan bersama",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, instansi Anda ingin menggandeng komunitas pemuda lokal untuk menyosialisasikan program literasi digital."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengundang perwakilan komunitas untuk membahas rencana jadwal sosialisasi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan sosialisasi sendiri tanpa melibatkan komunitas lokal."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta komunitas hadir sebagai peserta dokumentasi acara resmi saja."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendengarkan kebutuhan komunitas lebih dulu, merancang kegiatan bersama sebagai mitra setara, dan menyepakati peran serta ukuran keberhasilan yang jelas."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengirimkan materi jadi agar komunitas tinggal membagikannya."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 2,
+      "D": 5,
+      "E": 3
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → A(4) → E(3) → C(2) → B(1)**.\n\nKemitraan setara dan saling menguntungkan melahirkan partisipasi masyarakat yang berkelanjutan."
+        }
+      ],
+      "key_concept": "Jejaring Kerja sinergis",
+      "tip": "Pilih opsi yang proaktif menyatukan pihak terkait secara setara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

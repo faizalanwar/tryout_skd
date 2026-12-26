@@ -1,0 +1,4347 @@
+[
+  {
+    "id": "TIU-VRB-SL-101",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Semua auditor internal yang bersertifikasi memeriksa laporan keuangan daerah.\nPremis 2: Semua pihak yang memeriksa laporan keuangan daerah juga menandatangani berita acara audit.\n\nSimpulan yang sah berdasarkan kedua premis tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua auditor internal yang bersertifikasi juga menandatangani berita acara audit."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada auditor internal yang bersertifikasi yang menandatangani berita acara audit."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua pihak yang menandatangani berita acara audit pasti auditor internal yang bersertifikasi."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian pihak yang memeriksa laporan keuangan daerah tidak menandatangani berita acara audit."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian auditor internal yang bersertifikasi tidak menandatangani berita acara audit."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gunakan silogisme hipotetis: (P → Q) dan (Q → R) menghasilkan (P → R). Jadi seluruh auditor internal yang bersertifikasi pasti menandatangani berita acara audit."
+        }
+      ],
+      "key_concept": "Silogisme hipotetis (transitivitas)",
+      "tip": "Jangan membalik arah panah implikasi (R → P tidak sah)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-102",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Jika suatu pihak adalah berkas pensiun yang terverifikasi BKN, maka ia masuk daftar pencairan tunjangan.\nPremis 2: Raka tidak masuk daftar pencairan tunjangan.\n\nSimpulan yang valid adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian berkas pensiun yang terverifikasi BKN tidak masuk daftar pencairan tunjangan."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka adalah berkas pensiun yang terverifikasi BKN."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka pasti dibayarkan otomatis setiap awal bulan."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka bukan berkas pensiun yang terverifikasi BKN."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak dapat disimpulkan apakah Raka berkas pensiun yang terverifikasi BKN."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gunakan modus tollens: (P → Q) dan (¬Q) menghasilkan (¬P). Karena Raka tidak memenuhi akibatnya, ia pasti bukan sebabnya."
+        }
+      ],
+      "key_concept": "Modus tollens (negasi akibat)",
+      "tip": "Jika P maka Q; tidak Q → pasti tidak P."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-103",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Semua penyuluh pertanian yang aktif di lapangan mendampingi kelompok tani binaan.\nPremis 2: Sebagian warga binaan di kecamatan itu adalah penyuluh pertanian yang aktif di lapangan.\n\nSimpulan yang paling tepat adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian penyuluh pertanian yang aktif di lapangan tidak mendampingi kelompok tani binaan."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada warga binaan yang mendampingi kelompok tani binaan."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua pihak yang mendampingi kelompok tani binaan adalah warga binaan."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian warga binaan di kecamatan itu mendampingi kelompok tani binaan."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua warga binaan di kecamatan itu mendampingi kelompok tani binaan."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Jika sebagian X berada di dalam himpunan A dan seluruh A berada di dalam B, maka sebagian X pasti termasuk dalam B."
+        }
+      ],
+      "key_concept": "Silogisme kategorik (Semua + Sebagian)",
+      "tip": "Jika salah satu premis berkata 'sebagian', simpulan juga harus 'sebagian'."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-104",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pernyataan yang **setara secara logika** dengan kalimat *'Jika suatu pihak adalah pengemudi angkutan umum yang lulus uji kir, maka ia memperoleh stiker laik jalan'* adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada pihak yang memperoleh stiker laik jalan."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak bukan pengemudi angkutan umum yang lulus uji kir, maka ia tidak memperoleh stiker laik jalan."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Suatu pihak adalah pengemudi angkutan umum yang lulus uji kir dan tidak memperoleh stiker laik jalan."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak tidak memperoleh stiker laik jalan, maka ia bukan pengemudi angkutan umum yang lulus uji kir."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak memperoleh stiker laik jalan, maka ia adalah pengemudi angkutan umum yang lulus uji kir."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Ekuivalensi implikasi (P → Q) adalah kontraposisinya (¬Q → ¬P). Membalik (Q → P) atau menegasikan langsung (¬P → ¬Q) tidak ekuivalen."
+        }
+      ],
+      "key_concept": "Kontraposisi implikasi",
+      "tip": "Rumus setara: balik posisi lalu negasikan keduanya (P → Q ≡ ¬Q → ¬P)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-105",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Semua dosen yang menerbitkan jurnal bereputasi memenuhi angka kredit tahunan.\nPremis 2: Semua pihak yang memenuhi angka kredit tahunan juga berhak mengajukan kenaikan jabatan.\n\nSimpulan yang sah berdasarkan kedua premis tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada dosen yang menerbitkan jurnal bereputasi yang berhak mengajukan kenaikan jabatan."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian dosen yang menerbitkan jurnal bereputasi tidak berhak mengajukan kenaikan jabatan."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua pihak yang berhak mengajukan kenaikan jabatan pasti dosen yang menerbitkan jurnal bereputasi."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua dosen yang menerbitkan jurnal bereputasi juga berhak mengajukan kenaikan jabatan."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian pihak yang memenuhi angka kredit tahunan tidak berhak mengajukan kenaikan jabatan."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gunakan silogisme hipotetis: (P → Q) dan (Q → R) menghasilkan (P → R). Jadi seluruh dosen yang menerbitkan jurnal bereputasi pasti berhak mengajukan kenaikan jabatan."
+        }
+      ],
+      "key_concept": "Silogisme hipotetis (transitivitas)",
+      "tip": "Jangan membalik arah panah implikasi (R → P tidak sah)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-106",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Jika suatu pihak adalah apoteker yang memiliki izin praktik, maka ia melayani resep obat keras.\nPremis 2: Raka tidak melayani resep obat keras.\n\nSimpulan yang valid adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka adalah apoteker yang memiliki izin praktik."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian apoteker yang memiliki izin praktik tidak melayani resep obat keras."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak dapat disimpulkan apakah Raka apoteker yang memiliki izin praktik."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka pasti wajib mencatat arus keluar masuk obat."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka bukan apoteker yang memiliki izin praktik."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gunakan modus tollens: (P → Q) dan (¬Q) menghasilkan (¬P). Karena Raka tidak memenuhi akibatnya, ia pasti bukan sebabnya."
+        }
+      ],
+      "key_concept": "Modus tollens (negasi akibat)",
+      "tip": "Jika P maka Q; tidak Q → pasti tidak P."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-107",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Semua puskesmas yang terakreditasi paripurna menerapkan standar keselamatan pasien.\nPremis 2: Sebagian warga binaan di kecamatan itu adalah puskesmas yang terakreditasi paripurna.\n\nSimpulan yang paling tepat adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian puskesmas yang terakreditasi paripurna tidak menerapkan standar keselamatan pasien."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua pihak yang menerapkan standar keselamatan pasien adalah warga binaan."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada warga binaan yang menerapkan standar keselamatan pasien."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian warga binaan di kecamatan itu menerapkan standar keselamatan pasien."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua warga binaan di kecamatan itu menerapkan standar keselamatan pasien."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Jika sebagian X berada di dalam himpunan A dan seluruh A berada di dalam B, maka sebagian X pasti termasuk dalam B."
+        }
+      ],
+      "key_concept": "Silogisme kategorik (Semua + Sebagian)",
+      "tip": "Jika salah satu premis berkata 'sebagian', simpulan juga harus 'sebagian'."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-108",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pernyataan yang **setara secara logika** dengan kalimat *'Jika suatu pihak adalah kandidat yang melampaui nilai ambang batas, maka ia melaju ke tahap seleksi kompetensi bidang'* adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak bukan kandidat yang melampaui nilai ambang batas, maka ia tidak melaju ke tahap seleksi kompetensi bidang."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Suatu pihak adalah kandidat yang melampaui nilai ambang batas dan tidak melaju ke tahap seleksi kompetensi bidang."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak melaju ke tahap seleksi kompetensi bidang, maka ia adalah kandidat yang melampaui nilai ambang batas."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak tidak melaju ke tahap seleksi kompetensi bidang, maka ia bukan kandidat yang melampaui nilai ambang batas."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada pihak yang melaju ke tahap seleksi kompetensi bidang."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Ekuivalensi implikasi (P → Q) adalah kontraposisinya (¬Q → ¬P). Membalik (Q → P) atau menegasikan langsung (¬P → ¬Q) tidak ekuivalen."
+        }
+      ],
+      "key_concept": "Kontraposisi implikasi",
+      "tip": "Rumus setara: balik posisi lalu negasikan keduanya (P → Q ≡ ¬Q → ¬P)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-109",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Semua penjual daring yang menjaga mutu barang mendapat ulasan positif pelanggan.\nPremis 2: Semua pihak yang mendapat ulasan positif pelanggan juga meningkat kepercayaan pembelinya.\n\nSimpulan yang sah berdasarkan kedua premis tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian penjual daring yang menjaga mutu barang tidak meningkat kepercayaan pembelinya."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian pihak yang mendapat ulasan positif pelanggan tidak meningkat kepercayaan pembelinya."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada penjual daring yang menjaga mutu barang yang meningkat kepercayaan pembelinya."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua penjual daring yang menjaga mutu barang juga meningkat kepercayaan pembelinya."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua pihak yang meningkat kepercayaan pembelinya pasti penjual daring yang menjaga mutu barang."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gunakan silogisme hipotetis: (P → Q) dan (Q → R) menghasilkan (P → R). Jadi seluruh penjual daring yang menjaga mutu barang pasti meningkat kepercayaan pembelinya."
+        }
+      ],
+      "key_concept": "Silogisme hipotetis (transitivitas)",
+      "tip": "Jangan membalik arah panah implikasi (R → P tidak sah)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-110",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Jika suatu pihak adalah jembatan penghubung yang lulus uji beban, maka ia dibuka untuk kendaraan logistik.\nPremis 2: Raka tidak dibuka untuk kendaraan logistik.\n\nSimpulan yang valid adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka pasti dipantau sensor getaran secara berkala."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka adalah jembatan penghubung yang lulus uji beban."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka bukan jembatan penghubung yang lulus uji beban."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian jembatan penghubung yang lulus uji beban tidak dibuka untuk kendaraan logistik."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak dapat disimpulkan apakah Raka jembatan penghubung yang lulus uji beban."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gunakan modus tollens: (P → Q) dan (¬Q) menghasilkan (¬P). Karena Raka tidak memenuhi akibatnya, ia pasti bukan sebabnya."
+        }
+      ],
+      "key_concept": "Modus tollens (negasi akibat)",
+      "tip": "Jika P maka Q; tidak Q → pasti tidak P."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-111",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Semua pegawai yang menyelesaikan pelatihan keamanan siber mengaktifkan autentikasi ganda.\nPremis 2: Sebagian warga binaan di kecamatan itu adalah pegawai yang menyelesaikan pelatihan keamanan siber.\n\nSimpulan yang paling tepat adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua pihak yang mengaktifkan autentikasi ganda adalah warga binaan."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua warga binaan di kecamatan itu mengaktifkan autentikasi ganda."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian warga binaan di kecamatan itu mengaktifkan autentikasi ganda."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada warga binaan yang mengaktifkan autentikasi ganda."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian pegawai yang menyelesaikan pelatihan keamanan siber tidak mengaktifkan autentikasi ganda."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Jika sebagian X berada di dalam himpunan A dan seluruh A berada di dalam B, maka sebagian X pasti termasuk dalam B."
+        }
+      ],
+      "key_concept": "Silogisme kategorik (Semua + Sebagian)",
+      "tip": "Jika salah satu premis berkata 'sebagian', simpulan juga harus 'sebagian'."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-112",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pernyataan yang **setara secara logika** dengan kalimat *'Jika suatu pihak adalah unit pelayanan yang membuka kanal aduan resmi, maka ia menindaklanjuti laporan maksimal tiga hari'* adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak bukan unit pelayanan yang membuka kanal aduan resmi, maka ia tidak menindaklanjuti laporan maksimal tiga hari."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada pihak yang menindaklanjuti laporan maksimal tiga hari."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak menindaklanjuti laporan maksimal tiga hari, maka ia adalah unit pelayanan yang membuka kanal aduan resmi."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Suatu pihak adalah unit pelayanan yang membuka kanal aduan resmi dan tidak menindaklanjuti laporan maksimal tiga hari."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak tidak menindaklanjuti laporan maksimal tiga hari, maka ia bukan unit pelayanan yang membuka kanal aduan resmi."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Ekuivalensi implikasi (P → Q) adalah kontraposisinya (¬Q → ¬P). Membalik (Q → P) atau menegasikan langsung (¬P → ¬Q) tidak ekuivalen."
+        }
+      ],
+      "key_concept": "Kontraposisi implikasi",
+      "tip": "Rumus setara: balik posisi lalu negasikan keduanya (P → Q ≡ ¬Q → ¬P)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-113",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Semua peneliti yang lulus kaji etik mengambil data lapangan dengan persetujuan responden.\nPremis 2: Semua pihak yang mengambil data lapangan dengan persetujuan responden juga menjaga kerahasiaan identitas subjek.\n\nSimpulan yang sah berdasarkan kedua premis tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian peneliti yang lulus kaji etik tidak menjaga kerahasiaan identitas subjek."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua peneliti yang lulus kaji etik juga menjaga kerahasiaan identitas subjek."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada peneliti yang lulus kaji etik yang menjaga kerahasiaan identitas subjek."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua pihak yang menjaga kerahasiaan identitas subjek pasti peneliti yang lulus kaji etik."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian pihak yang mengambil data lapangan dengan persetujuan responden tidak menjaga kerahasiaan identitas subjek."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gunakan silogisme hipotetis: (P → Q) dan (Q → R) menghasilkan (P → R). Jadi seluruh peneliti yang lulus kaji etik pasti menjaga kerahasiaan identitas subjek."
+        }
+      ],
+      "key_concept": "Silogisme hipotetis (transitivitas)",
+      "tip": "Jangan membalik arah panah implikasi (R → P tidak sah)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-114",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Jika suatu pihak adalah perusahaan yang mematuhi baku mutu limbah, maka ia memperoleh izin lingkungan aktif.\nPremis 2: Raka tidak memperoleh izin lingkungan aktif.\n\nSimpulan yang valid adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka pasti terbebas dari sanksi penutupan operasional."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka adalah perusahaan yang mematuhi baku mutu limbah."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka bukan perusahaan yang mematuhi baku mutu limbah."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian perusahaan yang mematuhi baku mutu limbah tidak memperoleh izin lingkungan aktif."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak dapat disimpulkan apakah Raka perusahaan yang mematuhi baku mutu limbah."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gunakan modus tollens: (P → Q) dan (¬Q) menghasilkan (¬P). Karena Raka tidak memenuhi akibatnya, ia pasti bukan sebabnya."
+        }
+      ],
+      "key_concept": "Modus tollens (negasi akibat)",
+      "tip": "Jika P maka Q; tidak Q → pasti tidak P."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-115",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Semua relawan bencana yang mengikuti simulasi evakuasi ditempatkan di posko lini depan.\nPremis 2: Sebagian warga binaan di kecamatan itu adalah relawan bencana yang mengikuti simulasi evakuasi.\n\nSimpulan yang paling tepat adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua pihak yang ditempatkan di posko lini depan adalah warga binaan."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua warga binaan di kecamatan itu ditempatkan di posko lini depan."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada warga binaan yang ditempatkan di posko lini depan."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian relawan bencana yang mengikuti simulasi evakuasi tidak ditempatkan di posko lini depan."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian warga binaan di kecamatan itu ditempatkan di posko lini depan."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Jika sebagian X berada di dalam himpunan A dan seluruh A berada di dalam B, maka sebagian X pasti termasuk dalam B."
+        }
+      ],
+      "key_concept": "Silogisme kategorik (Semua + Sebagian)",
+      "tip": "Jika salah satu premis berkata 'sebagian', simpulan juga harus 'sebagian'."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-116",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pernyataan yang **setara secara logika** dengan kalimat *'Jika suatu pihak adalah perpustakaan sekolah yang terdigitalisasi, maka ia memudahkan pencarian katalog buku'* adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak memudahkan pencarian katalog buku, maka ia adalah perpustakaan sekolah yang terdigitalisasi."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak tidak memudahkan pencarian katalog buku, maka ia bukan perpustakaan sekolah yang terdigitalisasi."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak bukan perpustakaan sekolah yang terdigitalisasi, maka ia tidak memudahkan pencarian katalog buku."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Suatu pihak adalah perpustakaan sekolah yang terdigitalisasi dan tidak memudahkan pencarian katalog buku."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada pihak yang memudahkan pencarian katalog buku."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Ekuivalensi implikasi (P → Q) adalah kontraposisinya (¬Q → ¬P). Membalik (Q → P) atau menegasikan langsung (¬P → ¬Q) tidak ekuivalen."
+        }
+      ],
+      "key_concept": "Kontraposisi implikasi",
+      "tip": "Rumus setara: balik posisi lalu negasikan keduanya (P → Q ≡ ¬Q → ¬P)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-117",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Semua koperasi desa yang diaudit tiap tahun menyajikan sisa hasil usaha secara transparan.\nPremis 2: Semua pihak yang menyajikan sisa hasil usaha secara transparan juga dipercaya sebagai mitra penyalur pupuk.\n\nSimpulan yang sah berdasarkan kedua premis tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua pihak yang dipercaya sebagai mitra penyalur pupuk pasti koperasi desa yang diaudit tiap tahun."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian pihak yang menyajikan sisa hasil usaha secara transparan tidak dipercaya sebagai mitra penyalur pupuk."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada koperasi desa yang diaudit tiap tahun yang dipercaya sebagai mitra penyalur pupuk."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua koperasi desa yang diaudit tiap tahun juga dipercaya sebagai mitra penyalur pupuk."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian koperasi desa yang diaudit tiap tahun tidak dipercaya sebagai mitra penyalur pupuk."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gunakan silogisme hipotetis: (P → Q) dan (Q → R) menghasilkan (P → R). Jadi seluruh koperasi desa yang diaudit tiap tahun pasti dipercaya sebagai mitra penyalur pupuk."
+        }
+      ],
+      "key_concept": "Silogisme hipotetis (transitivitas)",
+      "tip": "Jangan membalik arah panah implikasi (R → P tidak sah)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-118",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Jika suatu pihak adalah arsitek yang mengacu standar tahan gempa, maka ia mendesain struktur bangunan bertingkat aman.\nPremis 2: Raka tidak mendesain struktur bangunan bertingkat aman.\n\nSimpulan yang valid adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka adalah arsitek yang mengacu standar tahan gempa."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak dapat disimpulkan apakah Raka arsitek yang mengacu standar tahan gempa."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian arsitek yang mengacu standar tahan gempa tidak mendesain struktur bangunan bertingkat aman."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka bukan arsitek yang mengacu standar tahan gempa."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Raka pasti memperoleh persetujuan bangunan gedung."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Gunakan modus tollens: (P → Q) dan (¬Q) menghasilkan (¬P). Karena Raka tidak memenuhi akibatnya, ia pasti bukan sebabnya."
+        }
+      ],
+      "key_concept": "Modus tollens (negasi akibat)",
+      "tip": "Jika P maka Q; tidak Q → pasti tidak P."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-119",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Premis 1: Semua wisatawan yang mematuhi panduan konservasi menjaga kelestarian terumbu karang.\nPremis 2: Sebagian warga binaan di kecamatan itu adalah wisatawan yang mematuhi panduan konservasi.\n\nSimpulan yang paling tepat adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada warga binaan yang menjaga kelestarian terumbu karang."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua warga binaan di kecamatan itu menjaga kelestarian terumbu karang."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian warga binaan di kecamatan itu menjaga kelestarian terumbu karang."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua pihak yang menjaga kelestarian terumbu karang adalah warga binaan."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sebagian wisatawan yang mematuhi panduan konservasi tidak menjaga kelestarian terumbu karang."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Jika sebagian X berada di dalam himpunan A dan seluruh A berada di dalam B, maka sebagian X pasti termasuk dalam B."
+        }
+      ],
+      "key_concept": "Silogisme kategorik (Semua + Sebagian)",
+      "tip": "Jika salah satu premis berkata 'sebagian', simpulan juga harus 'sebagian'."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-SL-120",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Silogisme",
+    "indicator": "Menarik simpulan logis valid dari premis formal",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pernyataan yang **setara secara logika** dengan kalimat *'Jika suatu pihak adalah pejabat pengadaan yang mengikuti e-katalog, maka ia memilih penyedia secara terbuka'* adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak bukan pejabat pengadaan yang mengikuti e-katalog, maka ia tidak memilih penyedia secara terbuka."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak memilih penyedia secara terbuka, maka ia adalah pejabat pengadaan yang mengikuti e-katalog."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jika suatu pihak tidak memilih penyedia secara terbuka, maka ia bukan pejabat pengadaan yang mengikuti e-katalog."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Suatu pihak adalah pejabat pengadaan yang mengikuti e-katalog dan tidak memilih penyedia secara terbuka."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ada pihak yang memilih penyedia secara terbuka."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Ekuivalensi implikasi (P → Q) adalah kontraposisinya (¬Q → ¬P). Membalik (Q → P) atau menegasikan langsung (¬P → ¬Q) tidak ekuivalen."
+        }
+      ],
+      "key_concept": "Kontraposisi implikasi",
+      "tip": "Rumus setara: balik posisi lalu negasikan keduanya (P → Q ≡ ¬Q → ¬P)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-076",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di empat sekolah yang menerapkan literasi pagi 15 menit, rata-rata skor membaca siswa meningkat dalam satu semester dibandingkan semester sebelumnya.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sekolah tanpa literasi pagi pasti mengalami penurunan nilai membaca."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua guru bahasa di empat sekolah tersebut memiliki metode mengajar identik."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Literasi pagi adalah satu-satunya penentu nilai membaca seluruh siswa nasional."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kegiatan literasi pagi kemungkinan turut berkontribusi terhadap peningkatan skor membaca siswa."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menambah durasi menjadi 2 jam setiap pagi pasti menggandakan skor membaca."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-077",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima unit layanan yang menyediakan nomor WhatsApp pengaduan resmi mencatat penurunan komentar keluhan di media sosial terbuka selama tiga bulan.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Media sosial tidak lagi digunakan masyarakat setelah nomor pengaduan aktif."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kanal pengaduan resmi yang responsif berpotensi mengurangi keluhan publik di media sosial terbuka."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Setiap warga lebih menyukai pesan teks dibandingkan datang ke loket."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Unit yang tidak memakai WhatsApp pasti memiliki kualitas layanan buruk."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Seluruh masalah layanan di lima unit tersebut telah selesai 100%."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-078",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Hasil uji coba pada tujuh tim kerja menunjukkan tim yang membatasi rapat rutin maksimal 30 menit menyelesaikan agenda tepat waktu lebih sering daripada tim tanpa batas waktu.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rapat lebih dari 30 menit tidak pernah menghasilkan keputusan berguna."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pembatasan durasi rapat cenderung mendukung penyelesaian agenda lebih tepat waktu."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kualitas keputusan tim tanpa batas waktu selalu lebih rendah."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Batas 30 menit otomatis menggandakan produktivitas tahunan pegawai."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua instansi wajib membubarkan rapat rutin mingguan."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-079",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari delapan koperasi tani yang menggunakan pembukuan digital sederhana, tujuh koperasi berhasil menutup laporan tahunan lebih awal dari jadwal.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua laporan yang selesai lebih awal pasti bebas dari kesalahan hitung."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penggunaan pembukuan digital sederhana berpotensi mempercepat penyusunan laporan tahunan koperasi."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pembukuan manual harus dilarang oleh undang-undang bagi seluruh koperasi."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tujuh koperasi tersebut tidak akan pernah mengalami kendala keuangan lagi."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Satu koperasi yang terlambat pasti tidak memahami teknologi sama sekali."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-080",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Enam kantin sekolah yang mengganti kemasan plastik sekali pakai dengan wadah guna ulang melaporkan penurunan volume sampah plastik harian secara nyata.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Siswa pasti tidak membawa kemasan plastik apa pun dari luar sekolah."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kantin yang masih memakai plastik pasti tidak peduli kesehatan siswa."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penggunaan wadah guna ulang mengindikasikan efektivitas untuk menekan sampah plastik harian di kantin."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Volume sampah organik di keenam kantin otomatis turun menjadi nol."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Seluruh masalah sampah kota selesai jika enam kantin memakai wadah guna ulang."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-081",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama dua musim kemarau, desa yang menanam pohon peneduh di sekitar mata air melaporkan debit air yang lebih stabil dibandingkan desa sekitarnya tanpa penghijauan.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Satu batang pohon peneduh selalu menggandakan debit mata air."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penanaman pohon sepenuhnya menghilangkan risiko kekeringan selamanya."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Desa tanpa penghijauan tidak mungkin memiliki sumber air bersih."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghijauan sekitar mata air kemungkinan membantu menjaga kestabilan debit air saat kemarau."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Curah hujan di kedua desa pasti berbeda secara ekstrem."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-082",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tiga rumah sakit daerah yang memasang layar jadwal antrean dokter secara waktu nyata mencatat berkurangnya penumpukan pasien di depan ruang periksa.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Jumlah dokter di ketiga rumah sakit pasti meningkat dua kali lipat."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Transparansi informasi jadwal antrean cenderung membantu mengurai penumpukan pasien."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penyakit menular di ruang tunggu pasti hilang sepenuhnya."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Seluruh pasien tidak lagi perlu mendaftar di loket pendaftaran."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pasien di semua rumah sakit lain tidak pernah tepat waktu."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-083",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari sembilan cabang bank daerah yang memperluas layanan tarik tunai nontunai (QRIS), tujuh cabang mencatat penurunan antrean mesin ATM pada jam pulang kerja.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Perluasan kanal pembayaran nontunai berpotensi mengurangi kepadatan antrean ATM di jam sibuk."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dua cabang lainnya mengalami gangguan sistem permanen."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Seluruh nasabah pasti tidak lagi menyimpan uang tunai."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mesin ATM akan dihapus total dari seluruh Indonesia tahun depan."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Uang tunai tidak lagi sah sebagai alat pembayaran."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-084",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Empat dinas yang rutin menyelenggarakan sesi berbagi pengetahuan antarpegawai dua minggu sekali mencatat percepatan adaptasi staf baru terhadap aplikasi internal.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sesi berbagi setiap hari pasti membuat adaptasi selesai dalam satu jam."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Forum berbagi pengetahuan rutin kemungkinan mempercepat adaptasi pegawai baru."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pegawai baru tidak lagi memerlukan buku panduan tertulis."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua pegawai senior otomatis memiliki kemampuan mengajar terbaik."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pelatihan resmi diklat sama sekali tidak bermanfaat."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-085",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Selama kuartal pertama, lima pasar rakyat yang menata jalur pemisahan sampah organik dan anorganik mencatat kenaikan penjualan kompos oleh pengelola setempat.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Harga sayur di kelima pasar otomatis turun drastis."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pemilahan sampah di sumber berpotensi menciptakan nilai tambah ekonomi melalui pengolahan kompos."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua pedagang pasar kini memperoleh penghasilan utama dari kompos."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pasar tanpa pemilahan sampah pasti merugi sepanjang tahun."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Seluruh sampah pasar telah habis terolah tanpa sisa."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-086",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam pengamatan empat minggu, peserta ujian yang rutin beristirahat cukup malam sebelumnya membuat lebih sedikit kesalahan ketelitian dibanding peserta yang begadang.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Setiap peserta yang begadang selalu gagal melewati ambang batas."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Satu jam tidur tambahan otomatis menaikkan skor sebesar 10 poin."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Istirahat yang cukup sebelum ujian cenderung membantu menjaga ketelitian peserta."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Durasi belajar tidak mempunyai hubungan apa pun dengan hasil ujian."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Peserta yang tidur cukup pasti meraih nilai sempurna tanpa belajar."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-087",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Enam kelurahan yang membagikan kalender jadwal layanan keliling dalam bentuk poster di balai warga mencatat peningkatan kehadiran warga pada layanan adminduk.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Publikasi jadwal yang mudah diakses kemungkinan meningkatkan partisipasi warga pada layanan keliling."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Seluruh warga enam kelurahan telah menyelesaikan dokumen kependudukan."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Warga tidak pernah membaca pengumuman melalui telepon genggam."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Poster di balai warga adalah satu-satunya media informasi efektif di kota."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Layanan di kantor kelurahan tidak lagi diperlukan sama sekali."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-088",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari lima bengkel kendaraan yang memakai daftar periksa digital, empat bengkel mencatat turunnya keluhan pelanggan soal komponen yang terlewat diperiksa.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penggunaan daftar periksa digital berpotensi menekan risiko kelalaian pemeriksaan teknis."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Daftar periksa menjamin kendaraan tidak akan pernah mogok di jalan."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Satu bengkel lainnya tidak memahami standar keselamatan jalan."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Biaya servis otomatis turun setengahnya setelah memakai daftar periksa."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mekanik berpengalaman tidak boleh lagi memakai pengalaman pribadinya."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-089",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tiga balai latihan kerja yang menambahkan sesi simulasi wawancara langsung mencatat lebih banyak lulusan diterima bekerja dalam tiga bulan pertama.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Latihan simulasi wawancara cenderung mendukung kesiapan lulusan memasuki dunia kerja."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Perusahaan hanya menilai calon pegawai dari penampilan saat wawancara."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kompetensi teknis peserta tidak memengaruhi peluang diterima kerja."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Balai latihan tanpa simulasi tidak mampu meluluskan peserta."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Seluruh lulusan balai latihan pasti langsung diangkat menjadi pegawai tetap."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-IN-090",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Induktif",
+    "indicator": "Menarik simpulan induktif proporsional dari fakta pengamatan",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tujuh unit arsip yang menerapkan penamaan berkas seragam melaporkan waktu pencarian dokumen digital yang lebih singkat dibanding periode sebelum penyeragaman.\n\nSimpulan induktif yang paling tepat berdasarkan pengamatan tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penamaan seragam menghapus risiko kehilangan data akibat kerusakan peladen."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dokumen lama yang tidak seragam tidak memiliki nilai hukum apa pun."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Standardisasi penamaan berkas berpotensi mempercepat temu kembali dokumen digital."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Semua unit kerja tidak memerlukan sistem pencadangan data lagi."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kecepatan internet tidak berpengaruh terhadap pencarian dokumen."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Simpulan induktif yang sah bersifat hati-hati dan proporsional terhadap ukuran sampel (memakai kata *kemungkinan, berpotensi, cenderung*). Keempat pengecoh melakukan generalisasi mutlak atau menambah klaim di luar teks."
+        }
+      ],
+      "key_concept": "Penalaran induktif (anti-overgeneralisasi)",
+      "tip": "Tolak opsi yang memakai kata mutlak (*pasti, semua, selalu, satu-satunya*)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-101",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menentukan urutan unik berdasarkan kendala posisi majemuk",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima peserta (Andi, Bima, Citra, Dina, Eka) mengantre presentasi dengan aturan:\n1. Dina tampil lebih dahulu daripada Andi.\n2. Andi tampil lebih dahulu daripada Bima.\n3. Citra tampil tepat setelah Bima.\n4. Eka tampil paling akhir.\n\nSiapakah yang tampil pada urutan **ke-2**?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Eka"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dina"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Citra"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Andi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bima"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan tunggal yang memenuhi seluruh syarat (diverifikasi semua 120 permutasi): Dina → Andi → Bima → Citra → Eka. Jadi urutan ke-2 adalah **Andi**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (pemeringkatan linear)",
+      "tip": "Kunci dulu syarat posisi pasti (ujung/terakhir), lalu gabungkan rantai 'tepat setelah'."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-102",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menentukan urutan unik berdasarkan kendala posisi majemuk",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima pegawai (Fajar, Gita, Hadi, Indah, Joko) disusun berdasarkan **skor tertinggi ke terendah** dengan ketentuan:\n1. Gita menempati posisi pertama.\n2. Hadi menempati posisi terakhir.\n3. Indah berada tepat sebelum Joko.\n4. Joko berada sebelum Fajar.\n\nUrutan lengkap yang memenuhi seluruh ketentuan adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Gita – Indah – Fajar – Joko – Hadi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Gita – Fajar – Indah – Joko – Hadi"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Gita – Indah – Joko – Fajar – Hadi"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Gita – Joko – Indah – Fajar – Hadi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Joko – Gita – Indah – Fajar – Hadi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari posisi ujung: Gita (1) dan Hadi (5). Sisa tiga posisi (2–4) harus memuat blok berurutan (Indah–Joko) sebelum Fajar, sehingga satu-satunya susunan valid adalah **Gita – Indah – Joko – Fajar – Hadi**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (blok berurutan)",
+      "tip": "Eliminasi opsi yang melanggar posisi ujung dan pasangan berdekatan terlebih dahulu."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-103",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menentukan urutan unik berdasarkan kendala posisi majemuk",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima peserta (Kiki, Lina, Mira, Nando, Oki) mengantre presentasi dengan aturan:\n1. Nando tampil lebih dahulu daripada Kiki.\n2. Kiki tampil lebih dahulu daripada Lina.\n3. Mira tampil tepat setelah Lina.\n4. Oki tampil paling akhir.\n\nSiapakah yang tampil pada urutan **ke-4**?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Lina"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kiki"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Nando"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mira"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Oki"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan tunggal yang memenuhi seluruh syarat (diverifikasi semua 120 permutasi): Nando → Kiki → Lina → Mira → Oki. Jadi urutan ke-4 adalah **Mira**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (pemeringkatan linear)",
+      "tip": "Kunci dulu syarat posisi pasti (ujung/terakhir), lalu gabungkan rantai 'tepat setelah'."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-104",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menentukan urutan unik berdasarkan kendala posisi majemuk",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima pegawai (Putri, Qori, Rama, Sinta, Tono) disusun berdasarkan **urutan selesai tercepat ke terlambat** dengan ketentuan:\n1. Qori menempati posisi pertama.\n2. Rama menempati posisi terakhir.\n3. Sinta berada tepat sebelum Tono.\n4. Tono berada sebelum Putri.\n\nUrutan lengkap yang memenuhi seluruh ketentuan adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Qori – Sinta – Tono – Putri – Rama"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Qori – Tono – Sinta – Putri – Rama"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Qori – Sinta – Putri – Tono – Rama"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tono – Qori – Sinta – Putri – Rama"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Qori – Putri – Sinta – Tono – Rama"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari posisi ujung: Qori (1) dan Rama (5). Sisa tiga posisi (2–4) harus memuat blok berurutan (Sinta–Tono) sebelum Putri, sehingga satu-satunya susunan valid adalah **Qori – Sinta – Tono – Putri – Rama**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (blok berurutan)",
+      "tip": "Eliminasi opsi yang melanggar posisi ujung dan pasangan berdekatan terlebih dahulu."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-105",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menentukan urutan unik berdasarkan kendala posisi majemuk",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima peserta (Umar, Vina, Wulan, Yoga, Zahra) mengantre presentasi dengan aturan:\n1. Yoga tampil lebih dahulu daripada Umar.\n2. Umar tampil lebih dahulu daripada Vina.\n3. Wulan tampil tepat setelah Vina.\n4. Zahra tampil paling akhir.\n\nSiapakah yang tampil pada urutan **ke-3**?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Wulan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Vina"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Zahra"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Umar"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Yoga"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan tunggal yang memenuhi seluruh syarat (diverifikasi semua 120 permutasi): Yoga → Umar → Vina → Wulan → Zahra. Jadi urutan ke-3 adalah **Vina**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (pemeringkatan linear)",
+      "tip": "Kunci dulu syarat posisi pasti (ujung/terakhir), lalu gabungkan rantai 'tepat setelah'."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-106",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menentukan urutan unik berdasarkan kendala posisi majemuk",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima pegawai (Andi, Bima, Citra, Dina, Eka) disusun berdasarkan **posisi kursi kiri ke kanan** dengan ketentuan:\n1. Bima menempati posisi pertama.\n2. Citra menempati posisi terakhir.\n3. Dina berada tepat sebelum Eka.\n4. Eka berada sebelum Andi.\n\nUrutan lengkap yang memenuhi seluruh ketentuan adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bima – Eka – Dina – Andi – Citra"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bima – Andi – Dina – Eka – Citra"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bima – Dina – Andi – Eka – Citra"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bima – Dina – Eka – Andi – Citra"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Eka – Bima – Dina – Andi – Citra"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari posisi ujung: Bima (1) dan Citra (5). Sisa tiga posisi (2–4) harus memuat blok berurutan (Dina–Eka) sebelum Andi, sehingga satu-satunya susunan valid adalah **Bima – Dina – Eka – Andi – Citra**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (blok berurutan)",
+      "tip": "Eliminasi opsi yang melanggar posisi ujung dan pasangan berdekatan terlebih dahulu."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-107",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menentukan urutan unik berdasarkan kendala posisi majemuk",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima peserta (Fajar, Gita, Hadi, Indah, Joko) mengantre presentasi dengan aturan:\n1. Indah tampil lebih dahulu daripada Fajar.\n2. Fajar tampil lebih dahulu daripada Gita.\n3. Hadi tampil tepat setelah Gita.\n4. Joko tampil paling akhir.\n\nSiapakah yang tampil pada urutan **ke-2**?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Joko"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Indah"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hadi"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Gita"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Fajar"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan tunggal yang memenuhi seluruh syarat (diverifikasi semua 120 permutasi): Indah → Fajar → Gita → Hadi → Joko. Jadi urutan ke-2 adalah **Fajar**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (pemeringkatan linear)",
+      "tip": "Kunci dulu syarat posisi pasti (ujung/terakhir), lalu gabungkan rantai 'tepat setelah'."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-108",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menentukan urutan unik berdasarkan kendala posisi majemuk",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima pegawai (Kiki, Lina, Mira, Nando, Oki) disusun berdasarkan **jadwal wawancara Senin hingga Jumat** dengan ketentuan:\n1. Lina menempati posisi pertama.\n2. Mira menempati posisi terakhir.\n3. Nando berada tepat sebelum Oki.\n4. Oki berada sebelum Kiki.\n\nUrutan lengkap yang memenuhi seluruh ketentuan adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Lina – Nando – Oki – Kiki – Mira"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Lina – Oki – Nando – Kiki – Mira"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Lina – Kiki – Nando – Oki – Mira"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Oki – Lina – Nando – Kiki – Mira"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Lina – Nando – Kiki – Oki – Mira"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari posisi ujung: Lina (1) dan Mira (5). Sisa tiga posisi (2–4) harus memuat blok berurutan (Nando–Oki) sebelum Kiki, sehingga satu-satunya susunan valid adalah **Lina – Nando – Oki – Kiki – Mira**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (blok berurutan)",
+      "tip": "Eliminasi opsi yang melanggar posisi ujung dan pasangan berdekatan terlebih dahulu."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-109",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menentukan urutan unik berdasarkan kendala posisi majemuk",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima peserta (Putri, Qori, Rama, Sinta, Tono) mengantre presentasi dengan aturan:\n1. Sinta tampil lebih dahulu daripada Putri.\n2. Putri tampil lebih dahulu daripada Qori.\n3. Rama tampil tepat setelah Qori.\n4. Tono tampil paling akhir.\n\nSiapakah yang tampil pada urutan **ke-4**?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Qori"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Putri"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sinta"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tono"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rama"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan tunggal yang memenuhi seluruh syarat (diverifikasi semua 120 permutasi): Sinta → Putri → Qori → Rama → Tono. Jadi urutan ke-4 adalah **Rama**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (pemeringkatan linear)",
+      "tip": "Kunci dulu syarat posisi pasti (ujung/terakhir), lalu gabungkan rantai 'tepat setelah'."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-110",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menentukan urutan unik berdasarkan kendala posisi majemuk",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima pegawai (Umar, Vina, Wulan, Yoga, Zahra) disusun berdasarkan **urutan giliran piket harian** dengan ketentuan:\n1. Vina menempati posisi pertama.\n2. Wulan menempati posisi terakhir.\n3. Yoga berada tepat sebelum Zahra.\n4. Zahra berada sebelum Umar.\n\nUrutan lengkap yang memenuhi seluruh ketentuan adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Vina – Umar – Yoga – Zahra – Wulan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Vina – Yoga – Umar – Zahra – Wulan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Vina – Zahra – Yoga – Umar – Wulan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Zahra – Vina – Yoga – Umar – Wulan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Vina – Yoga – Zahra – Umar – Wulan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari posisi ujung: Vina (1) dan Wulan (5). Sisa tiga posisi (2–4) harus memuat blok berurutan (Yoga–Zahra) sebelum Umar, sehingga satu-satunya susunan valid adalah **Vina – Yoga – Zahra – Umar – Wulan**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (blok berurutan)",
+      "tip": "Eliminasi opsi yang melanggar posisi ujung dan pasangan berdekatan terlebih dahulu."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-111",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menyelesaikan pemilihan/penjadwalan dengan kendala logis",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari lima kandidat (Andi, Bima, Citra, Dina, Eka), akan dibentuk tim berisi **tepat 3 orang** dengan syarat:\n1. Eka wajib terpilih.\n2. Jika Andi terpilih, maka Bima juga harus terpilih.\n3. Citra dan Dina tidak boleh dipilih bersamaan.\n\nSusunan tim yang **memenuhi semua syarat** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Andi, Citra, Eka"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Andi, Citra, Dina"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Andi, Bima, Dina"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Andi, Bima, Eka"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Andi, Bima, Citra"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Uji tiap opsi terhadap ketiga syarat: hanya **Andi, Bima, Eka** yang menyertakan Eka, memenuhi implikasi Andi→Bima, dan tidak menggabungkan Citra dengan Dina."
+        }
+      ],
+      "key_concept": "Penalaran analitis (pemilihan kombinasi bersyarat)",
+      "tip": "Eliminasi opsi paling cepat lewat syarat mutlak (mis. wajib ada / tidak boleh bersama)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-112",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menyelesaikan pemilihan/penjadwalan dengan kendala logis",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima petugas (Fajar, Gita, Hadi, Indah, Joko) dijadwalkan piket **Senin hingga Jumat** (1 orang per hari):\n1. Hadi piket hari Senin.\n2. Fajar piket hari Rabu.\n3. Joko piket hari Jumat.\n4. Indah piket lebih dahulu daripada Gita.\n\nSiapakah yang bertugas piket pada hari **Selasa**?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Gita"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Indah"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Fajar"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Joko"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hadi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hari tetap: Senin=Hadi, Rabu=Fajar, Jumat=Joko. Tersisa Selasa dan Kamis untuk Indah dan Gita. Karena Indah sebelum Gita, maka Selasa=Indah dan Kamis=Gita. Jadi hari Selasa bertugas **Indah**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (penjadwalan tabel hari)",
+      "tip": "Tulis slot 1–5 kosong, isi jadwal tetap dahulu, lalu masukkan sisa kendala urutan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-113",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menyelesaikan pemilihan/penjadwalan dengan kendala logis",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari lima kandidat (Kiki, Lina, Mira, Nando, Oki), akan dibentuk tim berisi **tepat 3 orang** dengan syarat:\n1. Oki wajib terpilih.\n2. Jika Kiki terpilih, maka Lina juga harus terpilih.\n3. Mira dan Nando tidak boleh dipilih bersamaan.\n\nSusunan tim yang **memenuhi semua syarat** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kiki, Lina, Mira"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kiki, Mira, Nando"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kiki, Lina, Nando"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kiki, Mira, Oki"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kiki, Lina, Oki"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Uji tiap opsi terhadap ketiga syarat: hanya **Kiki, Lina, Oki** yang menyertakan Oki, memenuhi implikasi Kiki→Lina, dan tidak menggabungkan Mira dengan Nando."
+        }
+      ],
+      "key_concept": "Penalaran analitis (pemilihan kombinasi bersyarat)",
+      "tip": "Eliminasi opsi paling cepat lewat syarat mutlak (mis. wajib ada / tidak boleh bersama)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-114",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menyelesaikan pemilihan/penjadwalan dengan kendala logis",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima petugas (Putri, Qori, Rama, Sinta, Tono) dijadwalkan piket **Senin hingga Jumat** (1 orang per hari):\n1. Rama piket hari Senin.\n2. Putri piket hari Rabu.\n3. Tono piket hari Jumat.\n4. Sinta piket lebih dahulu daripada Qori.\n\nSiapakah yang bertugas piket pada hari **Kamis**?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tono"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Qori"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rama"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sinta"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Putri"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hari tetap: Senin=Rama, Rabu=Putri, Jumat=Tono. Tersisa Selasa dan Kamis untuk Sinta dan Qori. Karena Sinta sebelum Qori, maka Selasa=Sinta dan Kamis=Qori. Jadi hari Kamis bertugas **Qori**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (penjadwalan tabel hari)",
+      "tip": "Tulis slot 1–5 kosong, isi jadwal tetap dahulu, lalu masukkan sisa kendala urutan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-115",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menyelesaikan pemilihan/penjadwalan dengan kendala logis",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari lima kandidat (Umar, Vina, Wulan, Yoga, Zahra), akan dibentuk tim berisi **tepat 3 orang** dengan syarat:\n1. Zahra wajib terpilih.\n2. Jika Umar terpilih, maka Vina juga harus terpilih.\n3. Wulan dan Yoga tidak boleh dipilih bersamaan.\n\nSusunan tim yang **memenuhi semua syarat** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Umar, Wulan, Zahra"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Umar, Vina, Yoga"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Umar, Vina, Zahra"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Umar, Vina, Wulan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Umar, Wulan, Yoga"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Uji tiap opsi terhadap ketiga syarat: hanya **Umar, Vina, Zahra** yang menyertakan Zahra, memenuhi implikasi Umar→Vina, dan tidak menggabungkan Wulan dengan Yoga."
+        }
+      ],
+      "key_concept": "Penalaran analitis (pemilihan kombinasi bersyarat)",
+      "tip": "Eliminasi opsi paling cepat lewat syarat mutlak (mis. wajib ada / tidak boleh bersama)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-116",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menyelesaikan pemilihan/penjadwalan dengan kendala logis",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima petugas (Andi, Bima, Citra, Dina, Eka) dijadwalkan piket **Senin hingga Jumat** (1 orang per hari):\n1. Citra piket hari Senin.\n2. Andi piket hari Rabu.\n3. Eka piket hari Jumat.\n4. Dina piket lebih dahulu daripada Bima.\n\nSiapakah yang bertugas piket pada hari **Selasa**?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Eka"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Citra"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bima"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Andi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dina"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hari tetap: Senin=Citra, Rabu=Andi, Jumat=Eka. Tersisa Selasa dan Kamis untuk Dina dan Bima. Karena Dina sebelum Bima, maka Selasa=Dina dan Kamis=Bima. Jadi hari Selasa bertugas **Dina**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (penjadwalan tabel hari)",
+      "tip": "Tulis slot 1–5 kosong, isi jadwal tetap dahulu, lalu masukkan sisa kendala urutan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-117",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menyelesaikan pemilihan/penjadwalan dengan kendala logis",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari lima kandidat (Fajar, Gita, Hadi, Indah, Joko), akan dibentuk tim berisi **tepat 3 orang** dengan syarat:\n1. Joko wajib terpilih.\n2. Jika Fajar terpilih, maka Gita juga harus terpilih.\n3. Hadi dan Indah tidak boleh dipilih bersamaan.\n\nSusunan tim yang **memenuhi semua syarat** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Fajar, Gita, Joko"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Fajar, Hadi, Joko"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Fajar, Gita, Hadi"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Fajar, Gita, Indah"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Fajar, Hadi, Indah"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Uji tiap opsi terhadap ketiga syarat: hanya **Fajar, Gita, Joko** yang menyertakan Joko, memenuhi implikasi Fajar→Gita, dan tidak menggabungkan Hadi dengan Indah."
+        }
+      ],
+      "key_concept": "Penalaran analitis (pemilihan kombinasi bersyarat)",
+      "tip": "Eliminasi opsi paling cepat lewat syarat mutlak (mis. wajib ada / tidak boleh bersama)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-118",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menyelesaikan pemilihan/penjadwalan dengan kendala logis",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima petugas (Kiki, Lina, Mira, Nando, Oki) dijadwalkan piket **Senin hingga Jumat** (1 orang per hari):\n1. Mira piket hari Senin.\n2. Kiki piket hari Rabu.\n3. Oki piket hari Jumat.\n4. Nando piket lebih dahulu daripada Lina.\n\nSiapakah yang bertugas piket pada hari **Kamis**?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Nando"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Lina"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kiki"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mira"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Oki"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hari tetap: Senin=Mira, Rabu=Kiki, Jumat=Oki. Tersisa Selasa dan Kamis untuk Nando dan Lina. Karena Nando sebelum Lina, maka Selasa=Nando dan Kamis=Lina. Jadi hari Kamis bertugas **Lina**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (penjadwalan tabel hari)",
+      "tip": "Tulis slot 1–5 kosong, isi jadwal tetap dahulu, lalu masukkan sisa kendala urutan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-119",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menyelesaikan pemilihan/penjadwalan dengan kendala logis",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari lima kandidat (Putri, Qori, Rama, Sinta, Tono), akan dibentuk tim berisi **tepat 3 orang** dengan syarat:\n1. Tono wajib terpilih.\n2. Jika Putri terpilih, maka Qori juga harus terpilih.\n3. Rama dan Sinta tidak boleh dipilih bersamaan.\n\nSusunan tim yang **memenuhi semua syarat** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Putri, Rama, Tono"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Putri, Qori, Tono"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Putri, Qori, Rama"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Putri, Rama, Sinta"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Putri, Qori, Sinta"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Uji tiap opsi terhadap ketiga syarat: hanya **Putri, Qori, Tono** yang menyertakan Tono, memenuhi implikasi Putri→Qori, dan tidak menggabungkan Rama dengan Sinta."
+        }
+      ],
+      "key_concept": "Penalaran analitis (pemilihan kombinasi bersyarat)",
+      "tip": "Eliminasi opsi paling cepat lewat syarat mutlak (mis. wajib ada / tidak boleh bersama)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-VRB-AN-120",
+    "category": "TIU",
+    "competency": "Verbal",
+    "subcompetency": "Penalaran Analitis",
+    "indicator": "Menyelesaikan pemilihan/penjadwalan dengan kendala logis",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima petugas (Umar, Vina, Wulan, Yoga, Zahra) dijadwalkan piket **Senin hingga Jumat** (1 orang per hari):\n1. Wulan piket hari Senin.\n2. Umar piket hari Rabu.\n3. Zahra piket hari Jumat.\n4. Yoga piket lebih dahulu daripada Vina.\n\nSiapakah yang bertugas piket pada hari **Selasa**?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Umar"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Vina"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Wulan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Zahra"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Yoga"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hari tetap: Senin=Wulan, Rabu=Umar, Jumat=Zahra. Tersisa Selasa dan Kamis untuk Yoga dan Vina. Karena Yoga sebelum Vina, maka Selasa=Yoga dan Kamis=Vina. Jadi hari Selasa bertugas **Yoga**."
+        }
+      ],
+      "key_concept": "Penalaran analitis (penjadwalan tabel hari)",
+      "tip": "Tulis slot 1–5 kosong, isi jadwal tetap dahulu, lalu masukkan sisa kendala urutan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Penalaran logis terverifikasi otomatis (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

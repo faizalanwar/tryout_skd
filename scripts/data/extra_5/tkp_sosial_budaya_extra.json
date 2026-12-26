@@ -1,0 +1,3187 @@
+[
+  {
+    "id": "TKP-SB-176",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Toleransi dan adaptasi keberagaman",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Anda ditempatkan di daerah dengan bahasa daerah dan tradisi salam yang berbeda dari daerah asal Anda."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya bergaul dekat dengan sesama rekan perantau dari daerah asal."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengamati kebiasaan setempat dan menyesuaikan sikap saat berinteraksi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan bahasa Indonesia formal yang sopan di semua kesempatan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menilai tradisi lokal terlalu kuno dan menolak menyesuaikan diri."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari ungkapan sapaan sopan setempat, menghormati tradisi lokal, dan tetap berkomunikasi profesional dengan semua warga."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 4,
+      "C": 3,
+      "D": 1,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → B(4) → C(3) → A(2) → D(1)**.\n\nAdaptasi budaya yang tulus membangun kepercayaan sosial dan efektivitas kerja."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-177",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Menghormati adat, norma, dan inklusivitas",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat jam makan siang di kantor, seorang rekan menjalankan puasa dan rekan lain ingin makan bersama di ruang kerja yang sama."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap makan seperti biasa karena merasa itu hak pribadi masing-masing."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengejek atau menyindir rekan yang sedang menjalankan ibadah puasa."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap makan dengan tenang sambil menjaga sopan santun dan tidak menawarkan berlebihan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menanyakan apakah rekan yang berpuasa merasa nyaman jika ruang kerja dipakai makan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan makan siang di ruang pantry/kantin yang nyaman agar suasana tetap saling menghormati tanpa mengurangi kebersamaan."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 1,
+      "C": 4,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → D(3) → A(2) → B(1)**.\n\nToleransi aktif mencari kenyamanan bersama tanpa mengorbankan siapa pun."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-178",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Meredam konflik sosial secara konstruktif",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Rencana kegiatan bakti sosial instansi bertepatan dengan hari besar keagamaan salah satu kelompok masyarakat setempat."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap menjadwalkan ulang sebagian sesi acara yang melibatkan tokoh agama setempat."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melanjutkan acara sesuai jadwal tanpa membahas dampak terhadap warga sekitar."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan penyesuaian jadwal ke hari lain yang tidak berbenturan agar seluruh lapisan warga dapat berpartisipasi penuh."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap keberatan warga sebagai sikap tidak mendukung program pemerintah."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan kegiatan namun memberi izin tidak hadir bagi pegawai yang merayakan."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → E(3) → B(2) → D(1)**.\n\nKepekaan terhadap hari besar umat menunjukkan penghormatan nyata atas keberagaman."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-179",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Toleransi dan adaptasi keberagaman",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Di grup lingkungan kerja beredar lelucon yang menyindir logat bicara suku daerah tertentu sehingga satu rekan tampak tidak nyaman."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberi reaksi tertawa ringan agar tidak dianggap terlalu serius."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut menambahkan candaan serupa terhadap daerah asal rekan lainnya."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghubungi rekan yang tidak nyaman secara pribadi untuk memberi dukungan moral."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ikut menanggapi lelucon tersebut dan diam saja di grup."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menegur secara halus dan sopan agar candaan tidak menyentuh identitas suku, lalu mengalihkan percakapan ke topik yang membangun."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 1,
+      "C": 4,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → D(3) → A(2) → B(1)**.\n\nMenjaga ruang kerja aman dari stereotip suku membutuhkan keberanian mengingatkan secara santun."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-180",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Menghormati adat, norma, dan inklusivitas",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dua tokoh warga dari latar belakang berbeda bersitegang mengenai penggunaan lapangan desa untuk acara adat dan turnamen olahraga."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan pemerintah desa menentukan jadwal resmi secara tertulis."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memfasilitasi dialog terbuka bersama kedua tokoh untuk menyusun jadwal bergiliran yang adil dan melibatkan kedua komunitas saling mendukung."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memihak salah satu kelompok karena kesamaan latar belakang budaya dengan Anda."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengundang kedua pihak berdiskusi mencari kompromi waktu penggunaan lapangan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta keduanya menyelesaikan sendiri karena dianggap urusan informal."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 1,
+      "D": 4,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → D(4) → A(3) → E(2) → C(1)**.\n\nMediasi konstruktif meredam konflik sosial sekaligus mempererat solidaritas warga."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-181",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Meredam konflik sosial secara konstruktif",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Warga pendatang baru di perumahan merasa kesulitan berbaur karena kurang memahami aturan rapat warga setempat."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu warga pendatang datang sendiri jika membutuhkan bantuan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap warga pendatang harus menyesuaikan sendiri tanpa perlu disambut."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyambut dengan hangat, menjelaskan tata tertib warga secara ramah, dan mengajaknya hadir pada pertemuan lingkungan berikutnya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyapa bila kebetulan berpapasan di jalan depan rumah."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan buku panduan aturan warga saat ia melapor ke pengurus RT."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 1,
+      "C": 5,
+      "D": 3,
+      "E": 4
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → E(4) → D(3) → A(2) → B(1)**.\n\nSikap inklusif mempercepat kohesi sosial di lingkungan yang beragam."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-182",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Toleransi dan adaptasi keberagaman",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Instansi menyelenggarakan pameran budaya internal dan beberapa pegawai mengusulkan hanya menampilkan tradisi mayoritas agar lebih praktis."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima usulan namun mencatat perlunya variasi lebih luas di tahun depan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan format inklusif yang memberi ruang setara bagi seluruh ragam budaya pegawai dan daerah binaan secara proporsional."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendorong penambahan beberapa stan budaya minoritas pada acara tersebut."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendukung penghapusan tampilan budaya lain demi penghematan waktu."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Diam saja karena panitia sudah bekerja cukup keras."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 4,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → A(3) → E(2) → D(1)**.\n\nRepresentasi setara menumbuhkan rasa memiliki bersama dalam organisasi majemuk."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-183",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Menghormati adat, norma, dan inklusivitas",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang warga lanjut usia datang mengenakan pakaian adat tradisional dan tampak canggung berada di ruang layanan berpendingin modern."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melayani sesuai prosedur standar dengan nada bicara santun."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyapa sopan dan mengarahkan beliau ke kursi tunggu yang paling nyaman."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyambut dengan sangat hormat, mengapresiasi kerapian penampilannya secara wajar, dan memberikan pelayanan cepat dan ramah seperti warga lainnya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memandangi dengan tatapan heran dan membisikkan komentar kepada rekan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta petugas keamanan mengarahkan beliau ke loket tujuan."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → A(3) → E(2) → D(1)**.\n\nPenghormatan tulus terhadap identitas adat mencerminkan sikap sosial budaya ASN yang matang."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-184",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Meredam konflik sosial secara konstruktif",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam tim proyek lintas provinsi, terdapat perbedaan kebiasaan komunikasi: sebagian terbiasa langsung lugas, sebagian lebih halus dan tidak langsung."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghindari diskusi panjang dengan anggota yang berbeda gaya bicara."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menilai gaya komunikasi anggota daerah lain sebagai tidak sopan atau tidak tegas."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap menggunakan gaya komunikasi biasa namun menambahkan penjelasan bila perlu."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyesuaikan cara bicara dengan lawan bicara agar pesan diterima baik."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyepakati norma komunikasi tim yang jelas, santun, dan saling menghargai gaya bicara sehingga tidak timbul salah tafsir."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 1,
+      "C": 3,
+      "D": 4,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → D(4) → C(3) → A(2) → B(1)**.\n\nKomunikasi lintas budaya menuntut kesepakatan norma bersama dan empati."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-185",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Toleransi dan adaptasi keberagaman",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Terdapat gosip bahwa unit tertentu hanya mempromosikan pegawai dari satu asal daerah."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya mendengarkan gosip sambil tetap bersikap netral."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan rekan memeriksa pengumuman syarat promosi resmi."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut meneruskan gosip ke grup kantor karena dianggap relevan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajak rekan mengacu pada kriteria penilaian kinerja objektif, menyalurkan aspirasi resmi melalui mekanisme kepegawaian bila ada bukti, dan tidak ikut menyebarkan gosip."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak ikut membicarakan isu tersebut dan fokus pada capaian kerja sendiri."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 3,
+      "C": 1,
+      "D": 5,
+      "E": 4
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → E(4) → B(3) → A(2) → C(1)**.\n\nMeredam prasangka identitas dilakukan lewat objektivitas, bukti, dan pencegahan rumor."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-186",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Menghormati adat, norma, dan inklusivitas",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, anda ditempatkan di daerah dengan bahasa daerah dan tradisi salam yang berbeda dari daerah asal Anda."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan bahasa Indonesia formal yang sopan di semua kesempatan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari ungkapan sapaan sopan setempat, menghormati tradisi lokal, dan tetap berkomunikasi profesional dengan semua warga."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menilai tradisi lokal terlalu kuno dan menolak menyesuaikan diri."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengamati kebiasaan setempat dan menyesuaikan sikap saat berinteraksi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya bergaul dekat dengan sesama rekan perantau dari daerah asal."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 1,
+      "D": 4,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → D(4) → A(3) → E(2) → C(1)**.\n\nAdaptasi budaya yang tulus membangun kepercayaan sosial dan efektivitas kerja."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-187",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Meredam konflik sosial secara konstruktif",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, saat jam makan siang di kantor, seorang rekan menjalankan puasa dan rekan lain ingin makan bersama di ruang kerja yang sama."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengejek atau menyindir rekan yang sedang menjalankan ibadah puasa."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap makan seperti biasa karena merasa itu hak pribadi masing-masing."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menanyakan apakah rekan yang berpuasa merasa nyaman jika ruang kerja dipakai makan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap makan dengan tenang sambil menjaga sopan santun dan tidak menawarkan berlebihan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan makan siang di ruang pantry/kantin yang nyaman agar suasana tetap saling menghormati tanpa mengurangi kebersamaan."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "D": 4,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → D(4) → C(3) → B(2) → A(1)**.\n\nToleransi aktif mencari kenyamanan bersama tanpa mengorbankan siapa pun."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-188",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Toleransi dan adaptasi keberagaman",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, rencana kegiatan bakti sosial instansi bertepatan dengan hari besar keagamaan salah satu kelompok masyarakat setempat."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap menjadwalkan ulang sebagian sesi acara yang melibatkan tokoh agama setempat."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan kegiatan namun memberi izin tidak hadir bagi pegawai yang merayakan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap keberatan warga sebagai sikap tidak mendukung program pemerintah."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan penyesuaian jadwal ke hari lain yang tidak berbenturan agar seluruh lapisan warga dapat berpartisipasi penuh."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melanjutkan acara sesuai jadwal tanpa membahas dampak terhadap warga sekitar."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 3,
+      "C": 1,
+      "D": 5,
+      "E": 2
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → A(4) → B(3) → E(2) → C(1)**.\n\nKepekaan terhadap hari besar umat menunjukkan penghormatan nyata atas keberagaman."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-189",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Menghormati adat, norma, dan inklusivitas",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, di grup lingkungan kerja beredar lelucon yang menyindir logat bicara suku daerah tertentu sehingga satu rekan tampak tidak nyaman."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ikut menanggapi lelucon tersebut dan diam saja di grup."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghubungi rekan yang tidak nyaman secara pribadi untuk memberi dukungan moral."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberi reaksi tertawa ringan agar tidak dianggap terlalu serius."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menegur secara halus dan sopan agar candaan tidak menyentuh identitas suku, lalu mengalihkan percakapan ke topik yang membangun."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut menambahkan candaan serupa terhadap daerah asal rekan lainnya."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 4,
+      "C": 2,
+      "D": 5,
+      "E": 1
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → B(4) → A(3) → C(2) → E(1)**.\n\nMenjaga ruang kerja aman dari stereotip suku membutuhkan keberanian mengingatkan secara santun."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-190",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Meredam konflik sosial secara konstruktif",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, dua tokoh warga dari latar belakang berbeda bersitegang mengenai penggunaan lapangan desa untuk acara adat dan turnamen olahraga."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengundang kedua pihak berdiskusi mencari kompromi waktu penggunaan lapangan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memfasilitasi dialog terbuka bersama kedua tokoh untuk menyusun jadwal bergiliran yang adil dan melibatkan kedua komunitas saling mendukung."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta keduanya menyelesaikan sendiri karena dianggap urusan informal."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan pemerintah desa menentukan jadwal resmi secara tertulis."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memihak salah satu kelompok karena kesamaan latar belakang budaya dengan Anda."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 5,
+      "C": 2,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → A(4) → D(3) → C(2) → E(1)**.\n\nMediasi konstruktif meredam konflik sosial sekaligus mempererat solidaritas warga."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-191",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Toleransi dan adaptasi keberagaman",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, warga pendatang baru di perumahan merasa kesulitan berbaur karena kurang memahami aturan rapat warga setempat."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyapa bila kebetulan berpapasan di jalan depan rumah."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu warga pendatang datang sendiri jika membutuhkan bantuan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan buku panduan aturan warga saat ia melapor ke pengurus RT."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap warga pendatang harus menyesuaikan sendiri tanpa perlu disambut."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyambut dengan hangat, menjelaskan tata tertib warga secara ramah, dan mengajaknya hadir pada pertemuan lingkungan berikutnya."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 2,
+      "C": 4,
+      "D": 1,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → C(4) → A(3) → B(2) → D(1)**.\n\nSikap inklusif mempercepat kohesi sosial di lingkungan yang beragam."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-192",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Menghormati adat, norma, dan inklusivitas",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, instansi menyelenggarakan pameran budaya internal dan beberapa pegawai mengusulkan hanya menampilkan tradisi mayoritas agar lebih praktis."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendukung penghapusan tampilan budaya lain demi penghematan waktu."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendorong penambahan beberapa stan budaya minoritas pada acara tersebut."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima usulan namun mencatat perlunya variasi lebih luas di tahun depan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Diam saja karena panitia sudah bekerja cukup keras."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan format inklusif yang memberi ruang setara bagi seluruh ragam budaya pegawai dan daerah binaan secara proporsional."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → B(4) → C(3) → D(2) → A(1)**.\n\nRepresentasi setara menumbuhkan rasa memiliki bersama dalam organisasi majemuk."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-193",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Meredam konflik sosial secara konstruktif",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, seorang warga lanjut usia datang mengenakan pakaian adat tradisional dan tampak canggung berada di ruang layanan berpendingin modern."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyambut dengan sangat hormat, mengapresiasi kerapian penampilannya secara wajar, dan memberikan pelayanan cepat dan ramah seperti warga lainnya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memandangi dengan tatapan heran dan membisikkan komentar kepada rekan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melayani sesuai prosedur standar dengan nada bicara santun."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyapa sopan dan mengarahkan beliau ke kursi tunggu yang paling nyaman."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta petugas keamanan mengarahkan beliau ke loket tujuan."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 1,
+      "C": 3,
+      "D": 4,
+      "E": 2
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → D(4) → C(3) → E(2) → B(1)**.\n\nPenghormatan tulus terhadap identitas adat mencerminkan sikap sosial budaya ASN yang matang."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-194",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Toleransi dan adaptasi keberagaman",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, dalam tim proyek lintas provinsi, terdapat perbedaan kebiasaan komunikasi: sebagian terbiasa langsung lugas, sebagian lebih halus dan tidak langsung."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyepakati norma komunikasi tim yang jelas, santun, dan saling menghargai gaya bicara sehingga tidak timbul salah tafsir."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menilai gaya komunikasi anggota daerah lain sebagai tidak sopan atau tidak tegas."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghindari diskusi panjang dengan anggota yang berbeda gaya bicara."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap menggunakan gaya komunikasi biasa namun menambahkan penjelasan bila perlu."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyesuaikan cara bicara dengan lawan bicara agar pesan diterima baik."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 5,
+      "B": 1,
+      "C": 2,
+      "D": 3,
+      "E": 4
+    },
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **A(5) → E(4) → D(3) → C(2) → B(1)**.\n\nKomunikasi lintas budaya menuntut kesepakatan norma bersama dan empati."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-195",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Menghormati adat, norma, dan inklusivitas",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menjalankan tugas layanan lapangan kabupaten, terdapat gosip bahwa unit tertentu hanya mempromosikan pegawai dari satu asal daerah."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan rekan memeriksa pengumuman syarat promosi resmi."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajak rekan mengacu pada kriteria penilaian kinerja objektif, menyalurkan aspirasi resmi melalui mekanisme kepegawaian bila ada bukti, dan tidak ikut menyebarkan gosip."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya mendengarkan gosip sambil tetap bersikap netral."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut meneruskan gosip ke grup kantor karena dianggap relevan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak ikut membicarakan isu tersebut dan fokus pada capaian kerja sendiri."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 1,
+      "E": 4
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → E(4) → A(3) → C(2) → D(1)**.\n\nMeredam prasangka identitas dilakukan lewat objektivitas, bukti, dan pencegahan rumor."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-196",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Meredam konflik sosial secara konstruktif",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, anda ditempatkan di daerah dengan bahasa daerah dan tradisi salam yang berbeda dari daerah asal Anda."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menilai tradisi lokal terlalu kuno dan menolak menyesuaikan diri."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengamati kebiasaan setempat dan menyesuaikan sikap saat berinteraksi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari ungkapan sapaan sopan setempat, menghormati tradisi lokal, dan tetap berkomunikasi profesional dengan semua warga."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya bergaul dekat dengan sesama rekan perantau dari daerah asal."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan bahasa Indonesia formal yang sopan di semua kesempatan."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 4,
+      "C": 5,
+      "D": 2,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → E(3) → D(2) → A(1)**.\n\nAdaptasi budaya yang tulus membangun kepercayaan sosial dan efektivitas kerja."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-197",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Toleransi dan adaptasi keberagaman",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, saat jam makan siang di kantor, seorang rekan menjalankan puasa dan rekan lain ingin makan bersama di ruang kerja yang sama."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap makan dengan tenang sambil menjaga sopan santun dan tidak menawarkan berlebihan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menanyakan apakah rekan yang berpuasa merasa nyaman jika ruang kerja dipakai makan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan makan siang di ruang pantry/kantin yang nyaman agar suasana tetap saling menghormati tanpa mengurangi kebersamaan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengejek atau menyindir rekan yang sedang menjalankan ibadah puasa."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap makan seperti biasa karena merasa itu hak pribadi masing-masing."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → B(3) → E(2) → D(1)**.\n\nToleransi aktif mencari kenyamanan bersama tanpa mengorbankan siapa pun."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-198",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Menghormati adat, norma, dan inklusivitas",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, rencana kegiatan bakti sosial instansi bertepatan dengan hari besar keagamaan salah satu kelompok masyarakat setempat."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap menjadwalkan ulang sebagian sesi acara yang melibatkan tokoh agama setempat."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap keberatan warga sebagai sikap tidak mendukung program pemerintah."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan penyesuaian jadwal ke hari lain yang tidak berbenturan agar seluruh lapisan warga dapat berpartisipasi penuh."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melanjutkan acara sesuai jadwal tanpa membahas dampak terhadap warga sekitar."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan kegiatan namun memberi izin tidak hadir bagi pegawai yang merayakan."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 5,
+      "D": 2,
+      "E": 3
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → A(4) → E(3) → D(2) → B(1)**.\n\nKepekaan terhadap hari besar umat menunjukkan penghormatan nyata atas keberagaman."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-199",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Meredam konflik sosial secara konstruktif",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, di grup lingkungan kerja beredar lelucon yang menyindir logat bicara suku daerah tertentu sehingga satu rekan tampak tidak nyaman."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut menambahkan candaan serupa terhadap daerah asal rekan lainnya."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberi reaksi tertawa ringan agar tidak dianggap terlalu serius."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menegur secara halus dan sopan agar candaan tidak menyentuh identitas suku, lalu mengalihkan percakapan ke topik yang membangun."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ikut menanggapi lelucon tersebut dan diam saja di grup."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghubungi rekan yang tidak nyaman secara pribadi untuk memberi dukungan moral."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 5,
+      "D": 3,
+      "E": 4
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → E(4) → D(3) → B(2) → A(1)**.\n\nMenjaga ruang kerja aman dari stereotip suku membutuhkan keberanian mengingatkan secara santun."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-200",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Toleransi dan adaptasi keberagaman",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, dua tokoh warga dari latar belakang berbeda bersitegang mengenai penggunaan lapangan desa untuk acara adat dan turnamen olahraga."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengundang kedua pihak berdiskusi mencari kompromi waktu penggunaan lapangan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memihak salah satu kelompok karena kesamaan latar belakang budaya dengan Anda."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan pemerintah desa menentukan jadwal resmi secara tertulis."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta keduanya menyelesaikan sendiri karena dianggap urusan informal."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memfasilitasi dialog terbuka bersama kedua tokoh untuk menyusun jadwal bergiliran yang adil dan melibatkan kedua komunitas saling mendukung."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 1,
+      "C": 3,
+      "D": 2,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → C(3) → D(2) → B(1)**.\n\nMediasi konstruktif meredam konflik sosial sekaligus mempererat solidaritas warga."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-201",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Menghormati adat, norma, dan inklusivitas",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, warga pendatang baru di perumahan merasa kesulitan berbaur karena kurang memahami aturan rapat warga setempat."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap warga pendatang harus menyesuaikan sendiri tanpa perlu disambut."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyambut dengan hangat, menjelaskan tata tertib warga secara ramah, dan mengajaknya hadir pada pertemuan lingkungan berikutnya."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyapa bila kebetulan berpapasan di jalan depan rumah."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberikan buku panduan aturan warga saat ia melapor ke pengurus RT."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu warga pendatang datang sendiri jika membutuhkan bantuan."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 5,
+      "C": 3,
+      "D": 4,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → D(4) → C(3) → E(2) → A(1)**.\n\nSikap inklusif mempercepat kohesi sosial di lingkungan yang beragam."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-202",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Meredam konflik sosial secara konstruktif",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, instansi menyelenggarakan pameran budaya internal dan beberapa pegawai mengusulkan hanya menampilkan tradisi mayoritas agar lebih praktis."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendorong penambahan beberapa stan budaya minoritas pada acara tersebut."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan format inklusif yang memberi ruang setara bagi seluruh ragam budaya pegawai dan daerah binaan secara proporsional."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Diam saja karena panitia sudah bekerja cukup keras."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menerima usulan namun mencatat perlunya variasi lebih luas di tahun depan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendukung penghapusan tampilan budaya lain demi penghematan waktu."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 5,
+      "C": 2,
+      "D": 3,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → A(4) → D(3) → C(2) → E(1)**.\n\nRepresentasi setara menumbuhkan rasa memiliki bersama dalam organisasi majemuk."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-203",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Toleransi dan adaptasi keberagaman",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, seorang warga lanjut usia datang mengenakan pakaian adat tradisional dan tampak canggung berada di ruang layanan berpendingin modern."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyapa sopan dan mengarahkan beliau ke kursi tunggu yang paling nyaman."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta petugas keamanan mengarahkan beliau ke loket tujuan."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memandangi dengan tatapan heran dan membisikkan komentar kepada rekan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melayani sesuai prosedur standar dengan nada bicara santun."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyambut dengan sangat hormat, mengapresiasi kerapian penampilannya secara wajar, dan memberikan pelayanan cepat dan ramah seperti warga lainnya."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 4,
+      "B": 2,
+      "C": 1,
+      "D": 3,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → A(4) → D(3) → B(2) → C(1)**.\n\nPenghormatan tulus terhadap identitas adat mencerminkan sikap sosial budaya ASN yang matang."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-204",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Menghormati adat, norma, dan inklusivitas",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, dalam tim proyek lintas provinsi, terdapat perbedaan kebiasaan komunikasi: sebagian terbiasa langsung lugas, sebagian lebih halus dan tidak langsung."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap menggunakan gaya komunikasi biasa namun menambahkan penjelasan bila perlu."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menilai gaya komunikasi anggota daerah lain sebagai tidak sopan atau tidak tegas."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghindari diskusi panjang dengan anggota yang berbeda gaya bicara."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyepakati norma komunikasi tim yang jelas, santun, dan saling menghargai gaya bicara sehingga tidak timbul salah tafsir."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyesuaikan cara bicara dengan lawan bicara agar pesan diterima baik."
+          }
+        ],
+        "score": 4
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 1,
+      "C": 2,
+      "D": 5,
+      "E": 4
+    },
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **D(5) → E(4) → A(3) → C(2) → B(1)**.\n\nKomunikasi lintas budaya menuntut kesepakatan norma bersama dan empati."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-205",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Meredam konflik sosial secara konstruktif",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pada kegiatan pelayanan publik lintas wilayah, terdapat gosip bahwa unit tertentu hanya mempromosikan pegawai dari satu asal daerah."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan rekan memeriksa pengumuman syarat promosi resmi."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajak rekan mengacu pada kriteria penilaian kinerja objektif, menyalurkan aspirasi resmi melalui mekanisme kepegawaian bila ada bukti, dan tidak ikut menyebarkan gosip."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak ikut membicarakan isu tersebut dan fokus pada capaian kerja sendiri."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut meneruskan gosip ke grup kantor karena dianggap relevan."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya mendengarkan gosip sambil tetap bersikap netral."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 5,
+      "C": 4,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → A(3) → E(2) → D(1)**.\n\nMeredam prasangka identitas dilakukan lewat objektivitas, bukti, dan pencegahan rumor."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-206",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Toleransi dan adaptasi keberagaman",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, anda ditempatkan di daerah dengan bahasa daerah dan tradisi salam yang berbeda dari daerah asal Anda."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya bergaul dekat dengan sesama rekan perantau dari daerah asal."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mempelajari ungkapan sapaan sopan setempat, menghormati tradisi lokal, dan tetap berkomunikasi profesional dengan semua warga."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengamati kebiasaan setempat dan menyesuaikan sikap saat berinteraksi."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menilai tradisi lokal terlalu kuno dan menolak menyesuaikan diri."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan bahasa Indonesia formal yang sopan di semua kesempatan."
+          }
+        ],
+        "score": 3
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 5,
+      "C": 4,
+      "D": 1,
+      "E": 3
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → C(4) → E(3) → A(2) → D(1)**.\n\nAdaptasi budaya yang tulus membangun kepercayaan sosial dan efektivitas kerja."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-207",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Menghormati adat, norma, dan inklusivitas",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, saat jam makan siang di kantor, seorang rekan menjalankan puasa dan rekan lain ingin makan bersama di ruang kerja yang sama."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menanyakan apakah rekan yang berpuasa merasa nyaman jika ruang kerja dipakai makan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap makan dengan tenang sambil menjaga sopan santun dan tidak menawarkan berlebihan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan makan siang di ruang pantry/kantin yang nyaman agar suasana tetap saling menghormati tanpa mengurangi kebersamaan."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengejek atau menyindir rekan yang sedang menjalankan ibadah puasa."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap makan seperti biasa karena merasa itu hak pribadi masing-masing."
+          }
+        ],
+        "score": 2
+      }
+    ],
+    "option_scores": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    },
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **C(5) → B(4) → A(3) → E(2) → D(1)**.\n\nToleransi aktif mencari kenyamanan bersama tanpa mengorbankan siapa pun."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-208",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Meredam konflik sosial secara konstruktif",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, rencana kegiatan bakti sosial instansi bertepatan dengan hari besar keagamaan salah satu kelompok masyarakat setempat."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melanjutkan acara sesuai jadwal tanpa membahas dampak terhadap warga sekitar."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjalankan kegiatan namun memberi izin tidak hadir bagi pegawai yang merayakan."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap keberatan warga sebagai sikap tidak mendukung program pemerintah."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tetap menjadwalkan ulang sebagian sesi acara yang melibatkan tokoh agama setempat."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengusulkan penyesuaian jadwal ke hari lain yang tidak berbenturan agar seluruh lapisan warga dapat berpartisipasi penuh."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 3,
+      "C": 1,
+      "D": 4,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → D(4) → B(3) → A(2) → C(1)**.\n\nKepekaan terhadap hari besar umat menunjukkan penghormatan nyata atas keberagaman."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-209",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Toleransi dan adaptasi keberagaman",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, di grup lingkungan kerja beredar lelucon yang menyindir logat bicara suku daerah tertentu sehingga satu rekan tampak tidak nyaman."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memberi reaksi tertawa ringan agar tidak dianggap terlalu serius."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menegur secara halus dan sopan agar candaan tidak menyentuh identitas suku, lalu mengalihkan percakapan ke topik yang membangun."
+          }
+        ],
+        "score": 5
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak ikut menanggapi lelucon tersebut dan diam saja di grup."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghubungi rekan yang tidak nyaman secara pribadi untuk memberi dukungan moral."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ikut menambahkan candaan serupa terhadap daerah asal rekan lainnya."
+          }
+        ],
+        "score": 1
+      }
+    ],
+    "option_scores": {
+      "A": 2,
+      "B": 5,
+      "C": 3,
+      "D": 4,
+      "E": 1
+    },
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **B(5) → D(4) → C(3) → A(2) → E(1)**.\n\nMenjaga ruang kerja aman dari stereotip suku membutuhkan keberanian mengingatkan secara santun."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TKP-SB-210",
+    "category": "TKP",
+    "competency": "Sosial Budaya",
+    "subcompetency": "Menghormati adat, norma, dan inklusivitas",
+    "indicator": "Menunjukkan toleransi aktif, inklusivitas, dan penghormatan keberagaman",
+    "type": "tkp_graded",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam situasi lonjakan pengunjung akhir bulan, dua tokoh warga dari latar belakang berbeda bersitegang mengenai penggunaan lapangan desa untuk acara adat dan turnamen olahraga."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memihak salah satu kelompok karena kesamaan latar belakang budaya dengan Anda."
+          }
+        ],
+        "score": 1
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meminta keduanya menyelesaikan sendiri karena dianggap urusan informal."
+          }
+        ],
+        "score": 2
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyarankan pemerintah desa menentukan jadwal resmi secara tertulis."
+          }
+        ],
+        "score": 3
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengundang kedua pihak berdiskusi mencari kompromi waktu penggunaan lapangan."
+          }
+        ],
+        "score": 4
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memfasilitasi dialog terbuka bersama kedua tokoh untuk menyusun jadwal bergiliran yang adil dan melibatkan kedua komunitas saling mendukung."
+          }
+        ],
+        "score": 5
+      }
+    ],
+    "option_scores": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "D": 4,
+      "E": 5
+    },
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Urutan skor: **E(5) → D(4) → C(3) → B(2) → A(1)**.\n\nMediasi konstruktif meredam konflik sosial sekaligus mempererat solidaritas warga."
+        }
+      ],
+      "key_concept": "Sosial Budaya inklusif",
+      "tip": "Pilih opsi yang merangkul keberagaman dan meredam ketegangan secara damai."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Skala TKP 1–5 tersinkronisasi (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

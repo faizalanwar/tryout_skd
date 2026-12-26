@@ -1,0 +1,7031 @@
+[
+  {
+    "id": "TIU-NUM-BH-101",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **72 × 25** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.000"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "1.800"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "1.600"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "1.700"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "1.900"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "72 × 25 = (72 ÷ 4) × 100 = 18 × 100 = 1.800."
+        }
+      ],
+      "key_concept": "Trik ×25 (bagi 4 lalu ×100)",
+      "tip": "Bagi 4 dulu baru tambah dua nol."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-102",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **96 × 25** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.400"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.600"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.300"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.500"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.200"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "96 × 25 = (96 ÷ 4) × 100 = 24 × 100 = 2.400."
+        }
+      ],
+      "key_concept": "Trik ×25 (bagi 4 lalu ×100)",
+      "tip": "96 ÷ 4 = 24 → 2.400."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-103",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **64 × 125** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "7.800"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "8.100"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "7.900"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "8.000"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "8.200"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "64 × 125 = (64 ÷ 8) × 1.000 = 8 × 1.000 = 8.000."
+        }
+      ],
+      "key_concept": "Trik ×125 (bagi 8 lalu ×1.000)",
+      "tip": "125 = 1.000/8."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-104",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **56 × 125** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "6.800"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "7.200"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "6.900"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "7.100"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "7.000"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "56 × 125 = (56 ÷ 8) × 1.000 = 7 × 1.000 = 7.000."
+        }
+      ],
+      "key_concept": "Trik ×125 (bagi 8 lalu ×1.000)",
+      "tip": "56 ÷ 8 = 7 → 7.000."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-105",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **34 × 99** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "3.166"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "3.266"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "3.466"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "3.366"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "3.566"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "34 × 99 = 34 × (100 − 1) = 3.400 − 34 = 3.366."
+        }
+      ],
+      "key_concept": "Trik distributif ×99",
+      "tip": "Kalikan 100 lalu kurangi bilangan aslinya."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-106",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **3/4 + 2/5 − 1/10** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "1,15"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "1,25"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "1,05"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "0,95"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "0,85"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Samakan penyebut ke 20: 15/20 + 8/20 − 2/20 = 21/20 = 1,05."
+        }
+      ],
+      "key_concept": "Operasi pecahan campuran",
+      "tip": "Ubah ke penyebut KPK (20) atau desimal."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-107",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **5/8 × 4/5 + 1/2** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "4"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "1"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "5/8 × 4/5 = 4/8 = 1/2. Maka 1/2 + 1/2 = 1."
+        }
+      ],
+      "key_concept": "Sederhanakan silang pecahan",
+      "tip": "Coret faktor sama (5 dan 4) sebelum mengalikan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-108",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **7/6 − 1/3 + 1/2** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "4/3"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "5/6"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "7/6"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "2/3"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "3/4"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Samakan penyebut 6: (7 − 2 + 3)/6 = 8/6 = 4/3."
+        }
+      ],
+      "key_concept": "Penjumlahan/pengurangan pecahan",
+      "tip": "Sederhanakan pecahan akhir."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-109",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **0,75 ÷ 0,25 + 1,5 × 4** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "10"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "8"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "7"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "11"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "9"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "0,75 ÷ 0,25 = 3; 1,5 × 4 = 6. Total = 3 + 6 = 9."
+        }
+      ],
+      "key_concept": "Prioritas operasi hitung (KABATAKU)",
+      "tip": "Selesaikan pembagian & perkalian sebelum penjumlahan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-110",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **2,4 × 5 − 3,6 ÷ 0,6** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "7"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "8"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "6"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "4"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "2,4 × 5 = 12; 3,6 ÷ 0,6 = 6. Hasil = 12 − 6 = 6."
+        }
+      ],
+      "key_concept": "Desimal dan prioritas operasi",
+      "tip": "Geser koma pembagi dan terbagi bersama agar jadi bilangan bulat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-111",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **37,5% dari 240** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "88"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "90"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "92"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "89"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "91"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "37,5% = 3/8. Maka 3/8 × 240 = 3 × 30 = 90."
+        }
+      ],
+      "key_concept": "Persentase istimewa (37,5% = 3/8)",
+      "tip": "Hafalkan kelipatan 12,5% = 1/8."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-112",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **62,5% dari 320** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "200"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "190"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "210"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "220"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "180"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "62,5% = 5/8. Maka 5/8 × 320 = 5 × 40 = 200."
+        }
+      ],
+      "key_concept": "Persentase istimewa (62,5% = 5/8)",
+      "tip": "5/8 dari 320 dihitung seketika."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-113",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **15% dari 480 ditambah 25% dari 120** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "122"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "82"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "112"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "92"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "102"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "15% × 480 = 72; 25% × 120 = 30. Jumlah = 102."
+        }
+      ],
+      "key_concept": "Penjumlahan persentase",
+      "tip": "15% = 10% + 5% (48 + 24 = 72)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-114",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **80% dari 350 dikurangi 12,5% dari 160** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "250"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "280"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "260"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "240"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "270"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "80% × 350 = 280; 1/8 × 160 = 20. Hasil = 260."
+        }
+      ],
+      "key_concept": "Persentase istimewa",
+      "tip": "Kurangkan langsung hasil tiap suku."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-115",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **66⅔% dari 270** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "200"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "160"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "170"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "190"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "180"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "66⅔% = 2/3. Maka 2/3 × 270 = 2 × 90 = 180."
+        }
+      ],
+      "key_concept": "Persentase pecahan 2/3",
+      "tip": "33⅓% = 1/3 dan 66⅔% = 2/3."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-116",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **105² − 95²** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "1.800"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.000"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "1.900"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.100"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.200"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "a² − b² = (a + b)(a − b) = (105 + 95)(105 − 95) = 200 × 10 = 2.000."
+        }
+      ],
+      "key_concept": "Identitas selisih kuadrat",
+      "tip": "Selalu pakai (a+b)(a−b) untuk menghemat waktu."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-117",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **64² − 36²** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.600"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "3.000"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.700"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.900"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "2.800"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "(64 + 36)(64 − 36) = 100 × 28 = 2.800."
+        }
+      ],
+      "key_concept": "Identitas selisih kuadrat",
+      "tip": "Pasangan 64 + 36 = 100 langsung memudahkan perkalian."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-118",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Nilai dari **(45² − 44²) + 11** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "120"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "90"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "100"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "110"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "80"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "45² − 44² = (45 + 44)(1) = 89. Maka 89 + 11 = 100."
+        }
+      ],
+      "key_concept": "Selisih kuadrat berurutan",
+      "tip": "Untuk n² − (n−1)² cukup jumlahkan n + (n−1)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-119",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Hasil pendekatan dari **3,01 × 398 (nilai terdekat)** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "1.400"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "1.300"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "1.100"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "1.000"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "1.200"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Bulatkan 3,01 ≈ 3 dan 398 ≈ 400. Estimasi ≈ 3 × 400 = 1.200 (nilai eksak 1.197,98, paling dekat ke 1.200)."
+        }
+      ],
+      "key_concept": "Estimasi perkalian cepat",
+      "tip": "Bulatkan ke bilangan bulat mudah selama selisih opsi cukup lebar."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-BH-120",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Berhitung",
+    "indicator": "Menghitung cepat operasi bilangan, pecahan, persen, dan estimasi",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Hasil pendekatan dari **49,8% × 604 (nilai terdekat)** adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "280"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "320"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "310"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "300"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "290"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Bulatkan 49,8% ≈ 50% = 1/2 dan 604 ≈ 600. Estimasi ≈ 1/2 × 600 = 300 (nilai eksak 300,792, paling dekat ke 300)."
+        }
+      ],
+      "key_concept": "Estimasi persentase cepat",
+      "tip": "Cari pecahan sederhana terdekat dari persen soal."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-101",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Deret Angka Bentuk Tabel: penjumlahan baris",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan pola bilangan pada tabel 3×3 berikut."
+        },
+        {
+          "type": "table",
+          "headers": [],
+          "rows": [
+            [
+              "5",
+              "4",
+              "9"
+            ],
+            [
+              "8",
+              "7",
+              "15"
+            ],
+            [
+              "12",
+              "x",
+              "19"
+            ]
+          ],
+          "caption": "Tabel pola deret angka 3×3 (penjumlahan baris)"
+        },
+        {
+          "type": "text",
+          "value": "Nilai x yang tepat untuk melengkapi tabel adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "6"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "9"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "8"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "7"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kolom 1 + kolom 2 = kolom 3. Baris 3: 12 + x = 19 → x = 7."
+        }
+      ],
+      "key_concept": "Deret Angka Bentuk Tabel (penjumlahan baris)",
+      "tip": "Uji pola horizontal (baris) dulu; jika tidak cocok, uji pola vertikal (kolom)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-102",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Deret Angka Bentuk Tabel: selisih baris",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan pola bilangan pada tabel 3×3 berikut."
+        },
+        {
+          "type": "table",
+          "headers": [],
+          "rows": [
+            [
+              "14",
+              "6",
+              "8"
+            ],
+            [
+              "22",
+              "9",
+              "13"
+            ],
+            [
+              "30",
+              "11",
+              "x"
+            ]
+          ],
+          "caption": "Tabel pola deret angka 3×3 (selisih baris)"
+        },
+        {
+          "type": "text",
+          "value": "Nilai x yang tepat untuk melengkapi tabel adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "21"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "19"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "20"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "17"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "18"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kolom 1 − kolom 2 = kolom 3. Baris 3: 30 − 11 = 19."
+        }
+      ],
+      "key_concept": "Deret Angka Bentuk Tabel (selisih baris)",
+      "tip": "Uji pola horizontal (baris) dulu; jika tidak cocok, uji pola vertikal (kolom)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-103",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Deret Angka Bentuk Tabel: perkalian baris",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan pola bilangan pada tabel 3×3 berikut."
+        },
+        {
+          "type": "table",
+          "headers": [],
+          "rows": [
+            [
+              "3",
+              "7",
+              "21"
+            ],
+            [
+              "5",
+              "6",
+              "30"
+            ],
+            [
+              "8",
+              "x",
+              "32"
+            ]
+          ],
+          "caption": "Tabel pola deret angka 3×3 (perkalian baris)"
+        },
+        {
+          "type": "text",
+          "value": "Nilai x yang tepat untuk melengkapi tabel adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "6"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "4"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "5"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kolom 1 × kolom 2 = kolom 3. Baris 3: 8 × x = 32 → x = 4."
+        }
+      ],
+      "key_concept": "Deret Angka Bentuk Tabel (perkalian baris)",
+      "tip": "Uji pola horizontal (baris) dulu; jika tidak cocok, uji pola vertikal (kolom)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-104",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Deret Angka Bentuk Tabel: rasio baris ×2",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan pola bilangan pada tabel 3×3 berikut."
+        },
+        {
+          "type": "table",
+          "headers": [],
+          "rows": [
+            [
+              "4",
+              "8",
+              "16"
+            ],
+            [
+              "6",
+              "12",
+              "24"
+            ],
+            [
+              "9",
+              "x",
+              "36"
+            ]
+          ],
+          "caption": "Tabel pola deret angka 3×3 (rasio baris ×2)"
+        },
+        {
+          "type": "text",
+          "value": "Nilai x yang tepat untuk melengkapi tabel adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "16"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "18"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "20"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "17"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "19"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Tiap baris dikali 2 ke kanan. Baris 3: 9 × 2 = 18 (18 × 2 = 36)."
+        }
+      ],
+      "key_concept": "Deret Angka Bentuk Tabel (rasio baris ×2)",
+      "tip": "Uji pola horizontal (baris) dulu; jika tidak cocok, uji pola vertikal (kolom)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-105",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Deret Angka Bentuk Tabel: perkalian vertikal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan pola bilangan pada tabel 3×3 berikut."
+        },
+        {
+          "type": "table",
+          "headers": [],
+          "rows": [
+            [
+              "3",
+              "5",
+              "6"
+            ],
+            [
+              "4",
+              "2",
+              "3"
+            ],
+            [
+              "12",
+              "10",
+              "x"
+            ]
+          ],
+          "caption": "Tabel pola deret angka 3×3 (perkalian vertikal)"
+        },
+        {
+          "type": "text",
+          "value": "Nilai x yang tepat untuk melengkapi tabel adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "20"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "19"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "17"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "18"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "16"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pola vertikal: baris 1 × baris 2 = baris 3. Kolom 3: 6 × 3 = 18."
+        }
+      ],
+      "key_concept": "Deret Angka Bentuk Tabel (perkalian vertikal)",
+      "tip": "Uji pola horizontal (baris) dulu; jika tidak cocok, uji pola vertikal (kolom)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-106",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Deret Angka Bentuk Tabel: kombinasi linear vertikal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan pola bilangan pada tabel 3×3 berikut."
+        },
+        {
+          "type": "table",
+          "headers": [],
+          "rows": [
+            [
+              "2",
+              "3",
+              "4"
+            ],
+            [
+              "5",
+              "4",
+              "6"
+            ],
+            [
+              "9",
+              "10",
+              "x"
+            ]
+          ],
+          "caption": "Tabel pola deret angka 3×3 (kombinasi linear vertikal)"
+        },
+        {
+          "type": "text",
+          "value": "Nilai x yang tepat untuk melengkapi tabel adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "14"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "13"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "12"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "16"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "15"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pola vertikal: (2 × baris 1) + baris 2 = baris 3. Kolom 3: 2(4) + 6 = 14."
+        }
+      ],
+      "key_concept": "Deret Angka Bentuk Tabel (kombinasi linear vertikal)",
+      "tip": "Uji pola horizontal (baris) dulu; jika tidak cocok, uji pola vertikal (kolom)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-107",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Deret Angka Bentuk Tabel: kuadrat + kolom 2",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan pola bilangan pada tabel 3×3 berikut."
+        },
+        {
+          "type": "table",
+          "headers": [],
+          "rows": [
+            [
+              "3",
+              "2",
+              "11"
+            ],
+            [
+              "4",
+              "3",
+              "19"
+            ],
+            [
+              "5",
+              "x",
+              "29"
+            ]
+          ],
+          "caption": "Tabel pola deret angka 3×3 (kuadrat + kolom 2)"
+        },
+        {
+          "type": "text",
+          "value": "Nilai x yang tepat untuk melengkapi tabel adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "6"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "3"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "4"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pola baris: (kolom 1)² + kolom 2 = kolom 3. Baris 3: 25 + x = 29 → x = 4."
+        }
+      ],
+      "key_concept": "Deret Angka Bentuk Tabel (kuadrat + kolom 2)",
+      "tip": "Uji pola horizontal (baris) dulu; jika tidak cocok, uji pola vertikal (kolom)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-108",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Deret Angka Bentuk Tabel: penjumlahan proporsional",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan pola bilangan pada tabel 3×3 berikut."
+        },
+        {
+          "type": "table",
+          "headers": [],
+          "rows": [
+            [
+              "12",
+              "4",
+              "16"
+            ],
+            [
+              "18",
+              "6",
+              "24"
+            ],
+            [
+              "21",
+              "x",
+              "28"
+            ]
+          ],
+          "caption": "Tabel pola deret angka 3×3 (penjumlahan proporsional)"
+        },
+        {
+          "type": "text",
+          "value": "Nilai x yang tepat untuk melengkapi tabel adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "8"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "7"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "6"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "9"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "5"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kolom 1 + kolom 2 = kolom 3 (dan kolom 2 = kolom 1 ÷ 3). Baris 3: 21 + 7 = 28."
+        }
+      ],
+      "key_concept": "Deret Angka Bentuk Tabel (penjumlahan proporsional)",
+      "tip": "Uji pola horizontal (baris) dulu; jika tidak cocok, uji pola vertikal (kolom)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-109",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Deret Angka Bentuk Tabel: jumlah × 2",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan pola bilangan pada tabel 3×3 berikut."
+        },
+        {
+          "type": "table",
+          "headers": [],
+          "rows": [
+            [
+              "6",
+              "2",
+              "16"
+            ],
+            [
+              "7",
+              "4",
+              "22"
+            ],
+            [
+              "9",
+              "3",
+              "x"
+            ]
+          ],
+          "caption": "Tabel pola deret angka 3×3 (jumlah × 2)"
+        },
+        {
+          "type": "text",
+          "value": "Nilai x yang tepat untuk melengkapi tabel adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "22"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "25"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "24"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "23"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "26"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pola baris: (kolom 1 + kolom 2) × 2 = kolom 3. Baris 3: (9 + 3) × 2 = 24."
+        }
+      ],
+      "key_concept": "Deret Angka Bentuk Tabel (jumlah × 2)",
+      "tip": "Uji pola horizontal (baris) dulu; jika tidak cocok, uji pola vertikal (kolom)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-110",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Deret Angka Bentuk Tabel: hasil bagi × 2",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan pola bilangan pada tabel 3×3 berikut."
+        },
+        {
+          "type": "table",
+          "headers": [],
+          "rows": [
+            [
+              "15",
+              "5",
+              "6"
+            ],
+            [
+              "24",
+              "8",
+              "6"
+            ],
+            [
+              "35",
+              "7",
+              "x"
+            ]
+          ],
+          "caption": "Tabel pola deret angka 3×3 (hasil bagi × 2)"
+        },
+        {
+          "type": "text",
+          "value": "Nilai x yang tepat untuk melengkapi tabel adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "9"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "12"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "8"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "11"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "10"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pola baris: (kolom 1 ÷ kolom 2) × 2 = kolom 3. Baris 3: (35 ÷ 7) × 2 = 10."
+        }
+      ],
+      "key_concept": "Deret Angka Bentuk Tabel (hasil bagi × 2)",
+      "tip": "Uji pola horizontal (baris) dulu; jika tidak cocok, uji pola vertikal (kolom)."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-111",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Menentukan suku lanjutan (Deret tingkat dua (bilangan ganjil))",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tentukan suku berikutnya dari deret angka berikut:\n\n**4, 7, 12, 19, 28, ...**"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "37"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "35"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "41"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "43"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "39"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Selisih naik +3, +5, +7, +9 → berikutnya +11: 28 + 11 = 39."
+        }
+      ],
+      "key_concept": "Deret tingkat dua (bilangan ganjil)",
+      "tip": "Tulis selisih antar suku di bawah barisan untuk melihat pola dengan cepat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-112",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Menentukan suku lanjutan (Deret geometri rasio 2)",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tentukan suku berikutnya dari deret angka berikut:\n\n**3, 6, 12, 24, 48, ...**"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "92"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "94"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "100"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "98"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "96"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Setiap suku dikali 2: 48 × 2 = 96."
+        }
+      ],
+      "key_concept": "Deret geometri rasio 2",
+      "tip": "Tulis selisih antar suku di bawah barisan untuk melihat pola dengan cepat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-113",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Menentukan suku lanjutan (Deret pola bergantian (×2, −2))",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tentukan suku berikutnya dari deret angka berikut:\n\n**5, 10, 8, 16, 14, 28, ...**"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "28"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "22"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "24"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "26"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "30"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pola bergantian ×2 lalu −2: 28 − 2 = 26."
+        }
+      ],
+      "key_concept": "Deret pola bergantian (×2, −2)",
+      "tip": "Tulis selisih antar suku di bawah barisan untuk melihat pola dengan cepat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-114",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Menentukan suku lanjutan (Deret Fibonacci)",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tentukan suku berikutnya dari deret angka berikut:\n\n**2, 3, 5, 8, 13, 21, ...**"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "38"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "30"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "34"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "36"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "32"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Fibonacci (jumlah dua suku sebelumnya): 13 + 21 = 34."
+        }
+      ],
+      "key_concept": "Deret Fibonacci",
+      "tip": "Tulis selisih antar suku di bawah barisan untuk melihat pola dengan cepat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-115",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Menentukan suku lanjutan (Deret pengurangan bertingkat)",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tentukan suku berikutnya dari deret angka berikut:\n\n**100, 95, 85, 70, 50, ...**"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "29"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "21"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "27"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "25"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "23"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Selisih turun −5, −10, −15, −20 → berikutnya −25: 50 − 25 = 25."
+        }
+      ],
+      "key_concept": "Deret pengurangan bertingkat",
+      "tip": "Tulis selisih antar suku di bawah barisan untuk melihat pola dengan cepat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-116",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Menentukan suku lanjutan (Deret kuadrat sempurna)",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tentukan suku berikutnya dari deret angka berikut:\n\n**1, 4, 9, 16, 25, 36, ...**"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "47"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "53"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "51"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "45"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "49"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kuadrat bilangan asli: 7² = 49."
+        }
+      ],
+      "key_concept": "Deret kuadrat sempurna",
+      "tip": "Tulis selisih antar suku di bawah barisan untuk melihat pola dengan cepat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-117",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Menentukan suku lanjutan (Deret kubik + 1)",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tentukan suku berikutnya dari deret angka berikut:\n\n**2, 9, 28, 65, 126, ...**"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "215"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "219"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "221"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "217"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "213"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pola n³ + 1: 1³+1=2, ..., 5³+1=126 → 6³+1 = 217."
+        }
+      ],
+      "key_concept": "Deret kubik + 1",
+      "tip": "Tulis selisih antar suku di bawah barisan untuk melihat pola dengan cepat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-118",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Menentukan suku lanjutan (Deret bilangan prima)",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tentukan suku berikutnya dari deret angka berikut:\n\n**13, 17, 19, 23, 29, 31, ...**"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "37"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "39"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "33"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "35"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "41"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Barisan bilangan prima berurutan setelah 31 adalah 37."
+        }
+      ],
+      "key_concept": "Deret bilangan prima",
+      "tip": "Tulis selisih antar suku di bawah barisan untuk melihat pola dengan cepat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-119",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Menentukan suku lanjutan (Deret larik ganda (+2))",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tentukan suku berikutnya dari deret angka berikut:\n\n**3, 10, 5, 12, 7, 14, ...**"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "11"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "9"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "5"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "7"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "13"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Dua deret selang-seling (+2): ganjil (3, 5, 7 → 9), genap (10, 12, 14)."
+        }
+      ],
+      "key_concept": "Deret larik ganda (+2)",
+      "tip": "Tulis selisih antar suku di bawah barisan untuk melihat pola dengan cepat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-DR-120",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Deret Angka",
+    "indicator": "Menentukan suku lanjutan (Deret bergantian (÷2, +4))",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Tentukan suku berikutnya dari deret angka berikut:\n\n**80, 40, 44, 22, 26, 13, ...**"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "15"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "17"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "21"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "19"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "13"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pola bergantian ÷2 lalu +4: 13 + 4 = 17."
+        }
+      ],
+      "key_concept": "Deret bergantian (÷2, +4)",
+      "tip": "Tulis selisih antar suku di bawah barisan untuk melihat pola dengan cepat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-101",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "20% dari 150",
+              "1/4 dari 120"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-101"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 20% dari 150 = **30**\n• Q = 1/4 dari 120 = **30**\nMaka hubungan yang benar adalah **P = Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-102",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "3 × 18 − 4",
+              "7 × 7 + 2"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-102"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 3 × 18 − 4 = **50**\n• Q = 7 × 7 + 2 = **51**\nMaka hubungan yang benar adalah **Q > P**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-103",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "5² + 4²",
+              "6² + 6"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-103"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 5² + 4² = **41**\n• Q = 6² + 6 = **42**\nMaka hubungan yang benar adalah **Q > P**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-104",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "144 ÷ 12 + 8",
+              "5 × 4"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-104"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 144 ÷ 12 + 8 = **20**\n• Q = 5 × 4 = **20**\nMaka hubungan yang benar adalah **P = Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-105",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "0,4 × 75",
+              "1/3 × 87"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-105"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 0,4 × 75 = **30**\n• Q = 1/3 × 87 = **29**\nMaka hubungan yang benar adalah **P > Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-106",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "2³ × 5",
+              "6 × 7"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-106"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 2³ × 5 = **40**\n• Q = 6 × 7 = **42**\nMaka hubungan yang benar adalah **Q > P**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-107",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "3/5 dari 100",
+              "2/3 dari 90"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-107"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 3/5 dari 100 = **60**\n• Q = 2/3 dari 90 = **60**\nMaka hubungan yang benar adalah **P = Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-108",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "12² − 10²",
+              "8 × 5 + 3"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-108"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 12² − 10² = **44**\n• Q = 8 × 5 + 3 = **43**\nMaka hubungan yang benar adalah **P > Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-109",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "75% dari 80",
+              "0,5 × 124"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-109"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 75% dari 80 = **60**\n• Q = 0,5 × 124 = **62**\nMaka hubungan yang benar adalah **Q > P**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-110",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "18 + 27 ÷ 3",
+              "9 × 3"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-110"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 18 + 27 ÷ 3 = **27**\n• Q = 9 × 3 = **27**\nMaka hubungan yang benar adalah **P = Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-111",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "15 × 6 − 14",
+              "19 × 4"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-111"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 15 × 6 − 14 = **76**\n• Q = 19 × 4 = **76**\nMaka hubungan yang benar adalah **P = Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-112",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "10² − 7²",
+              "5 × 10"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-112"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 10² − 7² = **51**\n• Q = 5 × 10 = **50**\nMaka hubungan yang benar adalah **P > Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-113",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "4/5 × 45",
+              "38"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-113"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 4/5 × 45 = **36**\n• Q = 38 = **38**\nMaka hubungan yang benar adalah **Q > P**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-114",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "0,25 × 200",
+              "12,5% × 400"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-114"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 0,25 × 200 = **50**\n• Q = 12,5% × 400 = **50**\nMaka hubungan yang benar adalah **P = Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-115",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "9² − 5²",
+              "7 × 8"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-115"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 9² − 5² = **56**\n• Q = 7 × 8 = **56**\nMaka hubungan yang benar adalah **P = Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-116",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "16 × 4 + 6",
+              "14 × 5 − 1"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-116"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 16 × 4 + 6 = **70**\n• Q = 14 × 5 − 1 = **69**\nMaka hubungan yang benar adalah **P > Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-117",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "35% dari 200",
+              "1/2 × 144"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-117"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 35% dari 200 = **70**\n• Q = 1/2 × 144 = **72**\nMaka hubungan yang benar adalah **Q > P**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-118",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "11² − 6²",
+              "17 × 5"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-118"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 11² − 6² = **85**\n• Q = 17 × 5 = **85**\nMaka hubungan yang benar adalah **P = Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-119",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "60% dari 90",
+              "5³ ÷ 2,5"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-119"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 60% dari 90 = **54**\n• Q = 5³ ÷ 2,5 = **50**\nMaka hubungan yang benar adalah **P > Q**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-PK-120",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Perbandingan Kuantitatif",
+    "indicator": "Membandingkan dua nilai numerik P dan Q secara cepat",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berdasarkan informasi pada tabel berikut, tentukan hubungan yang tepat antara kuantitas P dan Q."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "P",
+            "Q"
+          ],
+          "rows": [
+            [
+              "210 ÷ 7 + 15",
+              "9 × 5 + 2"
+            ]
+          ],
+          "caption": "Tabel perbandingan TIU-NUM-PK-120"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = Q"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "P > Q"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q > P"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Q = 2P"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "P = 2Q"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hitung masing-masing nilai:\n• P = 210 ÷ 7 + 15 = **45**\n• Q = 9 × 5 + 2 = **47**\nMaka hubungan yang benar adalah **Q > P**."
+        }
+      ],
+      "key_concept": "Perbandingan Kuantitatif (P vs Q)",
+      "tip": "Sederhanakan kedua ruas sebelum menghitung penuh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-101",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Optimalisasi Biaya: Pengadaan tepat 60 rim kertas",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan daftar tarif berikut untuk **Pengadaan tepat 60 rim kertas**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Paket",
+            "Isi/Kapasitas",
+            "Tarif"
+          ],
+          "rows": [
+            [
+              "A",
+              "15 rim",
+              "Rp600.000"
+            ],
+            [
+              "B",
+              "10 rim",
+              "Rp430.000"
+            ],
+            [
+              "C",
+              "5 rim",
+              "Rp230.000"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Kombinasi paling ekonomis adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "3 Paket A, 1 Paket B, 1 Paket C (Rp2.460.000)"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "4 Paket A (Rp2.400.000)"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "2 Paket A, 3 Paket B (Rp2.490.000)"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "6 Paket B (Rp2.580.000)"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "12 Paket C (Rp2.760.000)"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Harga/rim: A=Rp40.000 (termurah), B=Rp43.000, C=Rp46.000. Karena 60 habis dibagi 15, ambil 4 Paket A = Rp2.400.000."
+        }
+      ],
+      "key_concept": "Optimalisasi Biaya (paket termurah)",
+      "tip": "Hitung harga per satuan dulu lalu uji kombinasi bulat paling hemat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-102",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Optimalisasi Biaya: Sewa tepat 50 unit laptop ujian",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan daftar tarif berikut untuk **Sewa tepat 50 unit laptop ujian**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Paket",
+            "Isi/Kapasitas",
+            "Tarif"
+          ],
+          "rows": [
+            [
+              "X",
+              "20 unit",
+              "Rp1.600.000"
+            ],
+            [
+              "Y",
+              "10 unit",
+              "Rp850.000"
+            ],
+            [
+              "Z",
+              "5 unit",
+              "Rp475.000"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Kombinasi paling ekonomis adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "2 Paket X dan 2 Paket Z (Rp4.150.000)"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "10 Paket Z (Rp4.750.000)"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "1 Paket X dan 3 Paket Y (Rp4.150.000)"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "5 Paket Y (Rp4.250.000)"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "2 Paket X dan 1 Paket Y (Rp4.050.000)"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Harga/unit: X=Rp80.000, Y=Rp85.000, Z=Rp95.000. Maksimalkan X (2×20=40 unit, Rp3.200.000), sisa 10 unit → 1 Paket Y (Rp850.000). Total Rp4.050.000."
+        }
+      ],
+      "key_concept": "Optimalisasi Biaya (paket termurah)",
+      "tip": "Hitung harga per satuan dulu lalu uji kombinasi bulat paling hemat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-103",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Optimalisasi Biaya: Pembelian tepat 120 botol tinta printer",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan daftar tarif berikut untuk **Pembelian tepat 120 botol tinta printer**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Paket",
+            "Isi/Kapasitas",
+            "Tarif"
+          ],
+          "rows": [
+            [
+              "P",
+              "30 botol",
+              "Rp1.200.000"
+            ],
+            [
+              "Q",
+              "20 botol",
+              "Rp860.000"
+            ],
+            [
+              "R",
+              "10 botol",
+              "Rp460.000"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Kombinasi paling ekonomis adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "12 Paket R (Rp5.520.000)"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "3 Paket P, 1 Paket Q, 1 Paket R (Rp4.920.000)"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "4 Paket P (Rp4.800.000)"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "6 Paket Q (Rp5.160.000)"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "2 Paket P, 3 Paket Q (Rp4.980.000)"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Harga/botol: P=Rp40.000 (termurah), Q=Rp43.000, R=Rp46.000. Karena 120 habis dibagi 30, 4 Paket P = Rp4.800.000."
+        }
+      ],
+      "key_concept": "Optimalisasi Biaya (paket termurah)",
+      "tip": "Hitung harga per satuan dulu lalu uji kombinasi bulat paling hemat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-104",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Optimalisasi Biaya: Kebutuhan tepat 80 map arsip tebal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan daftar tarif berikut untuk **Kebutuhan tepat 80 map arsip tebal**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Paket",
+            "Isi/Kapasitas",
+            "Tarif"
+          ],
+          "rows": [
+            [
+              "Besar",
+              "25 map",
+              "Rp250.000"
+            ],
+            [
+              "Sedang",
+              "15 map",
+              "Rp165.000"
+            ],
+            [
+              "Kecil",
+              "5 map",
+              "Rp60.000"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Kombinasi paling ekonomis adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "1 Paket Besar, 3 Paket Sedang, 2 Paket Kecil (Rp865.000)"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "4 Paket Sedang dan 4 Paket Kecil (Rp900.000)"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "3 Paket Besar dan 1 Paket Kecil (Rp810.000)"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "2 Paket Besar dan 2 Paket Sedang (Rp830.000)"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "16 Paket Kecil (Rp960.000)"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Harga/map: Besar=Rp10.000 (termurah), Sedang=Rp11.000, Kecil=Rp12.000. 3 Paket Besar = 75 map (Rp750.000) + 1 Kecil = 5 map (Rp60.000) → Total **Rp810.000**."
+        }
+      ],
+      "key_concept": "Optimalisasi Biaya (paket termurah)",
+      "tip": "Hitung harga per satuan dulu lalu uji kombinasi bulat paling hemat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-105",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Optimalisasi Biaya: Sewa minimal 22 kursi rapat tambahan",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan daftar tarif berikut untuk **Sewa minimal 22 kursi rapat tambahan**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Paket",
+            "Isi/Kapasitas",
+            "Tarif"
+          ],
+          "rows": [
+            [
+              "A",
+              "8 kursi",
+              "Rp160.000"
+            ],
+            [
+              "B",
+              "5 kursi",
+              "Rp110.000"
+            ],
+            [
+              "C",
+              "2 kursi",
+              "Rp50.000"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Kombinasi paling ekonomis adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "4 Paket B dan 1 Paket C (Rp490.000)"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "2 Paket A dan 3 Paket C (Rp470.000)"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "11 Paket C (Rp550.000)"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "2 Paket A, 1 Paket B, 1 Paket C (Rp480.000)"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "3 Paket A (Rp480.000)"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Bandingkan: 2A + 3C = 16 + 6 = 22 kursi → Rp320.000 + Rp150.000 = **Rp470.000** (lebih murah dari 3A = Rp480.000)."
+        }
+      ],
+      "key_concept": "Optimalisasi Biaya (paket termurah)",
+      "tip": "Hitung harga per satuan dulu lalu uji kombinasi bulat paling hemat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-106",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Optimalisasi Biaya: Pengadaan tepat 80 paket alat tulis",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "mixed",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perhatikan daftar tarif berikut untuk **Pengadaan tepat 80 paket alat tulis**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Paket",
+            "Isi/Kapasitas",
+            "Tarif"
+          ],
+          "rows": [
+            [
+              "S",
+              "10 paket",
+              "Rp140.000"
+            ],
+            [
+              "L",
+              "20 paket",
+              "Rp240.000"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "value": "Kombinasi paling ekonomis adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "8 Paket S (Rp1.120.000)"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "4 Paket S dan 2 Paket L (Rp1.040.000)"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "6 Paket S dan 1 Paket L (Rp1.080.000)"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "4 Paket L (Rp960.000)"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "2 Paket S dan 3 Paket L (Rp1.000.000)"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Harga satuan: S=Rp14.000/paket, L=Rp12.000/paket (lebih murah). Karena 80 habis dibagi 20, ambil 4 Paket L = Rp960.000."
+        }
+      ],
+      "key_concept": "Optimalisasi Biaya (paket termurah)",
+      "tip": "Hitung harga per satuan dulu lalu uji kombinasi bulat paling hemat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-107",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Kecukupan Data: menilai apakah pernyataan (1) dan (2) cukup menjawab soal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berapakah luas sebuah segitiga siku-siku ABC?\n\n(1) Panjang alas AB = 12 cm.\n(2) Panjang tinggi AC = 8 cm."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing pernyataan saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Masing-masing pernyataan (1) maupun (2) saja cukup."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua pernyataan, baik sendiri-sendiri maupun bersama-sama, tidak cukup."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Luas = ½ × alas × tinggi. Pernyataan (1) dan (2) masing-masing hanya memberi satu sisi. Bersama-sama: ½ × 12 × 8 = 48 cm² → **cukup**."
+        }
+      ],
+      "key_concept": "Kecukupan Data (Pernyataan 1 & 2)",
+      "tip": "Jangan hanya mencari nilai angka; fokus apakah pertanyaan terjawab pasti."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-108",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Kecukupan Data: menilai apakah pernyataan (1) dan (2) cukup menjawab soal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berapakah nilai **3a + 6b**?\n\n(1) a + 2b = 9\n(2) a − b = 3"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing pernyataan saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Masing-masing pernyataan (1) maupun (2) saja cukup."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua pernyataan, baik sendiri-sendiri maupun bersama-sama, tidak cukup."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pernyataan (1) langsung dapat dikali 3 → 3a + 6b = 27 (**cukup**). Pernyataan (2) tidak cukup menentukan 3a + 6b."
+        }
+      ],
+      "key_concept": "Kecukupan Data (Pernyataan 1 & 2)",
+      "tip": "Jangan hanya mencari nilai angka; fokus apakah pertanyaan terjawab pasti."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-109",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Kecukupan Data: menilai apakah pernyataan (1) dan (2) cukup menjawab soal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Apakah jumlah uang Rani lebih dari Rp100.000?\n\n(1) Rani memiliki 3 lembar uang Rp50.000.\n(2) Rani tidak memiliki utang."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing pernyataan saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Masing-masing pernyataan (1) maupun (2) saja cukup."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua pernyataan, baik sendiri-sendiri maupun bersama-sama, tidak cukup."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari (1) saja: 3 × Rp50.000 = Rp150.000 > Rp100.000 (terjawab pasti **ya** → cukup). Pernyataan (2) tidak memberi nilai uang."
+        }
+      ],
+      "key_concept": "Kecukupan Data (Pernyataan 1 & 2)",
+      "tip": "Jangan hanya mencari nilai angka; fokus apakah pertanyaan terjawab pasti."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-110",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Kecukupan Data: menilai apakah pernyataan (1) dan (2) cukup menjawab soal",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berapakah umur Dika sekarang?\n\n(1) Lima tahun lagi umur Dika 25 tahun.\n(2) Dua tahun lalu umur Dika 18 tahun."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing pernyataan saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Masing-masing pernyataan (1) maupun (2) saja cukup."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua pernyataan, baik sendiri-sendiri maupun bersama-sama, tidak cukup."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari (1): 25 − 5 = 20 tahun (cukup). Dari (2): 18 + 2 = 20 tahun (cukup). Masing-masing saja sudah cukup."
+        }
+      ],
+      "key_concept": "Kecukupan Data (Pernyataan 1 & 2)",
+      "tip": "Jangan hanya mencari nilai angka; fokus apakah pertanyaan terjawab pasti."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-111",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Kecukupan Data: menilai apakah pernyataan (1) dan (2) cukup menjawab soal",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Apakah bilangan bulat positif x habis dibagi 6?\n\n(1) x habis dibagi 2.\n(2) x habis dibagi 3."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing pernyataan saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Masing-masing pernyataan (1) maupun (2) saja cukup."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua pernyataan, baik sendiri-sendiri maupun bersama-sama, tidak cukup."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kelipatan 2 saja bisa 4 (tidak habis dibagi 6). Kelipatan 3 saja bisa 9. Bersama-sama: KPK(2, 3) = 6, sehingga x pasti habis dibagi 6 → **cukup**."
+        }
+      ],
+      "key_concept": "Kecukupan Data (Pernyataan 1 & 2)",
+      "tip": "Jangan hanya mencari nilai angka; fokus apakah pertanyaan terjawab pasti."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-112",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Kecukupan Data: menilai apakah pernyataan (1) dan (2) cukup menjawab soal",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berapakah harga sebuah buku tulis?\n\n(1) Harga 2 buku dan 1 pulpen adalah Rp15.000.\n(2) Harga 1 buku dan 1 penggaris adalah Rp9.000."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua pernyataan bersama-sama cukup, tetapi masing-masing pernyataan saja tidak cukup."
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Masing-masing pernyataan (1) maupun (2) saja cukup."
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kedua pernyataan, baik sendiri-sendiri maupun bersama-sama, tidak cukup."
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Terdapat 3 variabel (buku, pulpen, penggaris) tetapi hanya 2 persamaan linear independen → baik sendiri maupun bersama **tidak cukup**."
+        }
+      ],
+      "key_concept": "Kecukupan Data (Pernyataan 1 & 2)",
+      "tip": "Jangan hanya mencari nilai angka; fokus apakah pertanyaan terjawab pasti."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-113",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Menyelesaikan soal cerita kuantitatif (Perbandingan berbalik nilai)",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Sebuah pekerjaan dapat diselesaikan 12 pekerja dalam 15 hari. Jika ingin selesai dalam 10 hari, berapa tambahan pekerja yang diperlukan?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "6 orang"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "5 orang"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "8 orang"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "7 orang"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "9 orang"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Beban kerja = 12 × 15 = 180 hari-orang. Dibutuhkan 180 ÷ 10 = 18 orang. Tambahan = 18 − 12 = 6 orang."
+        }
+      ],
+      "key_concept": "Perbandingan berbalik nilai",
+      "tip": "Terjemahkan kalimat cerita ke rumus/persamaan singkat sebelum berhitung."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-114",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Menyelesaikan soal cerita kuantitatif (Waktu berpapasan)",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dua kendaraan bergerak saling mendekat dari dua kota berjarak 210 km dengan kecepatan 60 km/jam dan 80 km/jam. Setelah berapa jam keduanya berpapasan?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "2,5 jam"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "2 jam"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "1,5 jam"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "3 jam"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "1 jam"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kecepatan relatif = 60 + 80 = 140 km/jam. Waktu berpapasan = 210 ÷ 140 = 1,5 jam."
+        }
+      ],
+      "key_concept": "Waktu berpapasan",
+      "tip": "Terjemahkan kalimat cerita ke rumus/persamaan singkat sebelum berhitung."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-115",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Menyelesaikan soal cerita kuantitatif (Diskon bertingkat)",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Harga jaket Rp400.000 mendapat diskon 20%, kemudian diskon tambahan 10% dari harga setelah diskon pertama. Berapa harga akhirnya?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rp268.000"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rp300.000"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rp276.000"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rp288.000"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rp308.000"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Setelah diskon 20%: 80% × 400.000 = Rp320.000. Diskon tambahan 10%: 90% × 320.000 = Rp288.000."
+        }
+      ],
+      "key_concept": "Diskon bertingkat",
+      "tip": "Terjemahkan kalimat cerita ke rumus/persamaan singkat sebelum berhitung."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-116",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Menyelesaikan soal cerita kuantitatif (Rata-rata gabungan)",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Rata-rata nilai 6 siswa adalah 78. Ketika nilai 1 siswa baru ditambahkan, rata-ratanya menjadi 80. Berapa nilai siswa baru tersebut?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "91"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "94"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "93"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "95"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "92"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Total awal = 6 × 78 = 468. Total baru = 7 × 80 = 560. Nilai siswa baru = 560 − 468 = 92."
+        }
+      ],
+      "key_concept": "Rata-rata gabungan",
+      "tip": "Terjemahkan kalimat cerita ke rumus/persamaan singkat sebelum berhitung."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-117",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Menyelesaikan soal cerita kuantitatif (Diagram Venn (dua himpunan))",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari 50 peserta pelatihan, 30 mengikuti kelas data, 25 mengikuti kelas keamanan siber, dan 10 mengikuti keduanya. Berapa peserta yang tidak mengikuti keduanya?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "5 orang"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "4 orang"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "6 orang"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "7 orang"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "8 orang"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Mengikuti minimal satu kelas = 30 + 25 − 10 = 45. Tidak mengikuti keduanya = 50 − 45 = 5 orang."
+        }
+      ],
+      "key_concept": "Diagram Venn (dua himpunan)",
+      "tip": "Terjemahkan kalimat cerita ke rumus/persamaan singkat sebelum berhitung."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-118",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Menyelesaikan soal cerita kuantitatif (Perbandingan rasio)",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Perbandingan uang Andi dan Budi adalah 3 : 5. Jika jumlah uang keduanya Rp320.000, berapakah selisih uang mereka?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rp100.000"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rp60.000"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rp80.000"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rp68.000"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rp92.000"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Jumlah rasio = 3 + 5 = 8; selisih rasio = 5 − 3 = 2. Selisih = 2/8 × Rp320.000 = Rp80.000."
+        }
+      ],
+      "key_concept": "Perbandingan rasio",
+      "tip": "Terjemahkan kalimat cerita ke rumus/persamaan singkat sebelum berhitung."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-119",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Menyelesaikan soal cerita kuantitatif (Laju kerja bersama)",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Sebuah kran A mengisi penuh bak dalam 6 jam, dan kran B dalam 12 jam. Jika keduanya dibuka bersama, berapa jam bak akan penuh?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "3 jam"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "6 jam"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "5 jam"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "4 jam"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "7 jam"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Laju gabungan = 1/6 + 1/12 = 3/12 = 1/4 bak/jam. Waktu penuh = 4 jam."
+        }
+      ],
+      "key_concept": "Laju kerja bersama",
+      "tip": "Terjemahkan kalimat cerita ke rumus/persamaan singkat sebelum berhitung."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TIU-NUM-SC-120",
+    "category": "TIU",
+    "competency": "Numerik",
+    "subcompetency": "Soal Cerita",
+    "indicator": "Menyelesaikan soal cerita kuantitatif (Kombinasi (tanpa urutan))",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dari 7 calon panitia akan dipilih 3 orang untuk menjadi tim dokumentasi tanpa memperhatikan jabatan. Ada berapa cara pemilihan yang mungkin?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "38 cara"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "37 cara"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "35 cara"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "36 cara"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "34 cara"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kombinasi C(7,3) = (7 × 6 × 5) ÷ (3 × 2 × 1) = 35 cara."
+        }
+      ],
+      "key_concept": "Kombinasi (tanpa urutan)",
+      "tip": "Terjemahkan kalimat cerita ke rumus/persamaan singkat sebelum berhitung."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Perhitungan eksak terverifikasi Python Fraction (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]

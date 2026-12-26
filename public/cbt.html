@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CBT SKD CPNS 2026 — Mode Laptop</title>
+<style>
+  :root {
+    --bg: #f4f6f9;
+    --card: #ffffff;
+    --ink: #1a1f2e;
+    --muted: #5a6478;
+    --line: #d9e0ea;
+    --primary: #0f766e;
+    --primary-hover: #0d5f59;
+    --primary-soft: #e6f4f2;
+    --ok: #15803d;
+    --ok-soft: #ecfdf3;
+    --err: #b91c1c;
+    --err-soft: #fef2f2;
+    --warn: #b45309;
+    --warn-soft: #fffbeb;
+  }
+  html.dark {
+    --bg: #0f1419;
+    --card: #1a212b;
+    --ink: #e9eef5;
+    --muted: #98a4b8;
+    --line: #2c3747;
+    --primary: #2dd4bf;
+    --primary-hover: #14b8a6;
+    --primary-soft: #13312e;
+    --ok: #4ade80;
+    --ok-soft: #102a1d;
+    --err: #f87171;
+    --err-soft: #2e1517;
+    --warn: #fbbf24;
+    --warn-soft: #2c210e;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: var(--card);
+    border-bottom: 1px solid var(--line);
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+  .brand { font-weight: 700; font-size: 16px; letter-spacing: -0.01em; }
+  .sub { font-size: 12px; color: var(--muted); }
+  .timer {
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    font-size: 18px;
+    padding: 6px 14px;
+    border-radius: 10px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    border: 1px solid var(--line);
+  }
+  .timer.low { background: var(--err-soft); color: var(--err); }
+  button {
+    font: inherit;
+    cursor: pointer;
+    border-radius: 10px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+    padding: 8px 14px;
+    font-weight: 600;
+    font-size: 13px;
+    transition: 0.15s;
+  }
+  button:hover:not(:disabled) { border-color: var(--primary); }
+  button:disabled { opacity: 0.45; cursor: not-allowed; }
+  .btn-primary {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  html.dark .btn-primary { color: #052e2b; }
+  .btn-primary:hover:not(:disabled) { background: var(--primary-hover); }
+  .btn-danger {
+    background: var(--err);
+    color: #fff;
+    border-color: var(--err);
+  }
+  .wrap { max-width: 1240px; margin: 0 auto; padding: 20px; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 20px;
+  }
+  .pkg-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 12px;
+    margin-top: 16px;
+  }
+  .pkg-item {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 14px;
+    background: var(--card);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .pkg-title { font-weight: 700; font-size: 15px; }
+  .pkg-meta { font-size: 12px; color: var(--muted); }
+  .exam-layout {
+    display: grid;
+    grid-template-columns: 1fr 310px;
+    gap: 18px;
+    align-items: start;
+  }
+  @media (max-width: 900px) {
+    .exam-layout { grid-template-columns: 1fr; }
+  }
+  .badge {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 6px;
+    background: var(--primary-soft);
+    color: var(--primary);
+    margin-right: 6px;
+  }
+  .stem { font-size: 16px; margin: 14px 0 18px; white-space: pre-wrap; }
+  .diagram-frame {
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 10px 0;
+    display: inline-block;
+    max-width: 100%;
+  }
+  .diagram-frame img { max-width: 100%; height: auto; display: block; }
+  table td, table th { border: 1px solid var(--line); padding: 6px 12px; text-align: center; }
+  table th { background: var(--bg); font-weight: 700; }
+  .formula-line {
+    font-weight: 700;
+    overflow-x: auto;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+    padding: 4px 0;
+  }
+  .opts { display: flex; flex-direction: column; gap: 10px; }
+  .opt {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    text-align: left;
+    padding: 12px 14px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    font-weight: 400;
+    font-size: 14.5px;
+    width: 100%;
+  }
+  .opt.selected {
+    border-color: var(--primary);
+    background: var(--primary-soft);
+    font-weight: 600;
+  }
+  .opt.correct { border-color: var(--ok); background: var(--ok-soft); }
+  .opt.wrong { border-color: var(--err); background: var(--err-soft); }
+  .opt-key {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 13px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+  }
+  .opt.selected .opt-key {
+    background: var(--primary);
+    color: #fff;
+    border-color: var(--primary);
+  }
+  html.dark .opt.selected .opt-key { color: #052e2b; }
+  .nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+  }
+  .grid-nums {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 6px;
+    max-height: 440px;
+    overflow-y: auto;
+    padding-right: 4px;
+  }
+  .num-btn {
+    padding: 7px 0;
+    font-size: 12.5px;
+    text-align: center;
+    border-radius: 8px;
+    font-variant-numeric: tabular-nums;
+  }
+  .num-btn.answered { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+  .num-btn.doubt { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
+  .num-btn.active { outline: 2px solid var(--primary); outline-offset: 1px; }
+  .stats-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin: 16px 0;
+  }
+  .stat {
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+  }
+  .stat .k { font-size: 12px; color: var(--muted); }
+  .stat .v { font-size: 24px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+  .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+  .chip.ok.active { background: var(--ok); border-color: var(--ok); color: #fff; }
+  .chip.err.active { background: var(--err); border-color: var(--err); color: #fff; }
+  html.dark .chip.active, html.dark .chip.ok.active, html.dark .chip.err.active { color: #052e2b; }
+  .exp-box {
+    margin-top: 12px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: var(--bg);
+    border-left: 4px solid var(--primary);
+    font-size: 13.5px;
+    white-space: pre-wrap;
+  }
+  .review-item { margin-bottom: 16px; }
+  .hidden { display: none !important; }
+  select {
+    font: inherit;
+    font-size: 13px;
+    padding: 7px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+  }
+  .kbd-hint { font-size: 11.5px; color: var(--muted); margin-top: 10px; }
+  .row-flex { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .pass-pill {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .pass-pill.ok { background: var(--ok-soft); color: var(--ok); border: 1px solid var(--ok); }
+  .pass-pill.err { background: var(--err-soft); color: var(--err); border: 1px solid var(--err); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <div class="brand">CBT SKD CPNS 2026 — Browser LAN</div>
+    <div class="sub" id="hdr-sub">Pilih paket tryout untuk mulai ujian</div>
+  </div>
+  <div class="row-flex">
+    <div class="timer hidden" id="hdr-timer">100:00</div>
+    <button id="btn-theme" type="button">Mode Gelap</button>
+    <button id="btn-finish-top" type="button" class="btn-danger hidden">Selesai Ujian</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="view-lobby" class="card">
+    <div class="row-flex" style="justify-content: space-between;">
+      <div>
+        <h2 style="margin: 0; font-size: 20px;">Daftar Paket Tryout CAT</h2>
+        <p class="sub" style="margin: 4px 0 0;">110 soal (30 TWK · 35 TIU · 45 TKP) · 100 menit · Shortcut keyboard: A–E jawab, ←/→ navigasi, R ragu.</p>
+      </div>
+      <div class="row-flex">
+        <label class="sub" for="sel-track">Jalur PG:</label>
+        <select id="sel-track">
+          <option value="umum">Umum (TWK 65 · TIU 80 · TKP 166)</option>
+          <option value="cumlaude">Cum Laude / Diaspora (Total 311 · TIU 85)</option>
+          <option value="khusus">Disabilitas / Papua (Total 286 · TIU 60)</option>
+        </select>
+      </div>
+    </div>
+    <div id="pkg-loading" class="sub" style="margin-top: 16px;">Memuat daftar paket dari HP...</div>
+    <div id="pkg-grid" class="pkg-grid"></div>
+  </section>
+
+  <section id="view-exam" class="exam-layout hidden">
+    <div class="card">
+      <div class="row-flex" style="justify-content: space-between;">
+        <div>
+          <span class="badge" id="q-cat">TWK</span>
+          <span class="sub" id="q-comp"></span>
+        </div>
+        <div class="sub" id="q-counter">Soal 1 / 110</div>
+      </div>
+      <div class="stem" id="q-stem"></div>
+      <div class="opts" id="q-opts"></div>
+      <div class="nav-bar">
+        <div class="row-flex">
+          <button id="btn-prev" type="button">← Sebelumnya</button>
+          <button id="btn-doubt" type="button">Tandai Ragu (R)</button>
+        </div>
+        <button id="btn-next" type="button" class="btn-primary">Berikutnya →</button>
+      </div>
+      <div class="kbd-hint">Shortcut: <b>A–E</b> pilih jawaban · <b>← / →</b> pindah soal · <b>R</b> ragu-ragu</div>
+    </div>
+    <aside class="card">
+      <div class="row-flex" style="justify-content: space-between; margin-bottom: 10px;">
+        <strong style="font-size: 14px;">Navigasi Soal</strong>
+        <span class="sub" id="q-progress">0 / 110</span>
+      </div>
+      <div class="grid-nums" id="nav-grid"></div>
+      <button id="btn-finish-side" type="button" class="btn-danger" style="width: 100%; margin-top: 14px;">Selesai &amp; Nilai</button>
+    </aside>
+  </section>
+
+  <section id="view-result" class="hidden">
+    <div class="card">
+      <div class="row-flex" style="justify-content: space-between;">
+        <div>
+          <h2 style="margin: 0;" id="res-title">Hasil Ujian</h2>
+          <div class="sub" id="res-meta"></div>
+        </div>
+        <div class="row-flex">
+          <span class="pass-pill" id="res-pill"></span>
+          <button id="btn-back-lobby" type="button">← Pilih Paket Lain</button>
+        </div>
+      </div>
+      <div class="stats-row" id="res-stats"></div>
+      <div class="chips" id="res-filters"></div>
+    </div>
+    <div id="res-list" style="margin-top: 16px;"></div>
+  </section>
+</main>
+
+<script>
+const TRACKS = {
+  umum: { label: 'Umum', twk: 65, tiu: 80, tkp: 166, total: null },
+  cumlaude: { label: 'Cum Laude / Diaspora', twk: null, tiu: 85, tkp: null, total: 311 },
+  khusus: { label: 'Disabilitas / Papua', twk: null, tiu: 60, tkp: null, total: 286 },
+};
+
+const state = {
+  manifest: null,
+  pkg: null,
+  trackId: 'umum',
+  idx: 0,
+  answers: {},
+  doubts: {},
+  deadline: 0,
+  startedAt: 0,
+  timerId: null,
+  resultFilter: 'ALL',
+  graded: [],
+};
+
+const $ = (id) => document.getElementById(id);
+
+function esc(s) {
+  return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+}
+
+function fmtText(raw) {
+  const safe = esc(raw);
+  return safe
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*([^*\n]+)\*/g, '<em>$1</em>');
+}
+
+function renderBlocks(blocks, isOption = false) {
+  if (!Array.isArray(blocks)) return '';
+  return blocks.map((b) => {
+    if (b.type === 'text') {
+      const val = b.value || '';
+      if (!isOption && /^\*\*[^*]+[=×÷+\-−^²³][^*\n]*\*\*$/.test(val.trim())) {
+        return `<div class="formula-line">${fmtText(val.trim())}</div>`;
+      }
+      return fmtText(val);
+    }
+    if (b.type === 'formula') {
+      return `<div class="formula-line">${esc(b.value || '')}</div>`;
+    }
+    if (b.type === 'table') {
+      const head = Array.isArray(b.headers) && b.headers.length
+        ? `<thead><tr>${b.headers.map((h) => `<th>${fmtText(h)}</th>`).join('')}</tr></thead>`
+        : '';
+      const body = Array.isArray(b.rows)
+        ? `<tbody>${b.rows.map((r) => `<tr>${r.map((c) => `<td>${fmtText(c)}</td>`).join('')}</tr>`).join('')}</tbody>`
+        : '';
+      const cap = b.caption ? `<caption class="sub" style="caption-side:bottom;padding-top:6px;">${fmtText(b.caption)}</caption>` : '';
+      return `<div style="overflow-x:auto;margin:10px 0;"><table style="border-collapse:collapse;font-size:14px;">${cap}${head}${body}</table></div>`;
+    }
+    if (b.type === 'image' || b.type === 'svg') {
+      const src = b.src || b.url || b.path || '';
+      const fixed = src.startsWith('./') ? src : (src.startsWith('/') ? '.' + src : './' + src);
+      return `<div class="diagram-frame"><img src="${esc(fixed)}" alt="${esc(b.alt || 'diagram')}" /></div>`;
+    }
+    return '';
+  }).join(isOption ? ' ' : '\n');
+}
+
+function fmtTime(sec) {
+  const s = Math.max(0, Math.floor(sec));
+  const h = Math.floor(s / 3600);
+  const m = Math.floor((s % 3600) / 60);
+  const r = s % 60;
+  return h > 0
+    ? `${h}:${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`
+    : `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+}
+
+function showView(name) {
+  $('view-lobby').classList.toggle('hidden', name !== 'lobby');
+  $('view-exam').classList.toggle('hidden', name !== 'exam');
+  $('view-result').classList.toggle('hidden', name !== 'result');
+  $('hdr-timer').classList.toggle('hidden', name !== 'exam');
+  $('btn-finish-top').classList.toggle('hidden', name !== 'exam');
+}
+
+async function init() {
+  if (localStorage.getItem('cbt_dark') === '1') {
+    document.documentElement.classList.add('dark');
+    $('btn-theme').textContent = 'Mode Terang';
+  }
+  $('btn-theme').onclick = () => {
+    const dark = document.documentElement.classList.toggle('dark');
+    localStorage.setItem('cbt_dark', dark ? '1' : '0');
+    $('btn-theme').textContent = dark ? 'Mode Terang' : 'Mode Gelap';
+  };
+  $('btn-prev').onclick = () => go(state.idx - 1);
+  $('btn-next').onclick = () => go(state.idx + 1);
+  $('btn-doubt').onclick = toggleDoubt;
+  $('btn-finish-top').onclick = () => finishExam(false);
+  $('btn-finish-side').onclick = () => finishExam(false);
+  $('btn-back-lobby').onclick = () => {
+    clearInterval(state.timerId);
+    $('hdr-sub').textContent = 'Pilih paket tryout untuk mulai ujian';
+    showView('lobby');
+  };
+  $('sel-track').onchange = (e) => { state.trackId = e.target.value; };
+
+  window.addEventListener('keydown', (e) => {
+    if ($('view-exam').classList.contains('hidden')) return;
+    if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+    const k = e.key.toUpperCase();
+    if (['A', 'B', 'C', 'D', 'E'].includes(k)) {
+      selectOpt(k);
+    } else if (e.key === 'ArrowLeft') {
+      go(state.idx - 1);
+    } else if (e.key === 'ArrowRight') {
+      go(state.idx + 1);
+    } else if (k === 'R') {
+      toggleDoubt();
+    }
+  });
+
+  try {
+    const res = await fetch('./bank/manifest.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    state.manifest = await res.json();
+    $('pkg-loading').classList.add('hidden');
+    const grid = $('pkg-grid');
+    grid.innerHTML = '';
+    for (const p of state.manifest.packages) {
+      const card = document.createElement('div');
+      card.className = 'pkg-item';
+      card.innerHTML = `
+        <div class="pkg-title">${esc(p.title)}</div>
+        <div class="pkg-meta">${p.totalQuestions || 110} soal · ${p.durationMinutes || 100} menit</div>
+        <button class="btn-primary" type="button">Mulai Ujian</button>
+      `;
+      card.querySelector('button').onclick = () => startPackage(p);
+      grid.appendChild(card);
+    }
+  } catch (err) {
+    $('pkg-loading').textContent = 'Gagal memuat paket dari HP: ' + err.message;
+  }
+}
+
+async function startPackage(meta) {
+  $('hdr-sub').textContent = 'Memuat ' + meta.title + '...';
+  const res = await fetch('./' + meta.file);
+  const pkg = await res.json();
+  state.pkg = pkg;
+  state.idx = 0;
+  state.answers = {};
+  state.doubts = {};
+  state.startedAt = Date.now();
+  state.deadline = state.startedAt + 100 * 60 * 1000;
+  $('hdr-sub').textContent = `${pkg.title} · Jalur ${TRACKS[state.trackId].label}`;
+  showView('exam');
+  renderNavGrid();
+  renderQuestion();
+  clearInterval(state.timerId);
+  tickTimer();
+  state.timerId = setInterval(tickTimer, 1000);
+}
+
+function tickTimer() {
+  const rem = Math.max(0, Math.floor((state.deadline - Date.now()) / 1000));
+  const el = $('hdr-timer');
+  el.textContent = fmtTime(rem);
+  el.classList.toggle('low', rem <= 600);
+  if (rem === 0) finishExam(true);
+}
+
+function renderQuestion() {
+  const qs = state.pkg.questions;
+  const q = qs[state.idx];
+  const sel = state.answers[q.id] || null;
+  $('q-cat').textContent = q.category;
+  $('q-comp').textContent = `${q.competency} · ${q.subcompetency}`;
+  $('q-counter').textContent = `Soal ${state.idx + 1} / ${qs.length}`;
+  $('q-stem').innerHTML = renderBlocks(q.question.content, false);
+
+  const optsEl = $('q-opts');
+  optsEl.innerHTML = '';
+  for (const o of q.options) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'opt' + (sel === o.id ? ' selected' : '');
+    btn.innerHTML = `<span class="opt-key">${esc(o.id)}</span><div>${renderBlocks(o.content, true)}</div>`;
+    btn.onclick = () => selectOpt(o.id);
+    optsEl.appendChild(btn);
+  }
+
+  $('btn-prev').disabled = state.idx === 0;
+  $('btn-next').textContent = state.idx === qs.length - 1 ? 'Selesai' : 'Berikutnya →';
+  $('btn-next').onclick = state.idx === qs.length - 1 ? () => finishExam(false) : () => go(state.idx + 1);
+  $('btn-doubt').textContent = state.doubts[q.id] ? 'Batal Ragu (R)' : 'Tandai Ragu (R)';
+
+  const answeredCount = Object.keys(state.answers).length;
+  $('q-progress').textContent = `${answeredCount} / ${qs.length} dijawab`;
+  renderNavGrid();
+}
+
+function renderNavGrid() {
+  const qs = state.pkg.questions;
+  const grid = $('nav-grid');
+  grid.innerHTML = '';
+  qs.forEach((q, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'num-btn';
+    if (state.doubts[q.id]) b.classList.add('doubt');
+    else if (state.answers[q.id]) b.classList.add('answered');
+    if (i === state.idx) b.classList.add('active');
+    b.textContent = String(i + 1);
+    b.onclick = () => go(i);
+    grid.appendChild(b);
+  });
+}
+
+function selectOpt(id) {
+  const q = state.pkg.questions[state.idx];
+  state.answers[q.id] = id;
+  renderQuestion();
+}
+
+function toggleDoubt() {
+  const q = state.pkg.questions[state.idx];
+  state.doubts[q.id] = !state.doubts[q.id];
+  renderQuestion();
+}
+
+function go(i) {
+  const qs = state.pkg.questions;
+  if (i < 0 || i >= qs.length) return;
+  state.idx = i;
+  renderQuestion();
+  window.scrollTo(0, 0);
+}
+
+function finishExam(auto) {
+  const qs = state.pkg.questions;
+  const unanswered = qs.length - Object.keys(state.answers).length;
+  if (!auto && !confirm(unanswered > 0 ? `Masih ada ${unanswered} soal kosong. Selesai dan nilai sekarang?` : 'Selesai ujian dan lihat pembahasan?')) {
+    return;
+  }
+  clearInterval(state.timerId);
+  const usedSec = Math.floor((Date.now() - state.startedAt) / 1000);
+  let twk = 0, tiu = 0, tkp = 0, correct = 0, wrong = 0, empty = 0;
+  state.graded = qs.map((q, i) => {
+    const sel = state.answers[q.id] || null;
+    let score = 0, isCorrect = false;
+    if (!sel) empty++;
+    else if (q.category === 'TKP') {
+      score = (q.option_scores && q.option_scores[sel]) || 0;
+      tkp += score;
+      isCorrect = score === 5;
+      if (isCorrect) correct++; else wrong++;
+    } else {
+      isCorrect = sel === q.correct_answer;
+      score = isCorrect ? 5 : 0;
+      if (q.category === 'TWK') twk += score;
+      if (q.category === 'TIU') tiu += score;
+      if (isCorrect) correct++; else wrong++;
+    }
+    return { number: i + 1, q, sel, score, isCorrect };
+  });
+
+  const total = twk + tiu + tkp;
+  const tr = TRACKS[state.trackId];
+  const passed = tr.total !== null
+    ? total >= tr.total && tiu >= tr.tiu
+    : twk >= tr.twk && tiu >= tr.tiu && tkp >= tr.tkp;
+
+  $('hdr-sub').textContent = `Hasil: ${state.pkg.title}`;
+  $('res-title').textContent = state.pkg.title;
+  $('res-meta').textContent = `Jalur ${tr.label} · Waktu ${fmtTime(usedSec)} · Benar ${correct} · Salah ${wrong} · Kosong ${empty}`;
+  const pill = $('res-pill');
+  pill.textContent = passed ? 'Memenuhi Ambang Batas' : 'Belum Memenuhi Ambang Batas';
+  pill.className = 'pass-pill ' + (passed ? 'ok' : 'err');
+
+  $('res-stats').innerHTML = `
+    <div class="stat"><div class="k">Total Skor</div><div class="v">${total} / 550</div></div>
+    <div class="stat"><div class="k">TWK</div><div class="v">${twk} / 150</div></div>
+    <div class="stat"><div class="k">TIU</div><div class="v">${tiu} / 175</div></div>
+    <div class="stat"><div class="k">TKP</div><div class="v">${tkp} / 225</div></div>
+    <div class="stat"><div class="k">Akurasi Optimal</div><div class="v">${Math.round((correct / qs.length) * 100)}%</div></div>
+  `;
+
+  state.resultFilter = 'ALL';
+  renderResultView();
+  showView('result');
+  window.scrollTo(0, 0);
+}
+
+function renderResultView() {
+  const g = state.graded;
+  const counts = {
+    ALL: g.length,
+    CORRECT: g.filter((x) => x.isCorrect).length,
+    WRONG: g.filter((x) => x.sel !== null && !x.isCorrect).length,
+    EMPTY: g.filter((x) => x.sel === null).length,
+    TWK: g.filter((x) => x.q.category === 'TWK').length,
+    TIU: g.filter((x) => x.q.category === 'TIU').length,
+    TKP: g.filter((x) => x.q.category === 'TKP').length,
+  };
+  const defs = [
+    ['ALL', `Semua (${counts.ALL})`, ''],
+    ['CORRECT', `Benar (${counts.CORRECT})`, 'ok'],
+    ['WRONG', `Salah / Kurang Optimal (${counts.WRONG})`, 'err'],
+    ['EMPTY', `Kosong (${counts.EMPTY})`, ''],
+    ['TWK', `TWK (${counts.TWK})`, ''],
+    ['TIU', `TIU (${counts.TIU})`, ''],
+    ['TKP', `TKP (${counts.TKP})`, ''],
+  ];
+  const fEl = $('res-filters');
+  fEl.innerHTML = '';
+  for (const [k, label, cls] of defs) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = `chip ${cls} ${state.resultFilter === k ? 'active' : ''}`;
+    b.textContent = label;
+    b.onclick = () => { state.resultFilter = k; renderResultView(); };
+    fEl.appendChild(b);
+  }
+
+  const list = g.filter((x) => {
+    const f = state.resultFilter;
+    if (f === 'ALL') return true;
+    if (f === 'CORRECT') return x.isCorrect;
+    if (f === 'WRONG') return x.sel !== null && !x.isCorrect;
+    if (f === 'EMPTY') return x.sel === null;
+    return x.q.category === f;
+  });
+
+  const lEl = $('res-list');
+  if (list.length === 0) {
+    lEl.innerHTML = '<div class="card sub">Tidak ada soal pada filter ini.</div>';
+    return;
+  }
+  lEl.innerHTML = list.map((x) => {
+    const q = x.q;
+    const optsHtml = q.options.map((o) => {
+      const isKey = o.id === q.correct_answer;
+      const isSel = o.id === x.sel;
+      const cls = isKey ? 'opt correct' : (isSel ? 'opt wrong' : 'opt');
+      const sc = q.category === 'TKP' && q.option_scores ? ` <span class="sub">(${q.option_scores[o.id]} poin)</span>` : '';
+      return `<div class="${cls}"><span class="opt-key">${esc(o.id)}</span><div>${renderBlocks(o.content, true)}${sc}</div></div>`;
+    }).join('');
+    const expTxt = q.explanation && q.explanation.content ? renderBlocks(q.explanation.content, false) : '';
+    return `
+      <div class="card review-item">
+        <div class="row-flex" style="justify-content: space-between;">
+          <div><span class="badge">${esc(q.category)}</span><strong>#${x.number}</strong> <span class="sub">${esc(q.competency)}</span></div>
+          <div class="sub">Jawaban: <b>${x.sel || 'Kosong'}</b> · Kunci: <b>${esc(q.correct_answer)}</b> · Skor: <b>${x.score}/5</b></div>
+        </div>
+        <div class="stem">${renderBlocks(q.question.content, false)}</div>
+        <div class="opts">${optsHtml}</div>
+        ${expTxt ? `<div class="exp-box"><strong>Pembahasan:</strong>\n${expTxt}</div>` : ''}
+      </div>
+    `;
+  }).join('');
+}
+
+init();
+</script>
+</body>
+</html>

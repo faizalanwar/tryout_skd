@@ -1,0 +1,1977 @@
+[
+  {
+    "id": "TWK-BN-126",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Nilai dasar bela negara",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berikut ini yang bukan termasuk lima nilai dasar bela negara dalam regulasi pertahanan negara Indonesia adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengutamakan keuntungan pribadi di atas kepentingan masyarakat"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sadar berbangsa dan bernegara"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Cinta tanah air"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Setia pada Pancasila sebagai ideologi negara"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Rela berkorban untuk bangsa dan negara"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Lima nilai dasar bela negara adalah: cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara."
+        }
+      ],
+      "key_concept": "Lima nilai dasar bela negara",
+      "tip": "Ingat 5 nilai: cinta tanah air, sadar berbangsa, setia Pancasila, rela berkorban, kemampuan awal."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-127",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Nilai dasar bela negara",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Menurut Pasal 27 ayat (3) UUD 1945, hak dan kewajiban setiap warga negara dalam usaha pembelaan negara dilaksanakan secara ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sukarela tanpa dasar hukum apa pun"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Wajib hanya bagi warga negara yang berdomisili di perbatasan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Terbatas hanya pada anggota TNI dan Polri aktif"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Setara sesuai peran dan kemampuan masing-masing warga negara"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dialihkan sepenuhnya kepada tenaga pengamanan swasta"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pasal 27 ayat (3) UUD 1945 menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara."
+        }
+      ],
+      "key_concept": "Dasar hukum bela negara",
+      "tip": "Pasal 27 ayat (3): hak dan kewajiban setiap warga negara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-128",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Nilai dasar bela negara",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Wujud nilai 'kemampuan awal bela negara' bagi seorang warga sipil dalam kehidupan sehari-hari adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak mengikuti simulasi evakuasi bencana di tempat kerja"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membentuk kelompok main hakim sendiri di lingkungan perumahan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjaga kesehatan fisik-mental, disiplin, dan tanggap menghadapi keadaan darurat"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membawa senjata tajam ke ruang publik untuk berjaga-jaga"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan literasi digital karena merasa tidak relevan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kemampuan awal bela negara mencakup kebugaran jasmani/rohani, disiplin, tangguh, dan kesiapsiagaan dasar sesuai profesi."
+        }
+      ],
+      "key_concept": "Kemampuan awal bela negara",
+      "tip": "Tidak selalu militeristik; mulai dari sehat, disiplin, tangguh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-129",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Nilai dasar bela negara",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Rela berkorban bagi bangsa dalam konteks masa damai paling tepat dicontohkan oleh ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pegawai yang menolak bekerja melebihi target meski dalam kondisi darurat"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Warga yang menimbun barang kebutuhan pokok saat terjadi kelangkaan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengusaha yang menghindari kewajiban pelaporan lingkungan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Guru yang rela mengajar di wilayah terpencil meski jauh dari fasilitas perkotaan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengguna jalan yang melanggar rambu demi cepat tiba di tujuan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pengorbanan waktu, tenaga, dan kenyamanan demi kepentingan masyarakat luas mencerminkan bela negara masa damai."
+        }
+      ],
+      "key_concept": "Rela berkorban masa damai",
+      "tip": "Cari pengabdian nyata yang bermanfaat luas bagi masyarakat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-130",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Nilai dasar bela negara",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Kesetiaan terhadap Pancasila sebagai ideologi negara dalam praktik bela negara bermakna ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menolak seluruh pemikiran ilmiah yang berasal dari luar negeri"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengesampingkan musyawarah ketika mengambil kebijakan publik"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghafal sila Pancasila namun tetap bersikap diskriminatif"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjadikan nilai Pancasila sebagai pedoman sikap dan menolak ideologi yang bertentangan dengan konstitusi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mewajibkan seluruh warga menganut satu tradisi budaya tunggal"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Setia pada Pancasila berarti mengamalkan kelima silanya secara nyata dan menolak paham yang merusak kesatuan bangsa."
+        }
+      ],
+      "key_concept": "Setia pada Pancasila",
+      "tip": "Ideologi diamalkan, bukan sekadar dihafalkan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-131",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Kesadaran hukum dan ketahanan nasional",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ketaatan warga terhadap peraturan lalu lintas seperti memakai helm dan mematuhi lampu merah berkontribusi pada ketahanan nasional melalui ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghapusan peran kepolisian dalam pengawasan jalan raya"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengurangan jumlah pengguna kendaraan umum secara drastis"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pembatasan hak warga negara untuk bepergian antar kota"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Peningkatan penerimaan denda tilang sebagai sumber utama APBN"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Terwujudnya ketertiban, keselamatan bersama, dan budaya disiplin hukum"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kesadaran hukum harian membangun ketertiban masyarakat sebagai fondasi ketahanan nasional."
+        }
+      ],
+      "key_concept": "Kesadaran hukum sehari-hari",
+      "tip": "Disiplin kecil menciptakan keteraturan nasional."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-132",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Kesadaran hukum dan ketahanan nasional",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Dalam konsep Astagatra ketahanan nasional, aspek yang bersifat statis/alamiah (Trigatra) terdiri atas ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Geografi, kekayaan alam, dan kependudukan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pendidikan, kesehatan, dan teknologi digital"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bahasa, hukum, dan sistem pemilu"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ideologi, politik, dan ekonomi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Sosial budaya, pertahanan, dan keamanan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Trigatra (alamiah): Geografi, Sumber Kekayaan Alam, Demografi (penduduk). Pancagatra (dinamis): Ipoholeksosbudhankam."
+        }
+      ],
+      "key_concept": "Trigatra vs Pancagatra",
+      "tip": "Trigatra = Geografi + Kekayaan Alam + Penduduk."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-133",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Kesadaran hukum dan ketahanan nasional",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Sistem pertahanan dan keamanan rakyat semesta (Sishankamrata) menempatkan rakyat sebagai ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pihak pasif yang tidak memiliki peran apa pun dalam keamanan nasional"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kelompok bersenjata bebas tanpa koordinasi hukum negara"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Komponen pendukung/cadangan dalam kekuatan pertahanan semesta bersama komponen utama TNI/Polri"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penanggung jawab tunggal anggaran peralatan pertahanan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengganti penuh seluruh tugas operasional tentara reguler"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Sishankamrata memadukan komponen utama (TNI/Polri sesuai fungsi) dengan komponen cadangan dan pendukung (rakyat & sumber daya nasional)."
+        }
+      ],
+      "key_concept": "Konsep Sishankamrata",
+      "tip": "TNI/Polri komponen utama; warga sebagai pendukung/cadangan resmi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-134",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Kesadaran hukum dan ketahanan nasional",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ketahanan nasional bersifat dinamis, artinya ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Dapat menguat atau melemah sesuai kemampuan bangsa mengelola tantangan internal dan eksternal"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya ditentukan oleh luas wilayah dan jumlah gunung berapi"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya bergantung pada bantuan keamanan dari negara sekutu"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak memerlukan partisipasi generasi muda pada era damai"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Selalu tetap sama sepanjang waktu tanpa dipengaruhi kebijakan negara"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Sifat dinamis ketahanan nasional menuntut pembaruan kapasitas bangsa di segala gatra menghadapi perubahan zaman."
+        }
+      ],
+      "key_concept": "Sifat dinamis ketahanan nasional",
+      "tip": "Ketahanan perlu dirawat terus, tidak otomatis permanen."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-135",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Kesadaran hukum dan ketahanan nasional",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Mengapa pemberantasan peredaran narkotika dipandang sebagai bagian penting ketahanan nasional?"
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Karena seluruh kasus narkotika terjadi di perbatasan laut saja"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Karena pengguna narkotika tidak termasuk warga negara Indonesia"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Agar anggaran kesehatan dapat dialihkan seluruhnya ke bidang lain"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Karena hanya berkaitan dengan perdagangan ekspor hasil pertanian"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Melindungi kualitas generasi muda sebagai aset masa depan bangsa dari ancaman non-militer"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "E",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Narkotika merupakan ancaman nyata non-militer yang merusak kesehatan, moral, dan produktivitas generasi penerus."
+        }
+      ],
+      "key_concept": "Ancaman narkotika bagi bangsa",
+      "tip": "Merusak kualitas SDM = melemahkan ketahanan nasional."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-136",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Peran ASN menghadapi ancaman non-militer",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Serangan peretasan terhadap basis data kependudukan instansi pemerintah termasuk kategori ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Bencana alam hidrometeorologi yang tidak dapat dicegah"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ancaman militer konvensional berupa invasi darat"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ancaman non-militer di bidang siber yang mengganggu keamanan data nasional"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Gangguan teknis pribadi yang tidak berdampak bagi negara"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Persaingan bisnis biasa antar perusahaan perangkat lunak"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Ancaman non-militer mencakup dimensi siber, ekonomi, sosial budaya, ideologi, dan kesehatan."
+        }
+      ],
+      "key_concept": "Ancaman siber (non-militer)",
+      "tip": "Data publik & sistem kritis = objek ketahanan nasional."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-137",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Peran ASN menghadapi ancaman non-militer",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Langkah pencegahan paling mendasar bagi setiap ASN terhadap ancaman siber di kantor adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengunduh perangkat lunak bajakan untuk menghemat biaya kantor"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mematikan pembaruan keamanan perangkat karena mengganggu pekerjaan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan kata sandi kuat, autentikasi ganda, dan mewaspadai tautan phishing"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menulis kata sandi pada kertas tempel di layar monitor agar tidak lupa"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membagikan akun akses internal ke seluruh rekan supaya kerja cepat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Disiplin kebersihan siber (cyber hygiene) oleh setiap pegawai mencegah kebocoran data dan gangguan layanan negara."
+        }
+      ],
+      "key_concept": "Cyber hygiene ASN",
+      "tip": "Password kuat + MFA + waspada phishing."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-138",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Peran ASN menghadapi ancaman non-militer",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat menghadapi wabah penyakit menular yang mengancam masyarakat luas, peran bela negara ASN tenaga kesehatan dan administrasi adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memprioritaskan pasien berdasarkan kemampuan membayar lebih"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup seluruh fasilitas layanan kesehatan selama berbulan-bulan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyembunyikan jumlah kasus agar tidak menurunkan citra daerah"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjaga kesiapsiagaan layanan, mengedukasi publik berbasis sains, dan mempercepat distribusi bantuan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyebarkan obat yang belum teruji klinis demi menenangkan warga"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Ancaman kesehatan masyarakat dihadapi dengan layanan cepat, data transparan, dan edukasi akurat."
+        }
+      ],
+      "key_concept": "Bela negara menghadapi wabah",
+      "tip": "Respon berbasis sains, transparan, dan cepat."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-139",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Peran ASN menghadapi ancaman non-militer",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Pengaruh ideologi transnasional yang menolak kedaulatan NKRI termasuk ancaman non-militer berdimensi ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Teknis karena hanya memengaruhi kecepatan internet"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Ideologi yang perlu ditangkal melalui penguatan wawasan kebangsaan, literasi, dan penegakan hukum"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Iklim karena memengaruhi pola musim hujan nasional"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Geografi karena mengubah letak pulau Indonesia"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Demografi karena menurunkan angka kelahiran nasional"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Ancaman ideologi menyasar keyakinan warga terhadap dasar negara dan wajib ditangkal secara persuasif maupun hukum."
+        }
+      ],
+      "key_concept": "Ancaman berdimensi ideologi",
+      "tip": "Perkuat Pancasila + literasi + penegakan hukum proporsional."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-140",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Peran ASN menghadapi ancaman non-militer",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ketergantungan penuh pada impor bahan baku obat dan energi dapat menjadi kerentanan strategis bangsa. Sikap bela negara pemerintah adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup akses obat dari luar negeri meski produksi lokal belum tersedia"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghapus insentif riset nasional karena dianggap mahal"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengandalkan satu negara pemasok tunggal untuk seluruh kebutuhan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendorong riset dalam negeri, diversifikasi pasokan, dan pengembangan energi terbarukan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan pengembangan sumber energi lokal daerah"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kemandirian strategis dibangun bertahap lewat riset lokal, diversifikasi mitra, dan transisi energi."
+        }
+      ],
+      "key_concept": "Ketahanan energi & kesehatan",
+      "tip": "Diversifikasi + inovasi lokal mengurangi kerentanan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-141",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Mitigasi hoaks dan polarisasi digital",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Sebelum meneruskan pesan berantai bernada darurat yang diterima di grup keluarga, langkah paling mencerminkan bela negara digital adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menganggap pesan pasti benar karena dikirim oleh kerabat dekat"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpannya lalu menyebarkannya saat malam hari"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Langsung meneruskan agar orang lain cepat merasa waspada"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Memverifikasi sumber resmi (mis. situs pemerintah/media tepercaya) sebelum membagikan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menambahkan kalimat dramatis agar lebih banyak orang membaca"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Prinsip 'saring sebelum sharing' memutus rantai hoaks yang dapat memicu kepanikan atau konflik sosial."
+        }
+      ],
+      "key_concept": "Literasi anti-hoaks",
+      "tip": "Cek sumber resmi dulu; berhenti sebarkan bila belum pasti."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-142",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Mitigasi hoaks dan polarisasi digital",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Disinformasi yang sengaja disebarluaskan untuk mengadu domba kelompok agama atau suku di Indonesia berbahaya karena ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengancam kohesi sosial, stabilitas keamanan, dan persatuan nasional"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Tidak berdampak nyata karena terjadi di dunia maya saja"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Meningkatkan pendapatan iklan media sosial dalam negeri"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membantu masyarakat menjadi lebih terbiasa membaca berita panjang"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Hanya mengurangi kecepatan jaringan internet seluler sesaat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hoaks bermuatan SARA dapat merambat menjadi konflik fisik di dunia nyata sehingga mengancam keamanan bangsa."
+        }
+      ],
+      "key_concept": "Bahaya disinformasi SARA",
+      "tip": "Konflik digital berisiko merusak kerukunan nyata."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-143",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Mitigasi hoaks dan polarisasi digital",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat muncul berita bohong mengenai layanan instansi tempatnya bekerja, respons komunikatif terbaik bagi tim humas ASN adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Segera merilis klarifikasi cepat berbasis data valid, bahasa tenang, dan tautan sumber resmi"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyebarkan isu tandingan yang tidak akurat untuk mengalihkan perhatian"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menutup seluruh saluran informasi resmi instansi selamanya"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membalas komentar warganet dengan emosi dan ancaman pribadi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membiarkan hoaks berkembang selama beberapa bulan sebelum merespons"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Klarifikasi cepat, objektif, dan berdata mencegah ruang informasi kosong diisi oleh narasi menyesatkan."
+        }
+      ],
+      "key_concept": "Klarifikasi resmi anti-hoaks",
+      "tip": "Cepat + akurat + tenang + mudah diverifikasi."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-144",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Mitigasi hoaks dan polarisasi digital",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Fenomena 'echo chamber' (ruang gema) di media sosial dapat memperparah polarisasi bangsa karena ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengguna hanya terpapar informasi sepihak yang memperkuat prasangka dan menutup dialog lintas pandangan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menjamin setiap pengguna selalu memperoleh informasi seimbang dari seluruh pihak"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menurunkan ketergantungan masyarakat pada berita cepat"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mendorong diskusi publik menjadi lebih santun dan berbasis bukti"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membantu menghapus seluruh akun penyebar ujaran kebencian otomatis"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kesadaran terhadap bias algoritma membantu warga mencari sudut pandang beragam dan tetap kritis."
+        }
+      ],
+      "key_concept": "Mitigasi ruang gema digital",
+      "tip": "Cek lintas sumber agar tidak terjebak prasangka sepihak."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-145",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Mitigasi hoaks dan polarisasi digital",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Ciri utama berita yang patut dicurigai sebagai hoaks adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Disertai tanggal, nama penulis jelas, dan merujuk data resmi lembaga terkait"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Terbuka untuk dikoreksi apabila ditemukan kekeliruan fakta"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menggunakan bahasa Indonesia baku serta menyertakan rujukan dokumen"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Judul provokatif, tidak mencantumkan narasumber jelas, dan memaksa segera disebarkan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Diterbitkan oleh media terdaftar dengan verifikasi dua sisi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Hoaks umumnya memanfaatkan emosi, ketiadaan sumber kredibel, dan desakan menyebarluaskan tanpa berpikir."
+        }
+      ],
+      "key_concept": "Deteksi ciri hoaks",
+      "tip": "Waspadai: judul heboh + tanpa sumber + ajakan viralkan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-146",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Kesiapsiagaan dan pengabdian sesuai profesi",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang programmer ASN yang memastikan aplikasi layanan publik bebas dari celah keamanan sedang mengamalkan bela negara melalui ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengabdian profesional sesuai bidang keahlian untuk melindungi infrastruktur layanan negara"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Monopoli informasi kode sumber untuk keuntungan pribadi"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penggantian peran militer dalam menjaga perbatasan fisik negara"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghindaran tugas lapangan yang bersifat administratif"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penundaan rilis fitur tanpa koordinasi dengan pimpinan"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Bela negara dapat dilakukan siapa saja melalui dedikasi dan keunggulan pada profesinya masing-masing."
+        }
+      ],
+      "key_concept": "Bela negara sesuai profesi",
+      "tip": "Setiap profesi punya kontribusi menjaga kedaulatan bangsa."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-147",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Kesiapsiagaan dan pengabdian sesuai profesi",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Saat wilayah kerja berada di daerah rawan gempa, bentuk kesiapsiagaan dasar instansi yang mencerminkan bela negara adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyimpan dokumen penting hanya di satu komputer tanpa cadangan"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menghentikan layanan publik permanen di seluruh daerah rawan gempa"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menyusun jalur evakuasi jelas, menyelenggarakan simulasi rutin, dan menyiapkan kotak P3K"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Menunggu terjadi bencana dulu baru memikirkan titik kumpul"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengunci pintu darurat agar peralatan kantor aman dari pencurian"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Kesiapsiagaan bencana menyelamatkan nyawa warga serta memastikan keberlanjutan layanan negara."
+        }
+      ],
+      "key_concept": "Kesiapsiagaan bencana instansi",
+      "tip": "Simulasi + jalur aman + cadangan data = layanan tangguh."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-148",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Kesiapsiagaan dan pengabdian sesuai profesi",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "medium",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Seorang guru di wilayah perbatasan secara aktif menanamkan semangat cinta tanah air sekaligus literasi membaca bagi muridnya. Makna bela negara dari peran tersebut adalah ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membangun kualitas sumber daya manusia unggul dan ketahanan ideologi sejak usia dini"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengabaikan perkembangan kurikulum pendidikan nasional"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Membatasi murid hanya mempelajari mata pelajaran olahraga"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengajarkan kebencian terhadap negara tetangga di perbatasan"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Mengarahkan seluruh murid untuk tidak mengenal budaya daerah sendiri"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Pendidikan bermutu di perbatasan memperkuat daya saing bangsa dan rasa memiliki terhadap Indonesia."
+        }
+      ],
+      "key_concept": "Peran pendidik dalam bela negara",
+      "tip": "Cerdas + berkarakter kebangsaan = benteng masa depan."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-149",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Kesiapsiagaan dan pengabdian sesuai profesi",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "hard",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Arsiparis ASN yang mendigitalisasi dokumen sejarah dan naskah batas wilayah negara berkontribusi pada bela negara dalam hal ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penggantian seluruh arsip cetak dengan menghapus dokumen asli"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pelestarian memori kolektif bangsa dan penguatan bukti hukum kedaulatan negara"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penyimpanan rahasia negara di akun penyimpanan pribadi tanpa enkripsi"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengurangan fungsi perpustakaan daerah di seluruh provinsi"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Penghambatan akses peneliti sejarah yang memiliki izin resmi"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Dokumentasi dan arsip sah merupakan bukti otentik kedaulatan, sejarah, dan akuntabilitas pemerintahan."
+        }
+      ],
+      "key_concept": "Pelestarian arsip kedaulatan",
+      "tip": "Arsip terawat menjaga bukti sejarah dan batas negara."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  },
+  {
+    "id": "TWK-BN-150",
+    "category": "TWK",
+    "competency": "Bela Negara",
+    "subcompetency": "Kesiapsiagaan dan pengabdian sesuai profesi",
+    "indicator": "Mewujudkan nilai bela negara dan ketahanan nasional menghadapi ancaman modern",
+    "type": "multiple_choice",
+    "difficulty": "easy",
+    "question": {
+      "type": "text",
+      "content": [
+        {
+          "type": "text",
+          "value": "Berpartisipasi aktif dalam kegiatan donor darah rutin di lingkungan kerja mencerminkan nilai bela negara yaitu ...."
+        }
+      ]
+    },
+    "options": [
+      {
+        "id": "A",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kepedulian kemanusiaan dan kesiapsiagaan membantu keselamatan sesama warga"
+          }
+        ]
+      },
+      {
+        "id": "B",
+        "content": [
+          {
+            "type": "text",
+            "value": "Upaya memperoleh surat izin libur tambahan setiap bulan"
+          }
+        ]
+      },
+      {
+        "id": "C",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kompetisi antar unit kerja demi hadiah piala tahunan"
+          }
+        ]
+      },
+      {
+        "id": "D",
+        "content": [
+          {
+            "type": "text",
+            "value": "Pengabaian terhadap prosedur pemeriksaan kesehatan donor"
+          }
+        ]
+      },
+      {
+        "id": "E",
+        "content": [
+          {
+            "type": "text",
+            "value": "Kepatuhan semata agar tercatat dalam daftar kehadiran rapat"
+          }
+        ]
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": {
+      "content": [
+        {
+          "type": "text",
+          "value": "Donor darah menyelamatkan nyawa dan memperkuat solidaritas sosial sebagai modal ketahanan masyarakat."
+        }
+      ],
+      "key_concept": "Solidaritas kemanusiaan",
+      "tip": "Aksi kecil sukarela berdampak langsung bagi nyawa warga."
+    },
+    "source_basis": "derived_practice",
+    "reference_note": "Materi TWK SKD CPNS 2026 (TRYOUT-26..30)",
+    "status": "READY"
+  }
+]
