@@ -215,7 +215,7 @@
     gap: 6px;
     max-height: 440px;
     overflow-y: auto;
-    padding-right: 4px;
+    padding: 4px 6px 4px 4px;
   }
   .num-btn {
     padding: 7px 0;
@@ -226,7 +226,15 @@
   }
   .num-btn.answered { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
   .num-btn.doubt { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); }
-  .num-btn.active { outline: 2px solid var(--primary); outline-offset: 1px; }
+  .num-btn.active {
+    border-color: var(--primary);
+    box-shadow: inset 0 0 0 1px var(--primary), 0 0 0 2px var(--primary-soft);
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-weight: 700;
+  }
+  .num-btn.answered.active { background: var(--ok-soft); color: var(--ok); }
+  .num-btn.doubt.active { background: var(--warn-soft); color: var(--warn); }
   .stats-row {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
